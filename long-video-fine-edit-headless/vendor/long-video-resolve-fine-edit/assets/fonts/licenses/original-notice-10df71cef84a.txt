@@ -1,0 +1,8 @@
+ResolveFine-TwCenMT-Regular.ttf
+Original embedded font notices. Original product license applies.
+Bundled at user request 2026-12-02-15; this bundle does not grant additional font rights.
+SHA256: 10df71cef84ae0d7031d7ffa072b185343365be0e59bec4ac231e7c77811584b
+
+Face 0 / TwCenMT-Regular
+Digitized data copyright The Monotype Corporation 1991-1997. All rights reserved. Twentieth Century™ is a trademark of The Monotype Corporation which may be registered in certain jurisdictions.
+

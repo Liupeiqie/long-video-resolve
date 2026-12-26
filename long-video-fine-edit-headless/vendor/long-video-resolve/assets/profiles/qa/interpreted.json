@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "category": "qa",
+  "subprofile": "qa.interpreted",
+  "display_name": "问答 · 带双向交传现场问答",
+  "difficulty_tier": "H",
+  "interpretation_default": "present",
+  "enable_interpretation_pipeline": true,
+  "enable_stage3_residual": true,
+  "cut_scope": "qa_asymmetric_interpretation_and_mic_gaps",
+  "unsubtitled_speech_default": "qa_bidirectional_interpretation_or_mic_gap",
+  "speaker_roles_policy": "qa_multi_speaker_with_interpreter",
+  "interaction_detection_mode": "av_multicam",
+  "tibetan_recitation_policy": {
+    "enabled": true,
+    "detect_unsubtitled": true,
+    "detect_subtitled": true,
+    "subtitled_restore_mode": "replace_av_keep_subtitle",
+    "min_unsubtitled_seconds": 2.0
+  },
+  "anchor_thresholds": {
+    "min_anchor_gap_seconds": 2.0,
+    "gesture_filter_mode": "standard",
+    "max_gesture_anchors_per_hour": 120,
+    "browse_max_interval_s": 15.0,
+    "ordinary_camera_cut_as_anchor": false
+  },
+  "axis03_policy": "inserts_and_interpretation_audience",
+  "default_render_review_mp4": true,
+  "prompt_focus": [
+    "严格执行双向口译不对称删留：主讲答后重复交传切除；外语观众/主持人原声实质提问与追问完整保留",
+    "主讲+译员+观众三方实时澄清往返按 meaningful interaction 完整保留，窗口边界对齐字幕 cue 外侧",
+    "高频 host/audience/lecturer 换人处锁定协议 B 真实声学起音，短句反问/确认强制逐句独立成组",
+    "清理举手递麦无声空档（留 0.25-0.4s 呼吸垫片），保护指认提问者、赠礼与掌声原声画"
+  ],
+  "video_category": "qa",
+  "video_subprofile": "qa.interpreted",
+  "interpretation_policy": "present",
+  "allowed_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage3",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "required_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage3",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "allow_interpretation_cuts": true,
+  "stage4_sample_interval_s": 15.0,
+  "qa_section_mode": "dialogue",
+  "policy_version": "20261211-content-contract-v1",
+  "policy_digest": "bf650779ee95b9f998ca1c40158b622474605192293eb74eae5c3be6e6301a2a",
+  "stage_permissions": {
+    "intake": true,
+    "stage1": true,
+    "stage2": true,
+    "stage3": true,
+    "stage4": true,
+    "stage5": true,
+    "stage6": true,
+    "delivery": true
+  },
+  "allowed_cut_purposes": [
+    "empty_intro",
+    "packaged_intro",
+    "chapter_card",
+    "source_fade",
+    "extract_insert",
+    "subtitle_silent_tail",
+    "subtitle_silent_head",
+    "subtitle_gap_cleanup",
+    "nonsemantic_filler",
+    "automatic_short_shot",
+    "repeat_interpretation",
+    "interpretation_coordination",
+    "post_lecture_tail",
+    "mic_gap"
+  ]
+}

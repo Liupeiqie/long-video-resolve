@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "version": "fine-audio-rules-20261128-v1",
+  "volume": {
+    "speech_window_ms": 400,
+    "window_hop_ms": 100,
+    "minimum_measurable_segments": 6,
+    "p20_p80_review_threshold_lu": 4,
+    "minimum_segments_each_tail": 2,
+    "speech_peak_reference_dbfs": [
+      -12,
+      -6
+    ],
+    "typical_speech_peak_dbfs": -6,
+    "max_sample_peak_dbfs": -3,
+    "adjusted_true_peak_ceiling_dbtp": -3,
+    "global_lufs_target": null
+  },
+  "markers": {
+    "policy": "fine-rbg-v1-a1-vad60",
+    "speech_detection_track": "A1",
+    "shared_red_blue_detection": true,
+    "ignore_peak_rms_picture_for_red_blue": true,
+    "speech_padding_ms_each_side": 60,
+    "minimum_blue_ms": null,
+    "short_gap_frame_cap": null,
+    "green_priority": true,
+    "exact_marker_frame_deletion": true,
+    "additional_cut_padding_frames": 0,
+    "extra_outgoing_tail_frames": 0
+  },
+  "sources": {
+    "silence": "references/红蓝绿标规则.md",
+    "silence_sha256": "eaccb57234bfa6c0b9f0f51bd4c5f35cce7ac29ad00385a541ae8b7dad9a7ff6",
+    "volume_screenshot_sha256": "1f32a654af9b3c442545ac6d56acb68b7b0f22cc07a1607c449d421b6c776f77",
+    "correction_id": "2026-11-28-29"
+  }
+}

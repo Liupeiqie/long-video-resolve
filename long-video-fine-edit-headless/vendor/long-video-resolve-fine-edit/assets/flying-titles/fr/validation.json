@@ -1,0 +1,12 @@
+{
+  "status": "offline-adapted-pending-resolve",
+  "source_hashes_checked": true,
+  "neutral_fields": true,
+  "fixed_corner_text_preserved": true,
+  "resolve_render_verified": false,
+  "font_and_glyph_validation": "System font discovery only; native glyph/layout validation pending",
+  "adaptation": "Known macro graph; supplied native text/font/layout values. Original bytes and DRT remain under source/.",
+  "author_evidence_scope": "Original author records retained in source/source.zip; not current-machine validation.",
+  "missing_fonts": [],
+  "rtl_verified": null
+}

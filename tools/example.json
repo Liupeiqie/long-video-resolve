@@ -1,0 +1,17 @@
+{
+ "schema":"title-v1","locale":"es","language":"西班牙语","direction":"ltr",
+ "topic":{"font":"Arial","style":"Bold","px":34,"spacing":0,"space":0},
+ "metadata":{"font":"Arial","style":"Regular","px":21,"spacing":0,"space":0},
+ "speaker":{"text":"Enseñanza de Khenpo Sodargye","font":"Arial","style":"Bold","px":26,"spacing":0,"space":0},
+ "gap":9,
+ "badge":[
+  {"text":"Creado con IA","font":"Arial","style":"Bold","px":25,"spacing":1,"space":0},
+  {"text":"Traducción y sincronía","font":"Arial","style":"Regular","px":16,"spacing":0,"space":0},
+  {"text":"Contenido y escenas reales","font":"Arial","style":"Regular","px":14,"spacing":0,"space":0}
+ ],
+ "examples":{
+  "short":{"title":"La felicidad","venue":"Barcelona","date":"12 nov. 2014","qa":"Preguntas"},
+  "medium":{"title":"El sentido de la felicidad","venue":"Universidad de Sevilla","date":"12 nov. 2014","qa":"Preguntas y respuestas"},
+  "long":{"title":"Cómo cultivar la compasión","venue":"Universidad Autónoma de Madrid","date":"12 nov. 2014","qa":"Preguntas y respuestas"}
+ }
+}

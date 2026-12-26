@@ -1,0 +1,15 @@
+# Unified Python 3.12 dependencies for both long-video-headless (rough-cut)
+# and long-video-fine-edit-headless (fine-edit + built-in flying titles v1.1.0).
+#
+# Required runtime: Python 3.12.x, Node.js >= 18, FFmpeg/FFprobe with libass.
+numpy==2.5.5
+Pillow==13.0.0
+fonttools==4.69.1
+scenedetect==0.7.3
+faster-whisper==1.2.1
+OpenTimelineIO==0.18.1
+opencv-python-headless>=4.8,<5
+onnxruntime>=1.19.0
+sherpa-onnx>=1.10.0
+huggingface-hub>=0.25.0
+zstandard>=0.22,<1

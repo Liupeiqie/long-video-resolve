@@ -1,0 +1,52 @@
+{
+  "schema": "stage-map-v2",
+  "pipeline": "v2-deterministic-headless",
+  "commands_reference": "references/headless-commands.md",
+  "business_rules_reference": "references/business-rules.md",
+  "stages": {
+    "intake": {
+      "probe_script": "scripts/intake_probe.py",
+      "subscription_stage": "intake",
+      "api_stage": "intake"
+    },
+    "scenes": {
+      "packager_script": "scripts/scene_packager.py",
+      "screener_script": "scripts/stage1_cut_screener.py",
+      "subscription_stage": "stage1",
+      "api_stage": "stage1",
+      "compiler_command": "scripts/deterministic_compiler.py scenes",
+      "native_output": "reviews/scenes.json"
+    },
+    "decisions": {
+      "acoustics_script": "scripts/local_acoustics.py",
+      "planner_command": "scripts/boundary_adjudicator.py plan-perception",
+      "subscription_stage": "stage2",
+      "followups_stage": "stage2-followups",
+      "adjudicator_command": "scripts/boundary_adjudicator.py adjudicate",
+      "compiler_command": "scripts/deterministic_compiler.py decisions",
+      "native_output": "reviews/decisions.json"
+    },
+    "residual_review": {
+      "subscription_stage": "stage3",
+      "recut_stage": "stage3-recut",
+      "compiler_command": "scripts/deterministic_compiler.py residual",
+      "native_output": "reviews/residual.json"
+    },
+    "anchor_plan": {
+      "browse_command": "scripts/stage4_visual_coverage.py browse",
+      "subscription_stage": "stage4",
+      "compiler_command": "scripts/deterministic_compiler.py anchors",
+      "native_output": "reviews/anchors.json"
+    },
+    "picture_plan": {
+      "compiler_command": "scripts/deterministic_compiler.py picture",
+      "native_output": "reviews/picture.json"
+    },
+    "finish_check": {
+      "joins_script": "scripts/joins_evidence.py",
+      "subscription_stage": "stage6",
+      "compiler_command": "scripts/deterministic_compiler.py finish",
+      "native_output": "reviews/finish.json"
+    }
+  }
+}

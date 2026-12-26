@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "locale": "it",
+  "version": "20261201-rc19-33-layout-body-font-shadow-v1",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fixed_per_language": true,
+  "rows": [
+    {
+      "text": "Creato da IA",
+      "font": "Arial",
+      "style": "Bold",
+      "size": 0.027091397459165154,
+      "tracking": 1.0,
+      "center": [
+        0.8770833333333333,
+        0.0787037037037037
+      ]
+    },
+    {
+      "text": "Traduzione e lip sync",
+      "font": "Arial",
+      "style": "Regular",
+      "size": 0.016922727272727273,
+      "tracking": 1.0,
+      "center": [
+        0.8776041666666667,
+        0.04722222222222223
+      ]
+    },
+    {
+      "text": "Contenuti e scene reali",
+      "font": "Arial",
+      "style": "Regular",
+      "size": 0.01573098591549296,
+      "tracking": 1.0,
+      "center": [
+        0.8770833333333333,
+        0.020370370370370372
+      ]
+    }
+  ],
+  "approved_copy": {
+    "layout_lines": [
+      "Creato da IA",
+      "Traduzione e lip sync",
+      "Contenuti e scene reali"
+    ],
+    "approved_sha256": "3ee48058934b6862817493ac9c75810dce77fd3ac0b4d7ee9c693b69680130b2"
+  },
+  "native_row_bounds_px": [
+    [
+      1685,
+      982,
+      1904,
+      1011
+    ],
+    [
+      1685,
+      1021,
+      1904,
+      1044
+    ],
+    [
+      1685,
+      1050,
+      1904,
+      1067
+    ]
+  ],
+  "source": "embedded in the same verified 33 layout components"
+}

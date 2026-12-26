@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "category": "qa",
+  "subprofile": "qa.direct_dialogue",
+  "display_name": "问答 · 无口译同语种现场提问",
+  "difficulty_tier": "M",
+  "interpretation_default": "absent",
+  "enable_interpretation_pipeline": false,
+  "enable_stage3_residual": false,
+  "cut_scope": "edges_and_mic_gaps",
+  "unsubtitled_speech_default": "protect_interaction_or_clean_mic_gap",
+  "speaker_roles_policy": "qa_multi_speaker",
+  "interaction_detection_mode": "av_multicam",
+  "tibetan_recitation_policy": {
+    "enabled": true,
+    "detect_unsubtitled": true,
+    "detect_subtitled": true,
+    "subtitled_restore_mode": "replace_av_keep_subtitle",
+    "min_unsubtitled_seconds": 2.0
+  },
+  "anchor_thresholds": {
+    "min_anchor_gap_seconds": 2.0,
+    "gesture_filter_mode": "standard",
+    "max_gesture_anchors_per_hour": 100,
+    "browse_max_interval_s": 15.0,
+    "ordinary_camera_cut_as_anchor": false
+  },
+  "axis03_policy": "inserts_only",
+  "default_render_review_mp4": true,
+  "prompt_focus": [
+    "本片无现场口译，跳过口译删除与 Stage 3 残译复查",
+    "保留多说话人轮次硬边界（host/audience/lecturer），清理递麦无声等待空场，短句追问逐句独立成组"
+  ],
+  "video_category": "qa",
+  "video_subprofile": "qa.direct_dialogue",
+  "interpretation_policy": "absent",
+  "allowed_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "required_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "allow_interpretation_cuts": false,
+  "stage4_sample_interval_s": 15.0,
+  "qa_section_mode": "dialogue",
+  "policy_version": "20261211-content-contract-v1",
+  "policy_digest": "688aa32b19a7fa5678ec197108a873f159eef800f8bc67b80f39588e070eab27",
+  "stage_permissions": {
+    "intake": true,
+    "stage1": true,
+    "stage2": true,
+    "stage3": false,
+    "stage4": true,
+    "stage5": true,
+    "stage6": true,
+    "delivery": true
+  },
+  "allowed_cut_purposes": [
+    "empty_intro",
+    "packaged_intro",
+    "chapter_card",
+    "source_fade",
+    "extract_insert",
+    "subtitle_silent_tail",
+    "subtitle_silent_head",
+    "subtitle_gap_cleanup",
+    "nonsemantic_filler",
+    "automatic_short_shot",
+    "mic_gap"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "cases": {},
+  "recommended_scenarios": ["present", "absent", "complex-interaction", "independent-inserts"],
+  "note": "Use benchmark.py register or register-run with real media and optional independently human-verified reference. No fabricated paths or results."
+}

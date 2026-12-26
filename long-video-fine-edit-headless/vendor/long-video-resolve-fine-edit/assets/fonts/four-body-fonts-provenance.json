@@ -1,0 +1,38 @@
+{
+  "revision": "20261202-rc19-four-body-fonts-bundled-v1",
+  "correction": "2026-12-02-06",
+  "scope": "body-target-and-common-chinese",
+  "families": {
+    "Monaco": "e110b2fb6248c654878dee87e9805ac0b2afc8fab19099cf92bfe12ea085c028",
+    "Arial": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "Arial Unicode MS": "876af2cd4854644e7f3e7feb2f688997fdb3343c6df6693611209c9dfb47ccec"
+  },
+  "team_handoff_font_fingerprints": {
+    "tr": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "fr": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "uk": "876af2cd4854644e7f3e7feb2f688997fdb3343c6df6693611209c9dfb47ccec"
+  },
+  "sources": [
+    {
+      "family": "Arial Unicode MS",
+      "sha256": "876af2cd4854644e7f3e7feb2f688997fdb3343c6df6693611209c9dfb47ccec"
+    },
+    {
+      "family": "Arial",
+      "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9"
+    },
+    {
+      "family": "Monaco",
+      "sha256": "e110b2fb6248c654878dee87e9805ac0b2afc8fab19099cf92bfe12ea085c028"
+    },
+    {
+      "family": "Arial",
+      "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9"
+    }
+  ],
+  "all_existing_font_file_ids_unchanged": true,
+  "template_bytes_unchanged": true,
+  "reused_local_archives": true,
+  "network_download_performed": false,
+  "public_redistribution_authorized": false
+}

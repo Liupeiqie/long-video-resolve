@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "locale": "mn",
+  "version": "20261201-rc19-33-layout-body-font-shadow-v1",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fixed_per_language": true,
+  "rows": [
+    {
+      "text": "AI-аар үүсгэсэн",
+      "font": "PT Serif Caption",
+      "style": "Regular",
+      "size": 0.0257368275862069,
+      "tracking": 1.0,
+      "center": [
+        0.8619791666666667,
+        0.0796296296296296
+      ]
+    },
+    {
+      "text": "Орчуулга, уруулын хөдөлгөөн",
+      "font": "PT Serif Caption",
+      "style": "Regular",
+      "size": 0.013367368421052633,
+      "tracking": 1.0,
+      "center": [
+        0.8614583333333333,
+        0.04629629629629628
+      ]
+    },
+    {
+      "text": "Агуулга, дүрс бичлэг бүгд жинхэнэ",
+      "font": "PT Serif Caption",
+      "style": "Regular",
+      "size": 0.011518367346938776,
+      "tracking": 1.0,
+      "center": [
+        0.8619791666666667,
+        0.01944444444444442
+      ]
+    }
+  ],
+  "approved_copy": {
+    "layout_lines": [
+      "AI-аар үүсгэсэн",
+      "Орчуулга, уруулын хөдөлгөөн",
+      "Агуулга, дүрс бичлэг бүгд жинхэнэ"
+    ],
+    "approved_sha256": "5c6f06c8677ddb49738360f4f7d96e18ba51a328cff371667089da71b4101e74"
+  },
+  "native_row_bounds_px": [
+    [
+      1655,
+      983,
+      1904,
+      1012
+    ],
+    [
+      1654,
+      1024,
+      1904,
+      1039
+    ],
+    [
+      1655,
+      1053,
+      1904,
+      1067
+    ]
+  ],
+  "source": "embedded in the same verified 33 layout components"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "revision": "20261203-content-routing-33-v1",
+  "correction": "2026-12-03-03",
+  "source": "33 approved Q&A and course standards, 2026-12-02; user course definition, 2026-12-03",
+  "categories": {
+    "lecture": {"label": "演讲", "aliases": ["演讲", "lecture", "talk"], "seconds": [["target_course", 300], ["speaker", 60], ["chinese_course", 120]], "visible_left_roles": ["target_course", "speaker", "chinese_course"], "badge_languages": {"target_course": "target", "speaker": "target", "chinese_course": "zh"}},
+    "qa": {"label": "问答", "aliases": ["问答", "qa", "q&a", "q＆a"], "seconds": [["target_course", 300], ["speaker", 60], ["chinese_course", 120]], "visible_left_roles": ["target_course", "speaker", "chinese_course"], "badge_languages": {"target_course": "target", "speaker": "target", "chinese_course": "zh"}},
+    "course": {"label": "课程", "aliases": ["课程", "course", "lesson"], "seconds": [["target_course", 300], ["speaker", 60]], "visible_left_roles": ["speaker"], "badge_languages": {"target_course": "target", "speaker": "zh"}},
+    "other": {"label": "其他", "aliases": ["其他", "other"], "seconds": [], "visible_left_roles": [], "badge_languages": {}},
+    "mixed": {"label": "混合", "aliases": ["混合", "mixed"], "seconds": [], "visible_left_roles": [], "badge_languages": {}}
+  },
+  "known_course_series": ["多哈道歌", "优陀那经"],
+  "common_checks": ["source_and_return_integrity", "subtitle_alignment", "a1_level", "caption_empty_silence_tail6", "cut_edges", "subtitle_style", "final_av_review"],
+  "conditional_checks": {"inserts": "restore_at_bound_anchors", "audience": "use_only_for_identified_cut_issue", "events": "protect_only_verified_actual_events"},
+  "no_inference_from": ["folder_named_course", "subtitle_question_marks", "speaking_style", "old_green_marker"]
+}

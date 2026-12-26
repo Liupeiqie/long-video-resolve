@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "locale": "my",
+  "version": "20261203-rc19-my-badge-r1-tight-v1",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fixed_per_language": true,
+  "rows": [
+    {
+      "text": "AI ဖန်တီးမှု",
+      "font": "Myanmar Sangam MN",
+      "style": "Bold",
+      "size": 0.046,
+      "tracking": 1.0,
+      "center": [
+        0.8723958333333333,
+        0.10092592592592592
+      ]
+    },
+    {
+      "text": "ဘာသာပြန်၊ နှုတ်ခမ်းလှုပ်ရှားမှု",
+      "font": "Myanmar MN",
+      "style": "Regular",
+      "size": 0.018208735398679534,
+      "tracking": 1.0,
+      "center": [
+        0.8729166666666666,
+        0.05462962962962964
+      ]
+    },
+    {
+      "text": "အကြောင်းအရာ၊ ရိုက်ကူးမှု အစစ်",
+      "font": "Myanmar MN",
+      "style": "Regular",
+      "size": 0.01638225322807662,
+      "tracking": 1.0,
+      "center": [
+        0.8729166666666666,
+        0.02314814814814814
+      ]
+    }
+  ],
+  "approved_copy": {
+    "layout_lines": [
+      "AI ဖန်တီးမှု",
+      "ဘာသာပြန်၊ နှုတ်ခမ်းလှုပ်ရှားမှု",
+      "အကြောင်းအရာ၊ ရိုက်ကူးမှု အစစ်"
+    ],
+    "approved_sha256": "bdf077151c5ecd4b3ce1bb6da33c90199d1ae49a40f8fb224f1605eb511b9725"
+  },
+  "native_row_bounds_px": [
+    [
+      1676,
+      938,
+      1903,
+      998
+    ],
+    [
+      1676,
+      1007,
+      1904,
+      1034
+    ],
+    [
+      1676,
+      1043,
+      1904,
+      1067
+    ]
+  ],
+  "source": "embedded in the same verified 33 layout components",
+  "row1_word_spacing": 3.75
+}

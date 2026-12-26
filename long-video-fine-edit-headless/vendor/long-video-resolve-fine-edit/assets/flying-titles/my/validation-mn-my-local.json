@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "locale": "my",
+  "version": "my-two-line-speaker-20261128-v1",
+  "status": "offline-changed-pending-native",
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "cf04fed1ad339002a21ef19a8f5a3373dba9bc28e49b7497d36a52709a2438ae"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "4ba516956da9ea50d7174e86103c98e910704d48cf7e9c10318fe8eed5e77fd1"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "2b1800313abb88c1ea7543e75bf8354af4e7624104682b96c63908f0b4fdca64"
+    }
+  },
+  "speaker_target_lines": 1,
+  "speaker_total_lines": 2,
+  "speaker_chinese_fixed": "Microsoft YaHei Light 29",
+  "name_verbatim": true,
+  "native_rendered": false,
+  "save_reopen_checked": false,
+  "source_native_geometry": "Existing 20261127 font/bounds reference only; new compact geometry is pending actual native readback.",
+  "corner_badges_unchanged": true,
+  "automatic_apply": false,
+  "reason": "User is using Resolve; this turn continues local files only.",
+  "date_size_before": 0.028368421052631577,
+  "date_size_after": 0.0176,
+  "date_optical_reference": "Match Myanmar base-letter body scale; total combining-mark envelope is not a body-size reference.",
+  "date_native_match_verified": false
+}

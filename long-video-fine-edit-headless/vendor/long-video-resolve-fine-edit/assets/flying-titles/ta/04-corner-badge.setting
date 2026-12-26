@@ -1,0 +1,64 @@
+{ Tools = ordered() { CornerBadgeTA = MacroOperator { Outputs = { MainOutput1 = InstanceOutput { SourceOp = "Merge3", Source = "Output" } }, Tools = ordered() {
+Text1 = TextPlus {
+          Inputs = {
+HorizontalJustificationNew = Input { Value = 3.0 },
+LineSpacing = Input { Value = 1.0 },
+            UseFrameFormatSettings = Input { Value = 1 },
+            StyledText = Input { Value = "AI உருவாக்கம்" },
+            Font = Input { Value = "Nirmala UI" },
+            Style = Input { Value = "Bold" },
+            Size = Input { Value = 0.026770998161326144 },
+            Center = Input { Value = { 0.8604166666666666, 0.07777777777777778 } },
+            HorizontalLeftCenterRight = Input { Value = -1 },
+            VerticalJustificationNew = Input { Value = 3.0 },
+            CharacterSpacing = Input { Value = 1.0 },
+WordSpacing = Input { Value = 1.0 },
+HorizontallyJustified = Input { Value = 0.0 },
+          },
+
+ViewInfo = OperatorInfo { Pos = { 110, 90 } },
+},
+Text2 = TextPlus {
+          Inputs = {
+HorizontalJustificationNew = Input { Value = 3.0 },
+LineSpacing = Input { Value = 1.0 },
+            UseFrameFormatSettings = Input { Value = 1 },
+            StyledText = Input { Value = "மொழிபெயர்ப்பு, உதட்டசைவு" },
+            Font = Input { Value = "Nirmala UI" },
+            Style = Input { Value = "Regular" },
+            Size = Input { Value = 0.013688520710059172 },
+            Center = Input { Value = { 0.8598958333333333, 0.04351851851851851 } },
+            HorizontalLeftCenterRight = Input { Value = -1 },
+            VerticalJustificationNew = Input { Value = 3.0 },
+            CharacterSpacing = Input { Value = 1.0 },
+WordSpacing = Input { Value = 1.0 },
+HorizontallyJustified = Input { Value = 0.0 },
+          },
+
+ViewInfo = OperatorInfo { Pos = { 110, 90 } },
+},
+Text3 = TextPlus {
+          Inputs = {
+HorizontalJustificationNew = Input { Value = 3.0 },
+LineSpacing = Input { Value = 1.0 },
+            UseFrameFormatSettings = Input { Value = 1 },
+            StyledText = Input { Value = "உள்ளடக்கமும் காட்சிகளும் உண்மை" },
+            Font = Input { Value = "Nirmala UI" },
+            Style = Input { Value = "Regular" },
+            Size = Input { Value = 0.01085925187032419 },
+            Center = Input { Value = { 0.8604166666666666, 0.01944444444444443 } },
+            HorizontalLeftCenterRight = Input { Value = -1 },
+            VerticalJustificationNew = Input { Value = 3.0 },
+            CharacterSpacing = Input { Value = 1.0 },
+WordSpacing = Input { Value = 1.0 },
+HorizontallyJustified = Input { Value = 0.0 },
+          },
+
+ViewInfo = OperatorInfo { Pos = { 110, 90 } },
+},
+Canvas = Background { Inputs = { UseFrameFormatSettings = Input { Value = 1 }, TopLeftAlpha = Input { Value = 0 } } },
+Merge1 = Merge { Inputs = { Background = Input { SourceOp = "Canvas", Source = "Output" }, Foreground = Input { SourceOp = "Text1", Source = "Output" } } },
+Merge2 = Merge { Inputs = { Background = Input { SourceOp = "Merge1", Source = "Output" }, Foreground = Input { SourceOp = "Text2", Source = "Output" } } },
+Merge3 = Merge { Inputs = { Background = Input { SourceOp = "Merge2", Source = "Output" }, Foreground = Input { SourceOp = "Text3", Source = "Output" } } },
+
+} } }, ActiveTool = "CornerBadgeTA" }

@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "locale": "id",
+  "language": "印尼语",
+  "version": "20261203-rc19-venue-natural-spacing-v1-id",
+  "raster": [
+    1920,
+    1080
+  ],
+  "text_direction": "ltr",
+  "status": "resolve-tested",
+  "evidence": "validation-left-20261202.json",
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "8ebfd48e20abe998bbce08b2595c1aedeffc1c175a2706c7e778c3ac74d168ef"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "5dbf13cbee2b311aaf21c45d02a6bc9ddf5185353dcf08020e53fa151e338174"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "17c49411f907e5aa576779aa1f49e1ffa39f3b6351be9c4f100c08e3c9c82697"
+    }
+  },
+  "styles": {
+    "target_course": {
+      "topic": {
+        "font": "Impact",
+        "style": "Regular",
+        "size": 0.03020833333333333,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.025520833333333336,
+        "center_y": 0.30833333333333335
+      },
+      "venue": {
+        "font": "Tw Cen MT",
+        "style": "Regular",
+        "size": 0.02374136008918618,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.025,
+        "center_y": 0.26944444444444443
+      },
+      "date": {
+        "font": "Tw Cen MT",
+        "style": "Regular",
+        "size": 0.02374136008918618,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.19166666666666668,
+        "center_y": 0.26944444444444443
+      }
+    },
+    "speaker": {
+      "target_name": {
+        "font": "Calibri",
+        "style": "Bold",
+        "size": 0.018292682926829267,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.025520833333333336,
+        "center_y": 0.3074074074074074
+      },
+      "chinese_name": {
+        "font": "Microsoft YaHei",
+        "style": "Light",
+        "size": 0.023344878671775184,
+        "tracking": 1.05,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.026041666666666668,
+        "center_y": 0.26944444444444443
+      }
+    },
+    "chinese_course": {
+      "topic": {
+        "font": "Microsoft YaHei",
+        "style": "Regular",
+        "size": 0.02852142857142857,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.026041666666666668,
+        "center_y": 0.3074074074074074
+      },
+      "venue": {
+        "font": "Microsoft YaHei",
+        "style": "Light",
+        "size": 0.020923076923076954,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.026041666666666668,
+        "center_y": 0.26851851851851855
+      },
+      "date": {
+        "font": "Microsoft YaHei",
+        "style": "Light",
+        "size": 0.020923076923076954,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.12291666666666669,
+        "center_y": 0.26851851851851855
+      }
+    }
+  },
+  "layout": {
+    "reference": "33-compact-20261202",
+    "title_max_lines": 1,
+    "automatic_shrink": false,
+    "preserve_translation_linebreaks": true,
+    "left_block_required": true,
+    "fixed_chinese": false,
+    "speaker_target_lines": 1,
+    "speaker_width_policy": "left-aligned-within-640",
+    "max_right_px": 640,
+    "subtitle_region_px": [
+      240,
+      840,
+      1535,
+      1072
+    ],
+    "left_bar": {
+      "target_course": {
+        "center_x": 0.0140625,
+        "center_y": 0.28981481481481486,
+        "height": 0.07777777777777778
+      },
+      "speaker": {
+        "center_x": 0.0140625,
+        "center_y": 0.2861111111111111,
+        "height": 0.07037037037037037
+      },
+      "chinese_course": {
+        "center_x": 0.0140625,
+        "center_y": 0.28935185185185186,
+        "height": 0.07685185185185185
+      }
+    },
+    "combined_metadata": {},
+    "metadata_baseline_required": true,
+    "font_size_changes_authorized": {
+      "date": "same as venue; no automatic shrink"
+    },
+    "metadata_equal_size": true,
+    "max_bottom_px": 803,
+    "algorithm_version": "native-33-compact-v2",
+    "topic_lines": 1,
+    "metadata_max_gap_px": 480,
+    "layout_constraints_sha256": "a4ac1a3e656009da658e930eb677bcd6de2dbd644c96db2dd06a33a008b17c6a",
+    "metadata_venue_keep_natural_tracking": true
+  },
+  "missing_fonts": [],
+  "parent_version": "20261201-rc19-33-layout-body-font-shadow-v1-id",
+  "left_block_policy": "native-33-compact-v2",
+  "corner_badges": {
+    "chinese": {
+      "spec": "chinese-corner-badge.json",
+      "spec_sha256": "513d42390f50d5b674de4710d05c4a231b1e97d117f104d49a3f69b7a708e073",
+      "template": "05-chinese-corner-badge.setting",
+      "template_sha256": "0defb60d541b72d174d49ba8654d726f2350863d036e8bf8ca2afb6aadf66ad9",
+      "macro": "CornerBadgeIDZH",
+      "embedded_in": [
+        "chinese_course"
+      ]
+    },
+    "target": {
+      "spec": "corner-badge.json",
+      "spec_sha256": "2c6e0d2136c123db535d6250f6a6bd4cf8d80f2e55b40c71df9a6cf0535a3ed9",
+      "template": "04-corner-badge.setting",
+      "template_sha256": "16bc0cf41a02a70ef1dcdef064fa1376d9de2d5eba4a7541d818261efd307b6f",
+      "macro": "CornerBadgeID",
+      "embedded_in": [
+        "target_course",
+        "speaker"
+      ]
+    }
+  },
+  "left_block_evidence": "validation-left-20261202.json",
+  "local_update": "20261202-rc19-layout-contract-cadence-v1",
+  "native_component_status": "final-baked-template-import-export-glyph-save-reopen-verified; per-course-fit-required",
+  "layout_adoption": {
+    "status": "adopted-template-module",
+    "date": "2026-12-02",
+    "source": "approved visual design",
+    "per_course_native_fit_required": true,
+    "actual_course_subtitles_verified": false,
+    "native_saved_reopened": true
+  },
+  "corner_badge_evidence": "validation-badges-33-20261201.json",
+  "previous_left_native_evidence": "validation-33-20261201.json"
+}

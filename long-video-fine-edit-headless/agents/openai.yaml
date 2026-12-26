@@ -1,0 +1,4 @@
+interface:
+  display_name: "headless精剪工程化"
+  short_description: "使用 RC19 精剪多语种回片，并在达芬奇审阅原生双语字幕"
+  default_prompt: "用 $long-video-fine-edit-headless 核验一份回片交接，按固定步骤精剪、补证并续跑到渲染前审阅。"

@@ -1,0 +1,11 @@
+Myanmar Sangam MN.ttc
+Original embedded font notices. Original product license applies.
+Bundled at user request 2026-12-02-15; this bundle does not grant additional font rights.
+SHA256: 3772190509b76977ec1c57120e1bc6c78dab0551d6a448dde95fbe25092c1504
+
+Face 0 / MyanmarSangamMN
+Copyright (c) 2010 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved.
+
+Face 1 / MyanmarSangamMN-Bold
+Copyright (c) 2010 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved.
+

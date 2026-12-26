@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "locale": "my",
+  "version": "my-two-line-speaker-adopted-20261128-v3",
+  "status": "adopted-native-tested-templates",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fps": 50,
+  "native_resolve": [
+    21,
+    2,
+    0,
+    6,
+    ""
+  ],
+  "components": {
+    "target_course": {
+      "template": {
+        "path": "01-target_course.setting",
+        "sha256": "cf04fed1ad339002a21ef19a8f5a3373dba9bc28e49b7497d36a52709a2438ae"
+      },
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙缅两行与测试工程归档_20261128/native-preview/native-v1/my-target_course.png",
+        "sha256": "ccd364db315572c2f141bccca3a168e845559d79934000b1f47803a982b7dff6"
+      },
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙缅两行与测试工程归档_20261128/native-preview/native-v1/my-target_course-native.comp",
+        "sha256": "232ab14e789343fec05c45fc722d235620de5d4f5db070a38d302973252ede0b"
+      },
+      "saved_reopened": true,
+      "native_fields_match_current_template": true,
+      "source": "20261128 corrected component; saved and reopened"
+    },
+    "speaker": {
+      "template": {
+        "path": "02-speaker.setting",
+        "sha256": "37e25b1e32725955acb5c3ea9611675e63eab786ad3c344b601d6b04c29fbcaa"
+      },
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙缅两行与测试工程归档_20261128/native-preview/native-v1/my-speaker.png",
+        "sha256": "2eb1e9e99eaa43fe222ffe52b5d59700ea113f85b0dba686f0c5be82cd6cc21e"
+      },
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙缅两行与测试工程归档_20261128/native-preview/native-v1/my-speaker-native.comp",
+        "sha256": "7de5d556cc6d3efcc8cc9e9207f14344e11aa7086512aa8929fcc6eb349bc49d"
+      },
+      "saved_reopened": true,
+      "native_fields_match_current_template": true,
+      "source": "20261128 corrected component; saved and reopened"
+    },
+    "chinese_course": {
+      "template": {
+        "path": "03-chinese_course.setting",
+        "sha256": "2b1800313abb88c1ea7543e75bf8354af4e7624104682b96c63908f0b4fdca64"
+      },
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙缅模板采用与全局同步_20261128/native-unchanged-v1/my-chinese_course.png",
+        "sha256": "2953cd6ccf24d84fa4a66f4b3de039611c81f5cd3c276fb45ed39386658cc6a6"
+      },
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙缅模板采用与全局同步_20261128/native-unchanged-v1/my-chinese_course-native.comp",
+        "sha256": "760d16753ba634fc10b6d7b7b468f44819093dfa13c4a29593f05342468363f5"
+      },
+      "saved_reopened": true,
+      "native_fields_match_current_template": true,
+      "source": "unchanged template; fresh exact-field native check and save/reopen"
+    }
+  },
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "cf04fed1ad339002a21ef19a8f5a3373dba9bc28e49b7497d36a52709a2438ae"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "37e25b1e32725955acb5c3ea9611675e63eab786ad3c344b601d6b04c29fbcaa"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "2b1800313abb88c1ea7543e75bf8354af4e7624104682b96c63908f0b4fdca64"
+    }
+  },
+  "corner_badges": {
+    "target": {
+      "spec": "corner-badge.json",
+      "spec_sha256": "becf225f51ae0d637b98ccd33815050b69cf778c04871f2fe83a6a3fb48e8b05",
+      "template": "04-corner-badge.setting",
+      "template_sha256": "4e3da66dbdcb8130fc60fd7fa7a734ffacfe2c0ec679dd50ccd16a1e263c9031",
+      "macro": "CornerBadgeMY",
+      "embedded_in": [
+        "target_course",
+        "speaker"
+      ]
+    },
+    "chinese": {
+      "spec": "chinese-corner-badge.json",
+      "spec_sha256": "01fa6de3ec759ee0fe55905159c2108e30dd75dcb4c57290c9354a35cda193e6",
+      "template": "05-chinese-corner-badge.setting",
+      "template_sha256": "4e6f8979e8da45247a66f4a9641ce8fcc5c4157ccaf3b143d06efc8e7457e09b",
+      "macro": "CornerBadgeZH",
+      "embedded_in": [
+        "chinese_course"
+      ]
+    }
+  },
+  "user_layout_adopted": true,
+  "saved_reopened": true,
+  "per_course_native_fit_required": true,
+  "actual_course_subtitles_verified": false,
+  "scope": "Template adoption uses 3 corrected native components and 3 unchanged-template freshly verified components. Unchanged components received a fresh isolated native check; no course writes."
+}

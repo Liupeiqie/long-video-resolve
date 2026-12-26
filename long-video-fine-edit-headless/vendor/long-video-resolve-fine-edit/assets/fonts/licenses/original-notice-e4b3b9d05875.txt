@@ -1,0 +1,17 @@
+msyh.ttc
+Original embedded font notices. Original product license applies.
+Bundled at user request 2026-12-02-15; this bundle does not grant additional font rights.
+SHA256: e4b3b9d058750fb80899c24f68e35beda606ca92694eff0e9f7f91eec7a846aa
+
+Face 0 / MicrosoftYaHei, MicrosoftYaHeiRegular
+© 2016 微软公司版权所有 © 2016 北京北大方正电子有限公司部分版权所有
+© 2017  Microsoft Corporation. All Rights Reserved. Portions © 2017 Beijing Founder Electronics Co. Ltd. All Rights Reserved.
+Microsoft supplied font. You may use this font to create, display and print content as permitted by the license terms, or terms of use, of the Microsoft product, service or content in which this font was included. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content. Any other use is prohibited.
+http://www.microsoft.com/typography/fonts
+
+Face 1 / MicrosoftYaHeiUI, MicrosoftYaHeiUIRegular
+© 2016 微软公司版权所有 © 2016 北京北大方正电子有限公司部分版权所有
+© 2017  Microsoft Corporation. All Rights Reserved. Portions © 2017 Beijing Founder Electronics Co. Ltd. All Rights Reserved.
+Microsoft supplied font. You may use this font to create, display and print content as permitted by the license terms, or terms of use, of the Microsoft product, service or content in which this font was included. You may only (i) embed this font in content as permitted by the embedding restrictions included in this font; and (ii) temporarily download this font to a printer or other output device to help print content. Any other use is prohibited.
+http://www.microsoft.com/typography/fonts
+

@@ -1,0 +1,53 @@
+{
+  "schema": 2,
+  "locale": "zh",
+  "version": "user-standard-cn-ai-light19-20261127",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fixed_per_language": true,
+  "standard_points": 19,
+  "rows": [
+    {
+      "text": "翻译与口型由AI生成",
+      "font": "Microsoft YaHei",
+      "style": "Light",
+      "size": 0.016720000000000002,
+      "tracking": 1.0,
+      "center": [
+        0.9013541666666667,
+        0.044703703703703704
+      ]
+    },
+    {
+      "text": "内容及场景均为真实",
+      "font": "Microsoft YaHei",
+      "style": "Light",
+      "size": 0.016720000000000002,
+      "tracking": 1.0,
+      "center": [
+        0.9008333333333333,
+        0.019592592592592592
+      ]
+    }
+  ],
+  "native_row_bounds_px": [
+    [
+      1730,
+      1022,
+      1904,
+      1043
+    ],
+    [
+      1730,
+      1049,
+      1904,
+      1070
+    ]
+  ],
+  "right_px": 1904,
+  "bottom_px": 1070,
+  "row_gap_px": 6,
+  "edge_tolerance_px": 2
+}

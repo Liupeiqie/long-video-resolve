@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "policy": "native-subtitle-style-v1",
+  "scope": "resolve-native-subtitle-track",
+  "raster": [
+    1920,
+    1080
+  ],
+  "units": "Resolve Inspector display units; not Premiere points or Fusion Text+ Size",
+  "changes_caption_text_or_timing": false,
+  "cross_locale_fallback": false,
+  "locale": "id",
+  "language": "印尼语",
+  "status": "reference-approved",
+  "settings": {
+    "font": "Noto Sans SC",
+    "style": "Regular",
+    "fill_color": "#FFFFFF",
+    "size": 45,
+    "line_spacing": -5,
+    "character_spacing": 0,
+    "font_case": "mixed",
+    "horizontal_alignment": "center",
+    "outline_color": "#FFFFFF",
+    "outline_size": 1,
+    "outline_outside_only": true,
+    "position_x": 960,
+    "position_y": 30,
+    "scale_x": 1,
+    "scale_y": 1,
+    "scale_linked": true,
+    "opacity_percent": 100,
+    "anchor": "bottom-center",
+    "shadow_enabled": true,
+    "shadow_color": "#000000",
+    "shadow_offset_x": 3,
+    "shadow_offset_y": -3,
+    "shadow_blur": 4,
+    "shadow_opacity_percent": 100
+  },
+  "source": {
+    "kind": "user-resolve-inspector-screenshot",
+    "date": "2026-11-28",
+    "sha256": "1edd313a76aeda9912fb6327f780440395c601614814f7bafc2a1b9caeeb826c",
+    "image": "reference-inspector.png",
+    "matches_existing_reference": "references/fine-edit-workflow.md#512-换行后的达芬奇字幕提示"
+  },
+  "validation": {
+    "values_transcribed_and_compared": true,
+    "resolve_native_verified": false,
+    "applied_to_formal_course": false
+  },
+  "pending": [
+    "本轮未重新在独立 Resolve 字幕测试轴写入、播放及保存重开；应用到各课仍须当前轨回读"
+  ]
+}

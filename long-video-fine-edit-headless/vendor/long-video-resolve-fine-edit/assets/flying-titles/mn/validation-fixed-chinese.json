@@ -1,0 +1,183 @@
+{
+  "policy": "native-left-rectangle-v2-fixed-cn",
+  "version": "mn-short-authentic-1080left-rc18-v5-fixed-cn",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fps": 50,
+  "native_resolve": [
+    21,
+    2,
+    0,
+    6
+  ],
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "5ff8c67e3034a0815f7fe4bb3ef3a453cea11394c96b21b8b8363ce0c0330083"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "a4bb85bb4af88d0f3fc0debfd14127d99c446c3414ef479a71a2b3c757e2d005"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "64373c4fafbd0432365813d3de3e919834572b3337baf590ba8403aff015fb7f"
+    }
+  },
+  "status": "reference-layout-native-tested",
+  "reference_text_only": true,
+  "measurements": {
+    "target_course": {
+      "native_bounds": [
+        [
+          48,
+          704,
+          565,
+          798
+        ],
+        [
+          48,
+          810,
+          565,
+          840
+        ]
+      ],
+      "visible_edges": {
+        "visible_fill_x": [
+          [
+            49,
+            564
+          ],
+          [
+            50,
+            564
+          ],
+          [
+            49,
+            564
+          ]
+        ],
+        "left_difference_px": 1,
+        "right_difference_px": 0,
+        "fill_threshold": 32
+      },
+      "chinese_fixed_actual_export": {},
+      "saved_reopened": true,
+      "preview": "previews/fixed-chinese/mn-text-target_course.png",
+      "preview_sha256": "5977741caa3a7dbc017c2f5c925f335ff429b3866bc97a4a605626897945fe6d"
+    },
+    "speaker": {
+      "native_bounds": [
+        [
+          48,
+          697,
+          228,
+          746
+        ],
+        [
+          48,
+          758,
+          228,
+          785
+        ]
+      ],
+      "visible_edges": {
+        "visible_fill_x": [
+          [
+            49,
+            227
+          ],
+          [
+            50,
+            227
+          ],
+          [
+            50,
+            226
+          ]
+        ],
+        "left_difference_px": 1,
+        "right_difference_px": 1,
+        "fill_threshold": 32
+      },
+      "chinese_fixed_actual_export": {
+        "chinese_name": {
+          "font": "Microsoft YaHei",
+          "style": "Light",
+          "size": 0.022,
+          "tracking": 1.0,
+          "word_spacing": 1.0,
+          "h_justify": 0.0
+        }
+      },
+      "saved_reopened": true,
+      "preview": "previews/fixed-chinese/mn-text-speaker.png",
+      "preview_sha256": "5ebe5ac6dabce30c0eeed44c0d6d5ba25132999886c8f4c564236e236f6daea8"
+    },
+    "chinese_course": {
+      "native_bounds": [
+        [
+          48,
+          711,
+          383,
+          750
+        ],
+        [
+          48,
+          769,
+          383,
+          792
+        ]
+      ],
+      "visible_edges": {
+        "visible_fill_x": [
+          [
+            50,
+            382
+          ],
+          [
+            50,
+            382
+          ]
+        ],
+        "left_difference_px": 0,
+        "right_difference_px": 0,
+        "fill_threshold": 32
+      },
+      "chinese_fixed_actual_export": {
+        "topic": {
+          "font": "Adobe Heiti Std",
+          "style": "R",
+          "size": 0.0243243243243243,
+          "word_spacing": 1.0,
+          "h_justify": 0.0
+        },
+        "venue": {
+          "font": "Microsoft YaHei",
+          "style": "Light",
+          "size": 0.018,
+          "tracking": 1.0,
+          "word_spacing": 1.0,
+          "h_justify": 0.0
+        },
+        "date": {
+          "font": "Microsoft YaHei",
+          "style": "Light",
+          "size": 0.0117,
+          "tracking": 1.0,
+          "word_spacing": 1.0,
+          "h_justify": 0.0
+        }
+      },
+      "saved_reopened": true,
+      "preview": "previews/fixed-chinese/mn-text-chinese_course.png",
+      "preview_sha256": "4b19a44264e7694a9efb0e2e9dd1d4553b58ea77301e5808dc47699647b1da36"
+    }
+  },
+  "fixed_chinese_style_sha256": "d66f9c5e63167e0b3c6963a2325f03be0a5f32b2cfb7fbcbf4a2d4f49c94e874",
+  "corner_badges": "unchanged approved v5 or own-language source",
+  "per_course_fit_required": true,
+  "actual_course_subtitles_verified": false
+}

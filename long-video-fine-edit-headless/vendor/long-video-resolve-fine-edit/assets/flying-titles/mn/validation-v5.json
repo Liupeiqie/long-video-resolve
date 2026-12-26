@@ -1,0 +1,1779 @@
+{
+  "schema": 1,
+  "status": "resolve-tested",
+  "time": "2026-11-26T23:16:56.528512+08:00",
+  "resolve_version": [
+    21,
+    2,
+    0,
+    6,
+    ""
+  ],
+  "raster": [
+    1920,
+    1080
+  ],
+  "fps": 50,
+  "project": "蒙缅短句定稿模板_v5_20261126",
+  "font_check": {
+    "mn": {
+      "status": "fonts-visible-to-resolve",
+      "missing": [],
+      "fonts": [
+        {
+          "font": "Adobe Heiti Std",
+          "style": "R",
+          "path": "<LOCAL_WORKSPACE>/Library/Fonts/AdobeHeitiStd-Regular.otf"
+        },
+        {
+          "font": "Microsoft YaHei",
+          "style": "Light",
+          "path": "<LOCAL_WORKSPACE>/Library/Fonts/msyhl.ttc"
+        },
+        {
+          "font": "PT Mono",
+          "style": "Regular",
+          "path": "/System/Library/Fonts/Supplemental/PTMono.ttc"
+        },
+        {
+          "font": "PT Serif Caption",
+          "style": "Regular",
+          "path": "/System/Library/Fonts/Supplemental/PTSerifCaption.ttc"
+        },
+        {
+          "font": "Phosphate",
+          "style": "Solid",
+          "path": "/System/Library/Fonts/Supplemental/Phosphate.ttc"
+        }
+      ],
+      "glyph_and_layout_check": "See the language pack validation receipt; discovery is not render verification."
+    },
+    "my": {
+      "status": "fonts-visible-to-resolve",
+      "missing": [],
+      "fonts": [
+        {
+          "font": "Adobe Heiti Std",
+          "style": "R",
+          "path": "<LOCAL_WORKSPACE>/Library/Fonts/AdobeHeitiStd-Regular.otf"
+        },
+        {
+          "font": "Microsoft YaHei",
+          "style": "Light",
+          "path": "<LOCAL_WORKSPACE>/Library/Fonts/msyhl.ttc"
+        },
+        {
+          "font": "Myanmar MN",
+          "style": "Regular",
+          "path": "/System/Library/Fonts/Supplemental/Myanmar MN.ttc"
+        },
+        {
+          "font": "Myanmar Sangam MN",
+          "style": "Bold",
+          "path": "/System/Library/Fonts/Supplemental/Myanmar Sangam MN.ttc"
+        },
+        {
+          "font": "Myanmar Sangam MN",
+          "style": "Regular",
+          "path": "/System/Library/Fonts/Supplemental/Myanmar Sangam MN.ttc"
+        },
+        {
+          "font": "PT Mono",
+          "style": "Regular",
+          "path": "/System/Library/Fonts/Supplemental/PTMono.ttc"
+        }
+      ],
+      "glyph_and_layout_check": "See the language pack validation receipt; discovery is not render verification."
+    }
+  },
+  "rows": [
+    {
+      "locale": "mn",
+      "variant": "reference",
+      "kind": "target_course",
+      "frames": [
+        180000,
+        180200
+      ],
+      "timeline_id": "sample-c2de5e7fa00d",
+      "clip_id": "sample-6d5211ef20c7",
+      "one_editable_comp": true,
+      "badge_bounds_px": [
+        [
+          1604,
+          985,
+          1903,
+          1020
+        ],
+        [
+          1604,
+          1026,
+          1904,
+          1046
+        ],
+        [
+          1604,
+          1052,
+          1903,
+          1070
+        ]
+      ],
+      "main_bounds_px": [
+        [
+          46,
+          700,
+          563,
+          794
+        ],
+        [
+          50,
+          810,
+          366,
+          840
+        ],
+        [
+          392,
+          810,
+          563,
+          834
+        ]
+      ],
+      "left_layout": {
+        "before_bounds_px": [
+          [
+            46,
+            700,
+            563,
+            794
+          ],
+          [
+            50,
+            810,
+            366,
+            840
+          ],
+          [
+            394,
+            810,
+            565,
+            834
+          ]
+        ],
+        "after_bounds_px": [
+          [
+            46,
+            700,
+            563,
+            794
+          ],
+          [
+            50,
+            810,
+            366,
+            840
+          ],
+          [
+            392,
+            810,
+            563,
+            834
+          ]
+        ],
+        "main_width_limit_px": 640
+      },
+      "title_subtitle_gap_px": 20,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/resolve-mn-reference-target_course.png",
+      "saved_reopen_readback": true
+    },
+    {
+      "locale": "mn",
+      "variant": "reference",
+      "kind": "speaker",
+      "frames": [
+        180200,
+        180400
+      ],
+      "timeline_id": "sample-c2de5e7fa00d",
+      "clip_id": "sample-3311ad27cf57",
+      "one_editable_comp": true,
+      "badge_bounds_px": [
+        [
+          1604,
+          985,
+          1903,
+          1020
+        ],
+        [
+          1604,
+          1026,
+          1904,
+          1046
+        ],
+        [
+          1604,
+          1052,
+          1903,
+          1070
+        ]
+      ],
+      "main_bounds_px": [
+        [
+          48,
+          705,
+          469,
+          735
+        ],
+        [
+          48,
+          747,
+          469,
+          807
+        ]
+      ],
+      "left_layout": {
+        "before_bounds_px": [
+          [
+            47,
+            706,
+            468,
+            736
+          ],
+          [
+            47,
+            758,
+            227,
+            785
+          ]
+        ],
+        "after_bounds_px": [
+          [
+            48,
+            705,
+            469,
+            735
+          ],
+          [
+            48,
+            747,
+            469,
+            807
+          ]
+        ],
+        "main_width_limit_px": null
+      },
+      "title_subtitle_gap_px": 53,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/resolve-mn-reference-speaker.png",
+      "saved_reopen_readback": true
+    },
+    {
+      "locale": "mn",
+      "variant": "reference",
+      "kind": "chinese_course",
+      "frames": [
+        180400,
+        180600
+      ],
+      "timeline_id": "sample-c2de5e7fa00d",
+      "clip_id": "sample-f9bc510b746e",
+      "one_editable_comp": true,
+      "badge_bounds_px": [
+        [
+          1604,
+          994,
+          1904,
+          1029
+        ],
+        [
+          1604,
+          1035,
+          1903,
+          1070
+        ]
+      ],
+      "main_bounds_px": [
+        [
+          49,
+          710,
+          393,
+          750
+        ],
+        [
+          47,
+          769,
+          153,
+          792
+        ],
+        [
+          282,
+          772,
+          393,
+          791
+        ]
+      ],
+      "left_layout": {
+        "before_bounds_px": [
+          [
+            49,
+            710,
+            393,
+            750
+          ],
+          [
+            47,
+            769,
+            153,
+            792
+          ],
+          [
+            282,
+            772,
+            393,
+            791
+          ]
+        ],
+        "after_bounds_px": [
+          [
+            49,
+            710,
+            393,
+            750
+          ],
+          [
+            47,
+            769,
+            153,
+            792
+          ],
+          [
+            282,
+            772,
+            393,
+            791
+          ]
+        ],
+        "main_width_limit_px": 640
+      },
+      "title_subtitle_gap_px": 68,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/resolve-mn-reference-chinese_course.png",
+      "saved_reopen_readback": true
+    },
+    {
+      "locale": "mn",
+      "variant": "long-edited",
+      "kind": "target_course",
+      "frames": [
+        180600,
+        180800
+      ],
+      "timeline_id": "sample-c2de5e7fa00d",
+      "clip_id": "sample-eb6a4a15cfb4",
+      "one_editable_comp": true,
+      "badge_bounds_px": [
+        [
+          1604,
+          985,
+          1903,
+          1020
+        ],
+        [
+          1604,
+          1026,
+          1904,
+          1046
+        ],
+        [
+          1604,
+          1052,
+          1903,
+          1070
+        ]
+      ],
+      "main_bounds_px": [
+        [
+          46,
+          707,
+          531,
+          794
+        ],
+        [
+          48,
+          810,
+          419,
+          840
+        ],
+        [
+          443,
+          810,
+          614,
+          834
+        ]
+      ],
+      "left_layout": {
+        "before_bounds_px": [
+          [
+            46,
+            707,
+            531,
+            794
+          ],
+          [
+            48,
+            810,
+            419,
+            840
+          ],
+          [
+            441,
+            810,
+            612,
+            834
+          ]
+        ],
+        "after_bounds_px": [
+          [
+            46,
+            707,
+            531,
+            794
+          ],
+          [
+            48,
+            810,
+            419,
+            840
+          ],
+          [
+            443,
+            810,
+            614,
+            834
+          ]
+        ],
+        "main_width_limit_px": 640
+      },
+      "title_subtitle_gap_px": 20,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/resolve-mn-long-edited-target_course.png",
+      "saved_reopen_readback": true
+    },
+    {
+      "locale": "mn",
+      "variant": "long-edited",
+      "kind": "speaker",
+      "frames": [
+        180800,
+        181000
+      ],
+      "timeline_id": "sample-c2de5e7fa00d",
+      "clip_id": "sample-6062b0f1efc4",
+      "one_editable_comp": true,
+      "badge_bounds_px": [
+        [
+          1604,
+          985,
+          1903,
+          1020
+        ],
+        [
+          1604,
+          1026,
+          1904,
+          1046
+        ],
+        [
+          1604,
+          1052,
+          1903,
+          1070
+        ]
+      ],
+      "main_bounds_px": [
+        [
+          48,
+          705,
+          528,
+          729
+        ],
+        [
+          48,
+          741,
+          528,
+          794
+        ]
+      ],
+      "left_layout": {
+        "before_bounds_px": [
+          [
+            48,
+            705,
+            686,
+            736
+          ],
+          [
+            47,
+            758,
+            277,
+            785
+          ]
+        ],
+        "after_bounds_px": [
+          [
+            48,
+            705,
+            528,
+            729
+          ],
+          [
+            48,
+            741,
+            528,
+            794
+          ]
+        ],
+        "main_width_limit_px": null
+      },
+      "title_subtitle_gap_px": 66,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/resolve-mn-long-edited-speaker.png",
+      "saved_reopen_readback": true
+    },
+    {
+      "locale": "mn",
+      "variant": "long-edited",
+      "kind": "chinese_course",
+      "frames": [
+        181000,
+        181200
+      ],
+      "timeline_id": "sample-c2de5e7fa00d",
+      "clip_id": "sample-ac36de47235e",
+      "one_editable_comp": true,
+      "badge_bounds_px": [
+        [
+          1604,
+          994,
+          1904,
+          1029
+        ],
+        [
+          1604,
+          1035,
+          1903,
+          1070
+        ]
+      ],
+      "main_bounds_px": [
+        [
+          48,
+          668,
+          687,
+          740
+        ],
+        [
+          47,
+          769,
+          174,
+          792
+        ],
+        [
+          576,
+          772,
+          687,
+          791
+        ]
+      ],
+      "left_layout": {
+        "before_bounds_px": [
+          [
+            48,
+            665,
+            739,
+            743
+          ],
+          [
+            47,
+            769,
+            174,
+            792
+          ],
+          [
+            626,
+            772,
+            737,
+            791
+          ]
+        ],
+        "after_bounds_px": [
+          [
+            48,
+            668,
+            687,
+            740
+          ],
+          [
+            47,
+            769,
+            174,
+            792
+          ],
+          [
+            576,
+            772,
+            687,
+            791
+          ]
+        ],
+        "main_width_limit_px": 640
+      },
+      "title_subtitle_gap_px": 68,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/resolve-mn-long-edited-chinese_course.png",
+      "saved_reopen_readback": true
+    },
+    {
+      "locale": "my",
+      "variant": "reference",
+      "kind": "target_course",
+      "frames": [
+        180000,
+        180200
+      ],
+      "timeline_id": "sample-00eeae34f377",
+      "clip_id": "sample-d304a0df94e6",
+      "one_editable_comp": true,
+      "badge_bounds_px": [
+        [
+          1604,
+          952,
+          1904,
+          998
+        ],
+        [
+          1604,
+          1004,
+          1903,
+          1040
+        ],
+        [
+          1604,
+          1046,
+          1903,
+          1070
+        ]
+      ],
+      "main_bounds_px": [
+        [
+          48,
+          698,
+          513,
+          791
+        ],
+        [
+          47,
+          804,
+          203,
+          835
+        ],
+        [
+          342,
+          810,
+          513,
+          834
+        ]
+      ],
+      "left_layout": {
+        "before_bounds_px": [
+          [
+            48,
+            698,
+            513,
+            791
+          ],
+          [
+            47,
+            804,
+            203,
+            835
+          ],
+          [
+            343,
+            810,
+            514,
+            834
+          ]
+        ],
+        "after_bounds_px": [
+          [
+            48,
+            698,
+            513,
+            791
+          ],
+          [
+            47,
+            804,
+            203,
+            835
+          ],
+          [
+            342,
+            810,
+            513,
+            834
+          ]
+        ],
+        "main_width_limit_px": 640
+      },
+      "title_subtitle_gap_px": 25,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/resolve-my-reference-target_course.png",
+      "saved_reopen_readback": true
+    },
+    {
+      "locale": "my",
+      "variant": "reference",
+      "kind": "speaker",
+      "frames": [
+        180200,
+        180400
+      ],
+      "timeline_id": "sample-00eeae34f377",
+      "clip_id": "sample-dc1afaf93fad",
+      "one_editable_comp": true,
+      "badge_bounds_px": [
+        [
+          1604,
+          952,
+          1904,
+          998
+        ],
+        [
+          1604,
+          1004,
+          1903,
+          1040
+        ],
+        [
+          1604,
+          1046,
+          1903,
+          1070
+        ]
+      ],
+      "main_bounds_px": [
+        [
+          48,
+          705,
+          414,
+          743
+        ],
+        [
+          48,
+          755,
+          414,
+          808
+        ]
+      ],
+      "left_layout": {
+        "before_bounds_px": [
+          [
+            47,
+            699,
+            413,
+            737
+          ],
+          [
+            47,
+            758,
+            227,
+            785
+          ]
+        ],
+        "after_bounds_px": [
+          [
+            48,
+            705,
+            414,
+            743
+          ],
+          [
+            48,
+            755,
+            414,
+            808
+          ]
+        ],
+        "main_width_limit_px": null
+      },
+      "title_subtitle_gap_px": 52,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/resolve-my-reference-speaker.png",
+      "saved_reopen_readback": true
+    },
+    {
+      "locale": "my",
+      "variant": "reference",
+      "kind": "chinese_course",
+      "frames": [
+        180400,
+        180600
+      ],
+      "timeline_id": "sample-00eeae34f377",
+      "clip_id": "sample-31043f83866f",
+      "one_editable_comp": true,
+      "badge_bounds_px": [
+        [
+          1604,
+          994,
+          1904,
+          1029
+        ],
+        [
+          1604,
+          1035,
+          1903,
+          1070
+        ]
+      ],
+      "main_bounds_px": [
+        [
+          48,
+          711,
+          432,
+          750
+        ],
+        [
+          47,
+          769,
+          132,
+          792
+        ],
+        [
+          321,
+          772,
+          432,
+          791
+        ]
+      ],
+      "left_layout": {
+        "before_bounds_px": [
+          [
+            48,
+            711,
+            432,
+            750
+          ],
+          [
+            47,
+            769,
+            132,
+            792
+          ],
+          [
+            320,
+            772,
+            431,
+            791
+          ]
+        ],
+        "after_bounds_px": [
+          [
+            48,
+            711,
+            432,
+            750
+          ],
+          [
+            47,
+            769,
+            132,
+            792
+          ],
+          [
+            321,
+            772,
+            432,
+            791
+          ]
+        ],
+        "main_width_limit_px": 640
+      },
+      "title_subtitle_gap_px": 68,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/resolve-my-reference-chinese_course.png",
+      "saved_reopen_readback": true
+    },
+    {
+      "locale": "my",
+      "variant": "long-edited",
+      "kind": "target_course",
+      "frames": [
+        180600,
+        180800
+      ],
+      "timeline_id": "sample-00eeae34f377",
+      "clip_id": "sample-f33b96ac2a07",
+      "one_editable_comp": true,
+      "badge_bounds_px": [
+        [
+          1604,
+          952,
+          1904,
+          998
+        ],
+        [
+          1604,
+          1004,
+          1903,
+          1040
+        ],
+        [
+          1604,
+          1046,
+          1903,
+          1070
+        ]
+      ],
+      "main_bounds_px": [
+        [
+          48,
+          702,
+          687,
+          787
+        ],
+        [
+          47,
+          804,
+          305,
+          835
+        ],
+        [
+          516,
+          810,
+          687,
+          834
+        ]
+      ],
+      "left_layout": {
+        "before_bounds_px": [
+          [
+            48,
+            698,
+            747,
+            791
+          ],
+          [
+            47,
+            804,
+            305,
+            835
+          ],
+          [
+            343,
+            810,
+            514,
+            834
+          ]
+        ],
+        "after_bounds_px": [
+          [
+            48,
+            702,
+            687,
+            787
+          ],
+          [
+            47,
+            804,
+            305,
+            835
+          ],
+          [
+            516,
+            810,
+            687,
+            834
+          ]
+        ],
+        "main_width_limit_px": 640
+      },
+      "title_subtitle_gap_px": 25,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/resolve-my-long-edited-target_course.png",
+      "saved_reopen_readback": true
+    },
+    {
+      "locale": "my",
+      "variant": "long-edited",
+      "kind": "speaker",
+      "frames": [
+        180800,
+        181000
+      ],
+      "timeline_id": "sample-00eeae34f377",
+      "clip_id": "sample-1db8c49649c3",
+      "one_editable_comp": true,
+      "badge_bounds_px": [
+        [
+          1604,
+          952,
+          1904,
+          998
+        ],
+        [
+          1604,
+          1004,
+          1903,
+          1040
+        ],
+        [
+          1604,
+          1046,
+          1903,
+          1070
+        ]
+      ],
+      "main_bounds_px": [
+        [
+          48,
+          705,
+          528,
+          735
+        ],
+        [
+          48,
+          747,
+          528,
+          800
+        ]
+      ],
+      "left_layout": {
+        "before_bounds_px": [
+          [
+            47,
+            699,
+            668,
+            737
+          ],
+          [
+            47,
+            758,
+            277,
+            785
+          ]
+        ],
+        "after_bounds_px": [
+          [
+            48,
+            705,
+            528,
+            735
+          ],
+          [
+            48,
+            747,
+            528,
+            800
+          ]
+        ],
+        "main_width_limit_px": null
+      },
+      "title_subtitle_gap_px": 60,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/resolve-my-long-edited-speaker.png",
+      "saved_reopen_readback": true
+    },
+    {
+      "locale": "my",
+      "variant": "long-edited",
+      "kind": "chinese_course",
+      "frames": [
+        181000,
+        181200
+      ],
+      "timeline_id": "sample-00eeae34f377",
+      "clip_id": "sample-b4c3cc94ffce",
+      "one_editable_comp": true,
+      "badge_bounds_px": [
+        [
+          1604,
+          994,
+          1904,
+          1029
+        ],
+        [
+          1604,
+          1035,
+          1903,
+          1070
+        ]
+      ],
+      "main_bounds_px": [
+        [
+          48,
+          668,
+          687,
+          740
+        ],
+        [
+          47,
+          769,
+          174,
+          792
+        ],
+        [
+          576,
+          772,
+          687,
+          791
+        ]
+      ],
+      "left_layout": {
+        "before_bounds_px": [
+          [
+            48,
+            665,
+            739,
+            743
+          ],
+          [
+            47,
+            769,
+            174,
+            792
+          ],
+          [
+            626,
+            772,
+            737,
+            791
+          ]
+        ],
+        "after_bounds_px": [
+          [
+            48,
+            668,
+            687,
+            740
+          ],
+          [
+            47,
+            769,
+            174,
+            792
+          ],
+          [
+            576,
+            772,
+            687,
+            791
+          ]
+        ],
+        "main_width_limit_px": 640
+      },
+      "title_subtitle_gap_px": 68,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/resolve-my-long-edited-chinese_course.png",
+      "saved_reopen_readback": true
+    }
+  ],
+  "standalone": [
+    {
+      "locale": "mn",
+      "role": "target",
+      "frames": [
+        180000,
+        180200
+      ],
+      "badge_bounds_px": [
+        [
+          1604,
+          985,
+          1903,
+          1020
+        ],
+        [
+          1604,
+          1026,
+          1904,
+          1046
+        ],
+        [
+          1604,
+          1052,
+          1903,
+          1070
+        ]
+      ],
+      "timeline_id": "sample-c09e13f2743c",
+      "no_main_title_or_bar": true,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/standalone-mn-target.png"
+    },
+    {
+      "locale": "my",
+      "role": "target",
+      "frames": [
+        180200,
+        180400
+      ],
+      "badge_bounds_px": [
+        [
+          1604,
+          952,
+          1904,
+          998
+        ],
+        [
+          1604,
+          1004,
+          1903,
+          1040
+        ],
+        [
+          1604,
+          1046,
+          1903,
+          1070
+        ]
+      ],
+      "timeline_id": "sample-c09e13f2743c",
+      "no_main_title_or_bar": true,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/standalone-my-target.png"
+    },
+    {
+      "locale": "mn",
+      "role": "chinese",
+      "frames": [
+        180400,
+        180600
+      ],
+      "badge_bounds_px": [
+        [
+          1604,
+          994,
+          1904,
+          1029
+        ],
+        [
+          1604,
+          1035,
+          1903,
+          1070
+        ]
+      ],
+      "timeline_id": "sample-c09e13f2743c",
+      "no_main_title_or_bar": true,
+      "still": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/standalone-mn-chinese.png"
+    }
+  ],
+  "drts": {
+    "mn": {
+      "path": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/蒙古语飞标模板_v5.drt",
+      "sha256": "e909c36dc9a52d71fc6adc7e2219c2b15c6ec8843f86bef95718db4bdd289e7e",
+      "reimport_readback": true
+    },
+    "my": {
+      "path": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/缅甸语飞标模板_v5.drt",
+      "sha256": "e3cb2f04bb925f5989df6a9d0ac5255655f8c0fcff75eb8da9e6c372587bd976",
+      "reimport_readback": true
+    }
+  },
+  "fixed_badge_drt": {
+    "path": "<LOCAL_WORKSPACE>/短句定稿_v5_20261126/独立固定角标_v5.drt",
+    "sha256": "579e1a986a7de4fc0faec63155a659f017a7199fa53e5a838923416a05a4f66d"
+  },
+  "approved_copy": {
+    "schema": 1,
+    "status": "user-approved-copy",
+    "approval_verbatim": "通过，制作为模版",
+    "approval_context": "2026-11-26本对话：蒙古语采用紧邻回复的修订稿；缅甸语采用上一轮已通过短稿。",
+    "layout_intent": "三行，首行AI提示醒目；首行无冒号；第三行采用审定短句并放大字号；三行可见左右边缘对齐。",
+    "locales": {
+      "mn": {
+        "approved_text": [
+          "AI-аар үүсгэсэн",
+          "Орчуулга, уруулын хөдөлгөөн.",
+          "Агуулга, дүрс бичлэг бүгд жинхэнэ."
+        ],
+        "layout_lines": [
+          "AI-аар үүсгэсэн",
+          "Орчуулга, уруулын хөдөлгөөн.",
+          "Агуулга, дүрс бичлэг бүгд жинхэнэ."
+        ],
+        "approved_sha256": "691c1e7a1ca9e473fdf1685b91edcba8d176c8cc40ba759105f9d73548e93c9e",
+        "source_zh": [
+          "翻译与口型由AI生成",
+          "内容及场景均为真实"
+        ],
+        "approved_meaning_zh": "内容及影像记录均为真实。",
+        "copy_version": "mn-short-authentic-copy-v6"
+      },
+      "my": {
+        "approved_text": [
+          "AI ဖြင့် ဖန်တီးထားသည်",
+          "ဘာသာပြန်၊ နှုတ်ခမ်းလှုပ်ရှားမှု။",
+          "အကြောင်းအရာ၊ ရုပ်ပုံအားလုံး မှတ်တမ်းအစစ်ပါ။"
+        ],
+        "layout_lines": [
+          "AI ဖြင့် ဖန်တီးထားသည်",
+          "ဘာသာပြန်၊ နှုတ်ခမ်းလှုပ်ရှားမှု။",
+          "အကြောင်းအရာ၊ ရုပ်ပုံအားလုံး မှတ်တမ်းအစစ်ပါ။"
+        ],
+        "approved_sha256": "ce74966dd8e19123e72da241950bfe829b590f59f0acdb1315ac87b31fe6a383",
+        "source_zh": [
+          "翻译与口型由AI生成",
+          "内容及场景均为真实"
+        ],
+        "approved_meaning_zh": "内容及画面全部为真实记录素材。",
+        "copy_version": "my-short-copy-v5"
+      }
+    }
+  },
+  "same_language_badge_reused_across_course_speaker_and_text_variants": true,
+  "base_template_main_defaults_preserved": true,
+  "example_left_layout_native_fitted": true,
+  "approved_badge_text_preserved": true,
+  "approved_three_lines_exact_match": true,
+  "ai_heading_larger_than_body": true,
+  "row_width_target_px": 300,
+  "row_gap_px": 6,
+  "edge_tolerance_px": 1,
+  "prior_had_course_timeline": false,
+  "prior_course_restored_unchanged": false,
+  "no_production_timeline_write": true,
+  "no_movie_render": true,
+  "no_upload": true,
+  "visible_pixel_checks": [
+    {
+      "locale": "mn",
+      "kind": "target_course",
+      "variant": "reference",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          986,
+          1902,
+          1019
+        ],
+        [
+          1605,
+          1027,
+          1903,
+          1045
+        ],
+        [
+          1605,
+          1053,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "mn",
+      "kind": "speaker",
+      "variant": "reference",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          986,
+          1902,
+          1019
+        ],
+        [
+          1605,
+          1027,
+          1903,
+          1045
+        ],
+        [
+          1605,
+          1053,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "mn",
+      "kind": "chinese_course",
+      "variant": "reference",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          995,
+          1903,
+          1028
+        ],
+        [
+          1605,
+          1036,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "mn",
+      "kind": "target_course",
+      "variant": "long-edited",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          986,
+          1902,
+          1019
+        ],
+        [
+          1605,
+          1027,
+          1903,
+          1045
+        ],
+        [
+          1605,
+          1053,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "mn",
+      "kind": "speaker",
+      "variant": "long-edited",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          986,
+          1902,
+          1019
+        ],
+        [
+          1605,
+          1027,
+          1903,
+          1045
+        ],
+        [
+          1605,
+          1053,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "mn",
+      "kind": "chinese_course",
+      "variant": "long-edited",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          995,
+          1903,
+          1028
+        ],
+        [
+          1605,
+          1036,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "my",
+      "kind": "target_course",
+      "variant": "reference",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          953,
+          1903,
+          997
+        ],
+        [
+          1605,
+          1005,
+          1902,
+          1039
+        ],
+        [
+          1605,
+          1047,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "my",
+      "kind": "speaker",
+      "variant": "reference",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          953,
+          1903,
+          997
+        ],
+        [
+          1605,
+          1005,
+          1902,
+          1039
+        ],
+        [
+          1605,
+          1047,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "my",
+      "kind": "chinese_course",
+      "variant": "reference",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          995,
+          1903,
+          1028
+        ],
+        [
+          1605,
+          1036,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "my",
+      "kind": "target_course",
+      "variant": "long-edited",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          953,
+          1903,
+          997
+        ],
+        [
+          1605,
+          1005,
+          1902,
+          1039
+        ],
+        [
+          1605,
+          1047,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "my",
+      "kind": "speaker",
+      "variant": "long-edited",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          953,
+          1903,
+          997
+        ],
+        [
+          1605,
+          1005,
+          1902,
+          1039
+        ],
+        [
+          1605,
+          1047,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "my",
+      "kind": "chinese_course",
+      "variant": "long-edited",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          995,
+          1903,
+          1028
+        ],
+        [
+          1605,
+          1036,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "mn",
+      "kind": "target",
+      "variant": "standalone",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          986,
+          1902,
+          1019
+        ],
+        [
+          1605,
+          1027,
+          1903,
+          1045
+        ],
+        [
+          1605,
+          1053,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "my",
+      "kind": "target",
+      "variant": "standalone",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          953,
+          1903,
+          997
+        ],
+        [
+          1605,
+          1005,
+          1902,
+          1039
+        ],
+        [
+          1605,
+          1047,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    },
+    {
+      "locale": "mn",
+      "kind": "chinese",
+      "variant": "standalone",
+      "visible_pixel_bounds_px": [
+        [
+          1605,
+          995,
+          1903,
+          1028
+        ],
+        [
+          1605,
+          1036,
+          1902,
+          1069
+        ]
+      ],
+      "left_edge_spread_px": 0,
+      "right_edge_spread_px": 1
+    }
+  ],
+  "glyph_checks": [
+    {
+      "locale": "mn",
+      "font": "PT Serif Caption",
+      "text_sha256": "8f62422ba75e9504f1d16d810ae0f4541246b4e9e159243eb049fbfac8a15363",
+      "missing_glyphs": []
+    },
+    {
+      "locale": "mn",
+      "font": "PT Serif Caption",
+      "text_sha256": "db26f7ed81da205eefdd2c0947299844ad3850b03264cdf31ee8358e33acf070",
+      "missing_glyphs": []
+    },
+    {
+      "locale": "mn",
+      "font": "PT Serif Caption",
+      "text_sha256": "ebc5f8da12fae82911b182ad2b0619847c7dea682bf446f7a313d0023f8449cc",
+      "missing_glyphs": []
+    },
+    {
+      "locale": "my",
+      "font": "Myanmar MN",
+      "text_sha256": "68082ccd01c040277c0914b6ce5e1745f7833eed83e56a1ff07aad77a4dcc4aa",
+      "missing_glyphs": []
+    },
+    {
+      "locale": "my",
+      "font": "Myanmar MN",
+      "text_sha256": "149b2ea454568c4214423f6c1c6575f12fac797f220e7295e5d05b23db70c3cb",
+      "missing_glyphs": []
+    },
+    {
+      "locale": "my",
+      "font": "Myanmar MN",
+      "text_sha256": "8a2b901d300aba144499bc50162de63b4996ec9733a8f28b05183188fbbc8fba",
+      "missing_glyphs": []
+    }
+  ],
+  "approved_copy_normalized_match": true,
+  "ai_first_line_larger_in_visible_pixels": true,
+  "visual_inspection": "Inspected all native full-template previews and standalone approved-copy blocks.",
+  "regression_tests": {
+    "title_pack_and_width": 7,
+    "flying_titles": 16,
+    "status": "passed"
+  },
+  "third_line_comparison": {
+    "mn": {
+      "old_size": 0.011206339907291793,
+      "new_size": 0.013533462912233436,
+      "size_increase_percent": 20.77,
+      "old_visible_height_px": 16,
+      "new_visible_height_px": 18,
+      "same_outer_width_px": 300
+    },
+    "my": {
+      "old_size": 0.010519700548901854,
+      "new_size": 0.014452524377963787,
+      "size_increase_percent": 37.39,
+      "old_visible_height_px": 18,
+      "new_visible_height_px": 24,
+      "same_outer_width_px": 300
+    }
+  },
+  "historical_deliveries_unchanged": true
+}

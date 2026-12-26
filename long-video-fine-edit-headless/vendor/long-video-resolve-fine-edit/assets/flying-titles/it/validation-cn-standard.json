@@ -1,0 +1,185 @@
+{
+  "policy": "native-left-rectangle-v3-cn-standard",
+  "version": "it-user-source-20261126-v1-left-rc18-fixed-cn-cn35-20-15-19",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fps": 50,
+  "native_resolve": [
+    21,
+    2,
+    0,
+    6
+  ],
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "99c8c541633432c137fad1ad3a5943f7f6da3526d57f2aa0d8d7ad031a0d2807"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "d4cbe217a0b4c7ba7b1da9a075ba8addb6cda06c7e5980e1b192f55e0ce8ebc2"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "3d3e5fbe7d5e25918645c34a8e8549622a3a54d795f1548415630715fc702a69"
+    }
+  },
+  "status": "reference-layout-native-tested",
+  "reference_text_only": true,
+  "measurements": {
+    "target_course": {
+      "native_bounds": [
+        [
+          48,
+          699,
+          475,
+          743
+        ],
+        [
+          48,
+          755,
+          475,
+          779
+        ]
+      ],
+      "visible_edges": {
+        "visible_fill_x": [
+          [
+            49,
+            474
+          ],
+          [
+            49,
+            474
+          ]
+        ],
+        "left_difference_px": 0,
+        "right_difference_px": 0,
+        "fill_threshold": 32
+      },
+      "chinese_fixed_actual_export": {},
+      "saved_reopened": true,
+      "preview": "previews/cn-standard-35-20-15-19/it-text-target_course.png",
+      "preview_sha256": "0e6f9b8bb6cf624e1b7dfb3091d768ae7301655d5c883544ecc774a4ddbb2f4b"
+    },
+    "speaker": {
+      "native_bounds": [
+        [
+          48,
+          719,
+          256,
+          744
+        ],
+        [
+          48,
+          756,
+          256,
+          787
+        ]
+      ],
+      "visible_edges": {
+        "visible_fill_x": [
+          [
+            49,
+            254
+          ],
+          [
+            50,
+            255
+          ]
+        ],
+        "left_difference_px": 1,
+        "right_difference_px": 1,
+        "fill_threshold": 32
+      },
+      "chinese_fixed_actual_export": {
+        "chinese_name": {
+          "font": "Microsoft YaHei",
+          "style": "Light",
+          "size": 0.02552,
+          "tracking": 1.0,
+          "word_spacing": 1.0,
+          "h_justify": 0.0
+        }
+      },
+      "saved_reopened": true,
+      "preview": "previews/cn-standard-35-20-15-19/it-text-speaker.png",
+      "preview_sha256": "b8a7c3d4dcc44c3a7f6b5182b978d32232816123fce8f414f0b753af6d72262d"
+    },
+    "chinese_course": {
+      "native_bounds": [
+        [
+          48,
+          710,
+          265,
+          748
+        ],
+        [
+          48,
+          769,
+          265,
+          791
+        ]
+      ],
+      "visible_edges": {
+        "visible_fill_x": [
+          [
+            49,
+            264
+          ],
+          [
+            50,
+            264
+          ]
+        ],
+        "left_difference_px": 1,
+        "right_difference_px": 0,
+        "fill_threshold": 32
+      },
+      "chinese_fixed_actual_export": {
+        "topic": {
+          "font": "Microsoft YaHei",
+          "style": "Regular",
+          "size": 0.0308,
+          "word_spacing": 1.0,
+          "h_justify": 0.0
+        },
+        "venue": {
+          "font": "Microsoft YaHei",
+          "style": "Light",
+          "size": 0.0176,
+          "tracking": 1.0,
+          "word_spacing": 1.0,
+          "h_justify": 0.0
+        },
+        "date": {
+          "font": "Microsoft YaHei",
+          "style": "Light",
+          "size": 0.0132,
+          "tracking": 1.0,
+          "word_spacing": 1.0,
+          "h_justify": 0.0
+        },
+        "ai_notice_1": {
+          "font": "Microsoft YaHei",
+          "style": "Light",
+          "size": 0.01672
+        },
+        "ai_notice_2": {
+          "font": "Microsoft YaHei",
+          "style": "Light",
+          "size": 0.01672
+        }
+      },
+      "saved_reopened": true,
+      "preview": "previews/cn-standard-35-20-15-19/it-text-chinese_course.png",
+      "preview_sha256": "488e0726e3cc4fda01e966401a32d9c2a9182d13d1c45020f8602f31aa9db581"
+    }
+  },
+  "fixed_chinese_style_sha256": "52585e27a32738ede393848e52d2875530ed19df86fdcbd8c338021dff6be0f5",
+  "corner_badges": "foreign approved badges unchanged; Chinese notice unified to Light19",
+  "per_course_fit_required": true,
+  "actual_course_subtitles_verified": false
+}

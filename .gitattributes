@@ -1,0 +1,18 @@
+long-video-headless/** text eol=lf
+long-video-headless/**/*.xlsx -text
+long-video-headless/**/*.png -text
+long-video-headless/**/*.jpg -text
+long-video-headless/**/*.jpeg -text
+long-video-headless/**/*.mp4 -text
+long-video-headless/**/*.mov -text
+long-video-headless/**/*.wav -text
+long-video-headless/**/*.zip -text
+long-video-headless/**/*.drt -text
+long-video-headless/**/*.onnx -text
+
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.png -text
+*.xlsx -text

@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "policy_sha256": "b7da3406b3cbcc67365ead5a2ff8e72cd5da4e1390a668a047b9a5a1fd26019b",
+  "scope": "category native template bytes; business text and per-video geometry require bound source and fit",
+  "languages": {
+    "mn": {
+      "base_pack_sha256": "85c0fb9479a93a66b65fa90c4eb9f77266f2b490b9585cd0502718810a522ab5",
+      "course": {
+        "target_course": {
+          "path": "flying-titles/mn/course/01-corner-only.setting",
+          "sha256": "ac49ba6f6df00f902fcd19e766857f1a28c2a1dc5433d1d25ecc801868dcbf25"
+        },
+        "speaker": {
+          "path": "flying-titles/mn/course/02-speaker-chinese-badge.setting",
+          "sha256": "d4e7ede2ff3e161cfa465210028b648d5dfd5dbe901b2f77f3f9d0579532c1e9"
+        }
+      },
+      "qa": "shared native base; venue and Q&A field mapping from approved category row"
+    },
+    "my": {
+      "base_pack_sha256": "35bd54aa31f77d310b3b139a014ab8e46b81ea92de6417a9d2e7a546c9ef21cb",
+      "course": {
+        "target_course": {
+          "path": "flying-titles/my/course/01-corner-only.setting",
+          "sha256": "af3eefbe0d2e2c9461620c75b8f2a82e0787f6203196621ad36a66c71a96843e"
+        },
+        "speaker": {
+          "path": "flying-titles/my/course/02-speaker-chinese-badge.setting",
+          "sha256": "1e74fe9bbb4346936572f6d2a0b60ed91b7cf94b159183556a488f48ff426a5d"
+        }
+      },
+      "qa": "shared native base; venue and Q&A field mapping from approved category row"
+    },
+    "de": {
+      "base_pack_sha256": "c37dad3e7e909018da948cd9c01cc20c37d29c6437dac630f7d542a86fbad8a8",
+      "course": {
+        "target_course": {
+          "path": "flying-titles/de/course/01-corner-only.setting",
+          "sha256": "e2d041dbe8d374c260908d8a22856611a0970dcff0dc31f04b68ea6e80cb432d"
+        },
+        "speaker": {
+          "path": "flying-titles/de/course/02-speaker-chinese-badge.setting",
+          "sha256": "73d90d9c192d6217a7e2244a2128d1a9a103a4d9a34100f08cf37589f5520b51"
+        }
+      },
+      "qa": "shared native base; venue and Q&A field mapping from approved category row"
+    },
+    "ta": {
+      "base_pack_sha256": "efc39685dfa1cdfe5da7cad632d7baca0a6c9ab534cc9022753eb637782eecc7",
+      "course": {
+        "target_course": {
+          "path": "flying-titles/ta/course/01-corner-only.setting",
+          "sha256": "91c6383ef5d68cfb943f358af0a6b7e5cc2a13f69ca5f73b0427c820f831c43d"
+        },
+        "speaker": {
+          "path": "flying-titles/ta/course/02-speaker-chinese-badge.setting",
+          "sha256": "515f5e2d4f4a61f96c9fb95a668c3b6b277cb5650b2dab1a34f99bb2f3422e40"
+        }
+      },
+      "qa": "shared native base; venue and Q&A field mapping from approved category row"
+    },
+    "tr": {
+      "base_pack_sha256": "ece5503e396417a736fedd99466b300bf1ee501fafc8fadaab08c4c460fa636d",
+      "course": {
+        "target_course": {
+          "path": "flying-titles/tr/course/01-corner-only.setting",
+          "sha256": "e19788ab7221376ab7b19628d307319bbd8464e12b7088e9202c4032f93e2e03"
+        },
+        "speaker": {
+          "path": "flying-titles/tr/course/02-speaker-chinese-badge.setting",
+          "sha256": "c5ffee42c6b16c10bf0790e00b21ba89224804d991a12670aa3489f7cf797286"
+        }
+      },
+      "qa": "shared native base; venue and Q&A field mapping from approved category row"
+    },
+    "uk": {
+      "base_pack_sha256": "8ee4b725b476322c789f28901399e8d4fb7542f7bca5f087a6732b20c32257d3",
+      "course": {
+        "target_course": {
+          "path": "flying-titles/uk/course/01-corner-only.setting",
+          "sha256": "26df5e81b18e731603a07812739b0cb8f13315a4dc097f78741a716e197a209e"
+        },
+        "speaker": {
+          "path": "flying-titles/uk/course/02-speaker-chinese-badge.setting",
+          "sha256": "9553ceaea1fbc0032b7814817e8de8df05557fe4c3cf32a97c463aabe37a711e"
+        }
+      },
+      "qa": "shared native base; venue and Q&A field mapping from approved category row"
+    },
+    "it": {
+      "base_pack_sha256": "73a827b86e08f8bce3e6130292e1ae13b427c7fce41ccb7115f03126719511ea",
+      "course": {
+        "target_course": {
+          "path": "flying-titles/it/course/01-corner-only.setting",
+          "sha256": "08541dfe7ab5e94814f0ee4d3c69602cd1375b8d962c020bf366f887543815af"
+        },
+        "speaker": {
+          "path": "flying-titles/it/course/02-speaker-chinese-badge.setting",
+          "sha256": "760130cd81008269b67430e63ca671ddbd10fea9547e94858822e63f3c5f1e95"
+        }
+      },
+      "qa": "shared native base; venue and Q&A field mapping from approved category row"
+    },
+    "id": {
+      "base_pack_sha256": "39f7e90f60bb439c8d9f6edc9bb80ecd80ff46f322898f29db34fef0f559ed52",
+      "course": {
+        "target_course": {
+          "path": "flying-titles/id/course/01-corner-only.setting",
+          "sha256": "15350e1457b2998b73d2950d885538b5aa9aba5f61c799db04e9ab1a2d426e3b"
+        },
+        "speaker": {
+          "path": "flying-titles/id/course/02-speaker-chinese-badge.setting",
+          "sha256": "e6956e2ccba84cc72ff9342469a6aa09f2f48579618b74e1ad1eba7746f27802"
+        }
+      },
+      "qa": "shared native base; venue and Q&A field mapping from approved category row"
+    },
+    "he": {
+      "base_pack_sha256": "246d64a4226acde1fd531727aaf197f93effc5e10cb7c6151deac12db62f68d8",
+      "course": {
+        "target_course": {
+          "path": "flying-titles/he/course/01-corner-only.setting",
+          "sha256": "880c9e9680a165ff64688ea23492bd0b92bbb2cc295d0f22ee792ad0f7cc27c0"
+        },
+        "speaker": {
+          "path": "flying-titles/he/course/02-speaker-chinese-badge.setting",
+          "sha256": "5d7a8fdc5ee90f8e7850aa6021f43152dee747d2a314111fc10fbff552c8fd9c"
+        }
+      },
+      "qa": "shared native base; venue and Q&A field mapping from approved category row"
+    },
+    "fr": {
+      "base_pack_sha256": "72ea4d3c51d3c82458dcb4b1a249575afb5ea9a8ffb54889d0dfc3af6b4c9299",
+      "course": {
+        "target_course": {
+          "path": "flying-titles/fr/course/01-corner-only.setting",
+          "sha256": "6bea9cd80c726fb96b21976e9a20d83f8b1f6a4c1a2f8d3abca2708c47cad8e6"
+        },
+        "speaker": {
+          "path": "flying-titles/fr/course/02-speaker-chinese-badge.setting",
+          "sha256": "0749bf280bed770fd577f24953e011f8ff155caec0203869026d4ab8bafb31c3"
+        }
+      },
+      "qa": "shared native base; venue and Q&A field mapping from approved category row"
+    },
+    "mg": {
+      "base_pack_sha256": "bbb0c32e94b33934e2945758d792b6ac16d9a9cee9452416375ec5c014bd8513",
+      "course": {
+        "target_course": {
+          "path": "flying-titles/mg/course/01-corner-only.setting",
+          "sha256": "13e08459a6cc311a415c337016d19051e08ad434f43b2e8cde57b93cf15662b5"
+        },
+        "speaker": {
+          "path": "flying-titles/mg/course/02-speaker-chinese-badge.setting",
+          "sha256": "97423f02e4a9dcdf4e78dee67a4dbd617383c96e293de34911b781eba906dd42"
+        }
+      },
+      "qa": "shared native base; venue and Q&A field mapping from approved category row"
+    }
+  }
+}

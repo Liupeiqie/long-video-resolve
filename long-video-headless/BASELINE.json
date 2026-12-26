@@ -1,0 +1,369 @@
+{
+  "upstream": "long-video-resolve",
+  "version": "1.0.0-rc.19",
+  "commit": "64888aee5d363386be437bf708663db2b0681230",
+  "revision": "20261205-headless-rc19-consolidated",
+  "line_ending_normalization": "lf-for-text",
+  "files": {
+    "assets/heygen-excel/README.md": "6b453b1d1a66e3c4c7daf33b3726750a07ea544868901ea4f883b78e5a406189",
+    "assets/heygen-excel/official-v1/official-sanitized.xlsx": "d1e61e57497b7b591255bc0b026d6e5e5b07c1ac67f846be7fcddb409dd2c662",
+    "assets/heygen-excel/official-v1/template.json": "f20cb3a19806ceca3a79ed5d1aa962dc232930812d77442f639730f408c1456c",
+    "assets/language-rates.json": "cb00efe2a80961e76427cf5a53e32435f58bfc6fe4b2eb75e4310186edfce053",
+    "assets/merge-groups.json": "eb0fc199d5503e9a31c8e794a465563942cbb8213862d3a76524e1c4daf0dca0",
+    "references/audience-interpretation-validation.md": "525c997b8743f779a7cd59153b159ee862d51c1eefa0e3d673a7e630f40982d5",
+    "references/delivery.md": "9ead13d2ee9fd31925b30167bc815c7cc1348bfba0c0d83d165446f07845df10",
+    "references/edit-finishing.md": "935ae9010cbe24067d22adf502d418edcaebaeea82aa5cfa8bf05a3b29e54bde",
+    "references/execution-chain.md": "6484f9e95ec930c7abf60be3971847edd3e572da1c8809813029d97c477256f1",
+    "references/heygen-excel-cycle.md": "1803c2230362983838a8061c1186a1ade17a182a45cec4d5b2eb66c18ce3f261",
+    "references/heygen-upload.md": "dc1a1cabdc16c7aa71f940c124c5bc160037c79cba4bd38f6f7cdb0b2a493be1",
+    "references/interpretation.md": "4a6c7a5b2a261fe957dfb4628226007c6cccd2088cd77b96f1835435639c17dd",
+    "references/local-environment.md": "b7c80775a1011666384eba5a1f0bc87901608161169cb63a243c4d271d1437e7",
+    "references/resolve-revision.md": "cfc3a8e17893101262833ace64ab1d8c7167017893c071e34fc68e8c6bd5aba3",
+    "references/resolve-workflow.md": "f502f3d1ee83a94b60a9f33d7cae1a4ad1f28b124fa9fc25e1ac2948a76e31b2",
+    "references/setup.md": "16a3764796f6cdf8aeed7885b5beaba62eaa1406505846f5cb86b9d31fb9d7d7",
+    "references/translation-review.md": "1e2b6787086501cd7aae9fe8a696e798462c31162c2a864d42308ffc09d73e35",
+    "requirements.txt": "89fd4fe193ae4ab38da306545d16379bfd071653a6234521eb4bc5b17bf1f090",
+    "scripts/anchor_review.py": "e36545213c77aae9613c7a9b8101c231e79f32d1d073b27e5620005280bdd011",
+    "scripts/aux_media.py": "2c200a33b261148429213c9fc06874786aa42374c32d03258923154edd349a84",
+    "scripts/borrow_timing.py": "f5aa824a17ac971e203efaf13198be4e0495198307fb6b029205cb31dba44853",
+    "scripts/boundary_review.py": "9fd5fae8a8834c2201c9610008395ee2575616124ea984a726d654b76da42ea4",
+    "scripts/check_merge_constraints.py": "38cf2680ab3270ad1d2fe414362e7b15df668d576bb388e84249072335ea416f",
+    "scripts/check_merged_chinese.py": "e026b1c50675bcc1073b1b8c75a9ab58317964aef761c1de3a7098e06d399c25",
+    "scripts/course_plan.py": "342096602881622858bd7e9a1ed3f7b243cba54594b0f0320b18625031071520",
+    "scripts/course_runner.py": "385eb09dbecb477adb3ad12b8ed7bc34f8a8d37e3ac90759d0942af0d7d343d8",
+    "scripts/course_workflow.py": "2f7a51feac406c5f2947027194b7a0e8df90fa984715f45f1764b66ed810778f",
+    "scripts/deliver_settings.py": "21e091a09f17f9848b547c971799a8bcc216878d94a754e859b89b3499f38b4f",
+    "scripts/delivery_plan.py": "236507c67341318bf58a525a10a214fa72fc3819038ba498e172a334d04b50ec",
+    "scripts/edit_finish.py": "84453ad52ca1e3e947f22230abf4db678d1af10f425169b598cad42ad25bcff3",
+    "scripts/fine_naming.py": "b99f169a27b2326d7ad99f2c6b12cc29c75b7f74037a06fd42d92ef8866a4a44",
+    "scripts/glossary_check.py": "50358a312f74735ab259a90f228974ec22df8880eb158435fd7aea53b3cab219",
+    "scripts/heygen_return.py": "4ac151c8d595918cb15c5cffb2b6243edcbaf0eb6304b8a855902b3fb6bcae95",
+    "scripts/heygen_upload.py": "9b6baca35dbdda032c8b9f47633a472eac754326ecec8c607ea8c8cb66ddc879",
+    "scripts/heygen_xlsx.py": "2e7f915e5d50dc4ce813af895c41dc13a06ed979ee6e6411815fccb846807fcd",
+    "scripts/interpretation_review.py": "595a507532e199ba0f5ae2029c163842b0837e946463504158e5509e9afa4da8",
+    "scripts/merge_policy.py": "71abfa8ba5b4159885512120729c8780d3357362444f9c7c9594255bec425db8",
+    "scripts/merged_workbook.py": "b8e35eeb67e28d3ec9732a29236096016c46de59a17f4917a9b85d64dfe43d90",
+    "scripts/picture_cleanup.py": "a1f8433ce69f2bc8fa6c8e7358f86103e1a55208a0f27ae8ae48b6b6e94b8b02",
+    "scripts/proofread_revision.py": "11f83c060122123d38cb3e10366e4a8b4139c71b5860d2db2c1812ba1b56ea13",
+    "scripts/proofread_snapshot.py": "1e660db234d3383a9f202f406ca69e242794cc62267ea0333f50b9ed4b880503",
+    "scripts/queue_deliver.py": "84c132c59dd86ab1a483fc130ed9e94357a9d4921afee8072481d73e912e7028",
+    "scripts/regroup.py": "7298695f259d10cd7dfc71e66acea8c0e1a8dd995bf5af434c4946ba9e9244ab",
+    "scripts/render_preset.json": "1e37fc032a6f77bd06518e1329c8da814b18b7a7ed2b8f3b3d7b507bae870fae",
+    "scripts/resolve_course.py": "6dad8ffd86aabcfc6caa0242ed3e007a6d1394e9ae6d393b13b6ee199ae15346",
+    "scripts/resolve_revision.py": "55f4205d3310de03b9ce059938a944561ac5f81a3538cea36cefca53ed60803b",
+    "scripts/resolve_safety.py": "387892cde478a56b830c84b1566faf41ea04337948c46f55371de2e88eb49ad4",
+    "scripts/rough_feedback.py": "409b06451f5b298913ed95586ebc29f1c3914a12bb810d94063c9440055eb36b",
+    "scripts/scene_detection.py": "46a5e6f4c5eae18afcfd4911a90d4f9ec3e00cf9ef927fa96d6111d5bed8b318",
+    "scripts/shared_base.py": "33a77102becfca9bb9c624e309d139d3827179b8950be1ce3b456faf04d4e0bb",
+    "scripts/shared_black_group.py": "61e2d90b9fe66ce9c7ec8b2c19a6db226ec1b794927dc010d7e6cf5b3379f89f",
+    "scripts/shared_padding.py": "1e843bcb7d91f81de910e8098b44880d95fee3a194f0eb433d3861c8537ad333",
+    "scripts/short_shots.py": "abc7ad420b34092231a208848522c74b3f608c144713afdb3a9bfcb7e9fd136e",
+    "scripts/speech_evidence.py": "6d0e179775fb80d1fdedba5415d99df3335df51944fae6ff58208afec554876a",
+    "scripts/speech_junctions.py": "ce2acb51491273bb960790e8609f18c1ca8f15d8d4d50058c6310277742ca908",
+    "scripts/subtitle_archive.py": "b01a94f1cb0149b7f3a8dd837f4f14804c789725c1797cee1b6d0fd6c15b3149",
+    "scripts/subtitles.py": "4fc886ad926be9a926e7f95ae0c57519cc9d0182461cece1e2ed689f545854fe",
+    "scripts/test_audience_interpretation.py": "c26459056a8bed26d3022b1aa55803ab3ac5443d309b6be224d6494a4eb22a91",
+    "scripts/test_base_groups.py": "287939c6e071f14a61018348938e7f6c078bf1181f2d02ee2c27bd59d7dada0e",
+    "scripts/test_borrow_cache_guard.py": "e8cf4bddd5ea52016752e752b5ee301dae9f8ffa074977cea112fc90269a7042",
+    "scripts/test_borrow_timing_local.py": "067e7a0df0c7e480f3cf4b37549763132987a4d513e5e23bede2ddbd2b3c30e1",
+    "scripts/test_caption_postroll.py": "b07d974ab0085ad9ffb811eb200f4d79004b971b6a554a92b541fb661e74933c",
+    "scripts/test_confirmed_language_rates.py": "ee603cac04ee4fcac9370623ae5eb9170bd30a1170450f7a7b9b287bd275db08",
+    "scripts/test_course_output_layout.py": "990f0501ec92058833e27d36a25aa2c70cc4dba8090da76b99cd6c9736891d52",
+    "scripts/test_course_runner.py": "8302b2a4075362ab9bc4bed53e7e3e2b65c0429a7206c264e75b2cb396cadb81",
+    "scripts/test_course_workflow.py": "f0479acbcb952e157ff8851283fe559c0e9110d61f440a53309ae24a6c349cd5",
+    "scripts/test_dialogue_boundaries.py": "1841f15da9e530ed94dcefd34b56e82f81034c90e9e8b2665860204620d8dc65",
+    "scripts/test_edit_finish.py": "5503ad0c6eca3a6bb3b215d670e55d0489f28f30c7f1c68cbcc19e73c6456277",
+    "scripts/test_evidence_preparation.py": "24ae17b6b4410dcf77ce915a6e7215c5942e53542b15f31254ef0e5809e7f3ba",
+    "scripts/test_handoff_names.py": "297d1e6fc0bd95e0dce98d2cc5ea76442555c73bfe96fad6a4bfff9a91ef4210",
+    "scripts/test_heygen_excel_cycle.py": "d891db87af83e83e18fcd78bf41f854f5f693fbd2d17ffe64937e83f342e3c8e",
+    "scripts/test_heygen_upload.py": "3c83a2af2d0b0c7b0273e4def6193398d39cee61782fb27cebb617c3e8ce463f",
+    "scripts/test_heygen_xlsx.py": "208d1dde13ee9fd4858d688a946a33afac0d99e15956e96c5f94e9561c912d19",
+    "scripts/test_interpretation_coordination.py": "58d4f653b3cf747e2919841cf1a7759e9ee74000f217f8b1ea670cd586ed6c74",
+    "scripts/test_local_boundaries.py": "8e3142b44f4559c47a8c294a928cec942bff021d69b82e55ef32206738fa1dc7",
+    "scripts/test_local_timing_integration.py": "378f8b9d6b574c4797e53f211ce62a88ec31a7a0b8d9d94a55b1db9bd800a00c",
+    "scripts/test_merge_job_dispatch.py": "dd0ef9b942ebecf025cda860922ddb7eb992d8422569dc553597fcc8cfe46fee",
+    "scripts/test_picture_cleanup.py": "0fdfae44192f202cda339cdd75b48d896cfc2c5e427b6026d51acc7bf6872a57",
+    "scripts/test_prepared_review_chain.py": "b5c4109716e5415dbf7ce6760748ec60a8f4ff8530792470cf9542367051c55e",
+    "scripts/test_proofread_revision.py": "7ca3c16463d1e533843f10fa24559e1e885d95f973e36cbac77bde9a4f007770",
+    "scripts/test_rc15_subtitle_merge.py": "c547e9a06c4a1b5f5ea622ec04b7e9312676ba8caf3b8f8a7c0b2e3b4fdead62",
+    "scripts/test_rc16_regressions.py": "63c9b3d99f99930571fe3d24bf81b54cf7b3291b06bd8d6cb68bde596fc145bf",
+    "scripts/test_regroup.py": "d6acdb3059130ec174c66761841864f860985c12adf3cf82e63c613020708d99",
+    "scripts/test_resolve_revision.py": "122c748a13300f7364b9f2e08365a8a8e5078c569d35222bf76a4d6db76a88d4",
+    "scripts/test_resolve_safety.py": "7cfebc93e912ed008babbdf11cbc9f0806f8201736c0af0c82c7657b824c6028",
+    "scripts/test_retained_postroll.py": "47e1756d446bda435e663bed742855c87f4a85a43288d8746212f36574ccc1d2",
+    "scripts/test_review_candidate_scope.py": "e6660c3c176e10dd68e3cf6b3cbe4e66b6f9055d66b729345c9b91b2bba9b7d2",
+    "scripts/test_review_scope_reuse.py": "451df6d99a9d4f5ce3a40ceb14155111635a02abfbb437cafa582a548e0d4431",
+    "scripts/test_runner_speed.py": "28d1fc67f7efd8066278ef16951261f25ba60dd0d1fc130dbc11c0b1754ac5de",
+    "scripts/test_scene_scheduling.py": "3ef80e1ccb1e9e59b4cd52198399d53aeef15bda7d6ce8e4f335cd6afae905b5",
+    "scripts/test_shared_base.py": "b02bdeb7492556aa82eef6100038d41b91bf1495c63ac910a67502a9e022970c",
+    "scripts/test_shared_base_boundaries.py": "c2f610db2175b2efbe26a79c1fd3a95fa53b015b0b84d1fc2d6166ec30a62eac",
+    "scripts/test_shared_base_workflow.py": "ad9b69cb3f622bfc37380dbf786b95436e10063bd202be40a82ea04aec7ec184",
+    "scripts/test_shared_padding.py": "f1527ab8a9e7b13b65cefa98745b1966fd25980c9e30bf8042a06fb5e370bfcc",
+    "scripts/test_speech_junctions.py": "f2b01f33436497c7d8b39c1d7aaa9c0cf25ea7edee62e8b49938d4875c572131",
+    "scripts/test_subtitle_anchor_bindings.py": "eb35ba33cd3a69ad0232bc458bc284ed55f75c2fe35b0586cdebc14773fb8aa2",
+    "scripts/test_subtitle_archive.py": "cc12cba78cffc46733fde737d2760ed14270d3cd2e55c33ce6e718167dc7a5cd",
+    "scripts/test_targeted_evidence_reuse.py": "15b23e1c9a9e78bcdda802c82afac582c54ccd26ec4fbbef36d83308fba277d2",
+    "scripts/test_timeline_delta.py": "20a3931283f9c45f7414189cc74611283fb1ecac88c523d0c551fd919a22b130",
+    "scripts/test_translation_library.py": "542aa370d9fef441084210a36f48824d3fefd2a0c5cb4e3a848995e47948ee6b",
+    "scripts/timeline_delta.py": "cd6f420669fc7544b341789e8f449e795b1d3012bf3bc5c6d6b43a4133b1979b",
+    "scripts/translation_library.py": "ae4322d35e8d9d23529c1c6d4067ece72c432fb326e439538ace42154519ad80",
+    "scripts/verify_deliver.py": "426e922c4c8d0aa45949bbed9fab4ca9ea2e1f32a2925d6c3110f22f13e55842",
+    "scripts/xlsx_io.py": "ab29aecef519080cd8469512ed6347d273efd913f7966d39f3ed457fbd5219db"
+  },
+  "patches": {
+    "assets/language-rates.json": {
+      "local_sha256": "a38ac49aee942be9c0bd942a47c1aba47125fb3680523415c2a4670e2932f722",
+      "reason": "Calibrate Myanmar (my) rate from 890 to 420 effective chars/min; 2026-12-15: upgrade confirmed check_duration_ms from 90s to 120s"
+    },
+    "requirements.txt": {
+      "local_sha256": "0b0f87da1bd3b00226293e8f5257b2d657071e4ca3e5e86236c5427c89eada24",
+      "reason": "Headless dependencies (opentimelineio, onnxruntime, sherpa-onnx, pillow, etc.)"
+    },
+    "scripts/anchor_review.py": {
+      "local_sha256": "1bbebf1f4fe82b312f8de2cba6447cdbbd7530cd393987ad7c18ecdf23d8209e",
+      "reason": "RC19 local adaptation + locked content routing contract"
+    },
+    "scripts/aux_media.py": {
+      "local_sha256": "d043b2a4db0e12f45031ebaba617e5d4925be7edf53fc4ff7d1d48fc95c59c6e",
+      "reason": "Headless OTIO backend + observability traced_cli + colleague hardening (FFmpeg 9, exFAT, remount st_dev, AppleDouble, engines preflight) + P0 healthy ffmpeg_env binary discovery + timeout enforcement; Native standard NTSC CFR policy, exact timestamps and Resolve display labels; 2026-12-15: extract unsubtitled chanting to 03 V3 protected_audio_catalog (mode=replace) & export axis02_frames; v10: bound chanting review and frozen 03 plan, exact physical/use slices, stable handoff contract, bounded FFmpeg resources and regressions; v10 r2: reconcile compiled chanting anchors, validate rejections, preserve physical asset boundaries and allocate protected names; 2026-12-19: retain course tea inserts with original picture and audio"
+    },
+    "scripts/borrow_timing.py": {
+      "local_sha256": "622c2c299f6c6de2ebc2545cb2308df9afd3f1399b40c6f6ffb312618171bd78",
+      "reason": "Add resolve_no_black_escalation 3-tier gap compression + rate escalation resolver + strict Chinese-master sentence_reviewed/duration/boundary guard; 2026-12-15: default build_chinese_master_groups cap 120s"
+    },
+    "scripts/boundary_review.py": {
+      "local_sha256": "10b04b2437bdaad762495d6006de55598c3bc071b78f98d4650918805db29267",
+      "reason": "Implement existing RC18 source-fade visual-priority exception: exact verified first stable frame need not be a new lexical onset; all ordinary-cut onset checks remain mandatory. Covered by test_source_fade_onset.py."
+    },
+    "scripts/check_merge_constraints.py": {
+      "local_sha256": "6d3317d5a9195566e67c5f0b6db6aa2a004a6adcaaac0f51ed45241e0c57162b",
+      "reason": "Protocol B proof-bound acoustic_anchor_bindings validation + Protocol B proof-bound acoustic_anchor_bindings validation + escalated effective_rate timing check; 2026-12-19: clamp short neighbouring cue overlaps at confirmed recitation edges"
+    },
+    "scripts/course_plan.py": {
+      "local_sha256": "6c88c6c62f279c7163d85e80b92664fd00114dbf6bba153ce283d026a6447355",
+      "reason": "Headless OTIO + W2 verified_caption_head_overhang + Windows/exFAT safe_link_or_copy + EXDEV safe_replace + traced_cli + Headless OTIO + W2 + exFAT + top-level source_video_sha256 & course-relative path helpers + P0 O(log D) DeletedFrameMap + bisect cue/shot mapping + healthy ffmpeg_env ffprobe + locked content routing contract; Native standard NTSC CFR policy, exact timestamps and Resolve display labels; v10: bound chanting review and frozen 03 plan, exact physical/use slices, stable handoff contract, bounded FFmpeg resources and regressions; 2026-12-18: audio-preserving opening fade and edit-bound downstream recovery"
+    },
+    "scripts/course_runner.py": {
+      "local_sha256": "d72cf11cf31509408304d14daf89afca9d2c714ae68c39cf3d67c3082d0c550b",
+      "reason": "Headless OTIO backend + engines/audio-route/package preflight gates + text_only final_pass block + observability traced_cli + Headless stage_router wiring and unfinished relocation journal preflight gate + P0 preflight healthy ffmpeg_env binary path execution + locked content routing contract; 2026-12-15: enforce editorial_qc_pass, emit pre-merge prompts, auto-continue pause classification, track-3 chanting 03 verification; v10: bound chanting review and frozen 03 plan, exact physical/use slices, stable handoff contract, bounded FFmpeg resources and regressions"
+    },
+    "scripts/course_workflow.py": {
+      "local_sha256": "245ae4d9c1d7b5e1d0b31030959c275b89f306bf47f1273aa7f91420735267ac",
+      "reason": "Headless OTIO backend + observability traced_cli + semantic 4-color Chinese markers + locked content routing contract; 2026-12-15: enforce editorial_qc/listening gates in rough_delivery, persist protected_audio_actions, 120s source_merge default; v10: bound chanting review and frozen 03 plan, exact physical/use slices, stable handoff contract, bounded FFmpeg resources and regressions; v10 r2: reconcile compiled chanting anchors, validate rejections, preserve physical asset boundaries and allocate protected names; 2026-12-18: audio-preserving opening fade and edit-bound downstream recovery"
+    },
+    "scripts/deliver_settings.py": {
+      "local_sha256": "fbac7c26c76a46ae0b3dbc4557c635947c916f3cdbab7573dcec96e073026070",
+      "reason": "P0 healthy ffmpeg_env binary discovery + timeout enforcement; Native standard NTSC CFR policy, exact timestamps and Resolve display labels"
+    },
+    "scripts/delivery_plan.py": {
+      "local_sha256": "af342123855ba34e44dcf9c2b03c4b3f780738b55f9a34591022c352f8dc2de3",
+      "reason": "Headless OTIO readback + Protocol B acoustic anchors + zero-black 3-tier rate escalation mode & handoff propagation + traced_cli + Chinese-master ST1 binding/start-frame validation + Headless OTIO readback + Protocol B acoustic anchors (onset_ms fixed-point sync & source-merge marker region parity) + zero-black 3-tier rate escalation mode & handoff propagation + traced_cli + P0 borrow_guard O(N+M) interval intersection + PaddingMap + single-parse team_merge + merge_jobs_claim TTL/dead-PID lease recovery + HeyGen upload-packet full Precision proofread contract + locked content routing contract; exact NTSC staged readback; captioned recitation isolation with uncovered protected fragments preserved; original-audio rate annotations; 2026-12-15: strict context gates, verify-retranslation gate, 120s cap & micro-marker filter, upload_packet canonical delivery naming & workspace_guard; v10: bound chanting review and frozen 03 plan, exact physical/use slices, stable handoff contract, bounded FFmpeg resources and regressions; 2026-12-19: clamp short neighbouring cue overlaps at confirmed recitation edges"
+    },
+    "scripts/edit_finish.py": {
+      "local_sha256": "e8d3d2056bce097928d1bb54ada91a1eee55c7b4f0def0863bdac00d665f4517",
+      "reason": "Colleague hardening (enforce actual_listening_pass for final_pass + protected inserts export); 2026-12-15: enforce structural editorial_qc and editorial-qc.json SHA bindings"
+    },
+    "scripts/heygen_return.py": {
+      "local_sha256": "e78fce01b375cf6368f4a78786d93140074bbbe85b237cd5ba6cbdfd9c7525d4",
+      "reason": "RC18 heygen_return + observability traced_cli + propagate rate_adjustments and fine_edit_rate_review_items into handoff.json + P0 HTTP Range resumable download (206/200/416) + fsync atomic park + locked content routing contract; 2026-12-15: ingest protected_audio_actions and timeline_range into deduped rough_cut_reuse; v10: bound chanting review and frozen 03 plan, exact physical/use slices, stable handoff contract, bounded FFmpeg resources and regressions"
+    },
+    "scripts/heygen_upload.py": {
+      "local_sha256": "4614c867b041a9b1e84fc14f4c3faa8afc3ea7efd03076c1d269355c76378aed",
+      "reason": "Headless observability traced_cli + HeyGen shared Precision settings and strict registration/submission gates; legacy read-only compatibility; 2026-12-15: enforce and persist canonical delivery_name upload filenames and HeyGen proofread title"
+    },
+    "scripts/heygen_xlsx.py": {
+      "local_sha256": "5c1f888d53d7eadf4d895b43a0885252e0cbf902cf7955194cf4ab6341077865",
+      "reason": "Headless observability traced_cli"
+    },
+    "scripts/interpretation_review.py": {
+      "local_sha256": "13000f80ac0727ba75e18a929ac5001012b41143e2f58121b845910778dbeaa0",
+      "reason": "Fix subtitle_gap_boundary reuse unpacking gap_exception_ref + guard 02 subtitle_gap reuse + P0 O(log N) interval index & bisect across gap/disposition/role/reuse/residual scans"
+    },
+    "scripts/merge_policy.py": {
+      "local_sha256": "c77298686e5a5a84a11609405830e5120818c60166282be5019831c5872b9297",
+      "reason": "Protocol B resolve_acoustic_anchor_bindings (early_onset / late_onset_preroll / prev_tail_overlap)"
+    },
+    "scripts/merged_workbook.py": {
+      "local_sha256": "d4322ee40b040001ee3fb2a962d36574b00de2228c39418b3e280dc0146873cd",
+      "reason": "Populate Notes column with rate escalation tags (moderate_rate_up / forced_fit_for_fine_edit) while preserving 8-column HeyGen schema; distinguish original AV restoration from dubbing speedup in worksheet notes"
+    },
+    "scripts/proofread_revision.py": {
+      "local_sha256": "48ff9d4cd386e957e7c8b16c2920662a7b0bf1c7a03ea6584f4562a94eaed6ce",
+      "reason": "Headless observability traced_cli"
+    },
+    "scripts/proofread_snapshot.py": {
+      "local_sha256": "50e2af3930129ac392667b65b12316774b81c50400908f732a1d08977001cf02",
+      "reason": "Headless observability traced_cli + HeyGen witnessed page controls and pre-mutation full Precision settings gate"
+    },
+    "scripts/regroup.py": {
+      "local_sha256": "00a501558d742a25696b5d0d237b2403e1532b9e5527474cd006c505a45a477b",
+      "reason": "Protocol B proof-bound acoustic_anchor_bindings integration + P0 bisect_right fixed/owner lookups + heapq + shared parsed ctx; 2026-12-19: clamp short neighbouring cue overlaps at confirmed recitation edges"
+    },
+    "scripts/resolve_course.py": {
+      "local_sha256": "a104a2316a6074f982edf6f2a95da875737684a5a3b6a1f83e97485937befc33",
+      "reason": "RC19 local adaptation + locked content routing contract; Native standard NTSC CFR policy, exact timestamps and Resolve display labels; validate edit route independently of edited subtitle hash; 2026-12-15: track-3 unsubtitled chanting (protected_audio / Cyan) extraction onto 03; v10: bound chanting review and frozen 03 plan, exact physical/use slices, stable handoff contract, bounded FFmpeg resources and regressions; v10 r2: reconcile compiled chanting anchors, validate rejections, preserve physical asset boundaries and allocate protected names"
+    },
+    "scripts/resolve_revision.py": {
+      "local_sha256": "a0ce4125b33614d1192a29f8386cc7022d1256ba4a6fe340e53a5a9535541cce",
+      "reason": "Headless OTIO read_live default + reviewed_caption_display_overlap + Phase 3 W2 caption_head_overhang_ref validation"
+    },
+    "scripts/rough_feedback.py": {
+      "local_sha256": "779a2abccf060a0abb7ef25d8532db05c75a025848cd834becfea18a644c39bb",
+      "reason": "Headless observability traced_cli + P0 healthy ffmpeg_env binary discovery"
+    },
+    "scripts/scene_detection.py": {
+      "local_sha256": "a813caad90cd6ad80d06faa40b22d9e090177f93d3fd90bf0ca80acb35357468",
+      "reason": "macOS VideoToolbox hardware decode acceleration for >=1500-frame scans/refines (bit-identical, CPU fallback) + colleague hardening (FFmpeg 9, exFAT, remount st_dev, AppleDouble, engines preflight) + P0 healthy ffmpeg_env + exFAT lock/fsync/os.replace atomic publish; Native standard NTSC CFR policy, exact timestamps and Resolve display labels"
+    },
+    "scripts/shared_base.py": {
+      "local_sha256": "93cdb0b99ec9f6b4f829ae73e06c94fa4a2c69e5af5ab853375c20dc63acbebe",
+      "reason": "Colleague field hardening (FFmpeg 9, exFAT safe_link_or_copy/AppleDouble, remount st_dev, Windows fcntl guard); Native standard NTSC CFR policy, exact timestamps and Resolve display labels"
+    },
+    "scripts/shared_padding.py": {
+      "local_sha256": "762b388ad3982856d88721ad530059895b7c3ad3f40183da1faa631f6d25345c",
+      "reason": "P0 immutable O(log E) PaddingMap + tamper-checked compile_padding_map cache"
+    },
+    "scripts/speech_evidence.py": {
+      "local_sha256": "722b326fea2804603d811e41e2ffd6d62b7a3c74a2c547dc1223bda6f814fe19",
+      "reason": "RC18 targeted evidence reuse + Headless parallel extraction with macOS VideoToolbox acceleration + traced_cli + P0 healthy ffmpeg_env + single stereo decode + L==R mono VAD dedup"
+    },
+    "scripts/subtitles.py": {
+      "local_sha256": "5765a8af09a2b55da0bf74add48c3ccd6914c9b34814e01afbc6cb378ae2d9df",
+      "reason": "Protocol B acoustic_anchor_bindings + per-group effective_rate (>= base_rate) support with verbatim text and rate-floor verification; 2026-12-19: clamp short neighbouring cue overlaps at confirmed recitation edges"
+    },
+    "scripts/test_confirmed_language_rates.py": {
+      "local_sha256": "db89389219c0a057a51b99a239713fc2e7a92868ff50e5378ef5df5c98f35664",
+      "reason": "Update expected Myanmar (my) rate to 420 effective chars/min; 2026-12-15: expect 120s confirmed check_duration_ms and 150s conflict probe; 2026-12-15: update duration-cap fixture >120s"
+    },
+    "scripts/test_course_output_layout.py": {
+      "local_sha256": "3e22bc12df38b127300ae6c255ffa6feebcd3e4f9f46261c6fdb64b2a888df43",
+      "reason": "Headless output layout expectations; v10: bound chanting review and frozen 03 plan, exact physical/use slices, stable handoff contract, bounded FFmpeg resources and regressions; v10 r2: reconcile compiled chanting anchors, validate rejections, preserve physical asset boundaries and allocate protected names"
+    },
+    "scripts/test_course_runner.py": {
+      "local_sha256": "d7d78629de83a8d8950c09a192d32a5259c3dc4b829c216dbda8b130129a483e",
+      "reason": "Headless course_runner expectations; isolate dependency tests from host provider and package state"
+    },
+    "scripts/test_course_workflow.py": {
+      "local_sha256": "74992e60c0209fe9b9ff16fa769ab595f144d730388c13c6e8893fed28b4a78a",
+      "reason": "Headless DAG profile & stage assertions + locked content routing contract"
+    },
+    "scripts/test_dialogue_boundaries.py": {
+      "local_sha256": "b7ef8e0f95ad33b6be3a077bf00951cce157e8e41d2d0863e4681270818eb500",
+      "reason": "Protocol B explicit acoustic_anchor_bindings proof in onset-before-caption test"
+    },
+    "scripts/test_evidence_preparation.py": {
+      "local_sha256": "de4a747a88a66e09e4a145d56c42fa2f08058fd48b42522402a44de8f3c097f0",
+      "reason": "P0 single-pass stereo decode test update (speech_evidence.inventory) + locked content routing contract"
+    },
+    "scripts/test_handoff_names.py": {
+      "local_sha256": "3d8b79894920c371987ffc091f4f954ee027be29b6e4d214ef63e4a3c125515c",
+      "reason": "Bound fine-edit handoff lookup within repository root"
+    },
+    "scripts/test_heygen_excel_cycle.py": {
+      "local_sha256": "d3aa97b2637d517688b6d6b01edb21ffb9c5953a6ef4c9c3051af9f062a230d2",
+      "reason": "HeyGen full settings checks before/after Excel submission and offline DOM Precision gate regressions"
+    },
+    "scripts/test_heygen_upload.py": {
+      "local_sha256": "880326d25169371eb6783716fb872ccffbad2739723610fcd26b99883858874d",
+      "reason": "HeyGen complete intent/registration/legacy contract regression coverage"
+    },
+    "scripts/test_heygen_xlsx.py": {
+      "local_sha256": "fb863ac3fcb062c0b8f88e5ac0355acf88b4172a6e6ea9c5e9d96ea565cd2a85",
+      "reason": "Headless path/xlsx expectations"
+    },
+    "scripts/test_local_timing_integration.py": {
+      "local_sha256": "64d877c4c445fbcc894aada9124698d06efc85e94ff5f7532557f560f61cedd8",
+      "reason": "2026-12-15: update duration-cap fixture >120s"
+    },
+    "scripts/test_rc15_subtitle_merge.py": {
+      "local_sha256": "61b7732423c371cced5f67a9fa1ada134051a47303165c07b5ed99fdda15c200",
+      "reason": "2026-12-15: expect 120s check_duration_ms"
+    },
+    "scripts/test_rc16_regressions.py": {
+      "local_sha256": "5d281477c2a2eefd0531ff44fc76b700a75ac6a4e8670a94a8513c4bcd5fff93",
+      "reason": "Headless RC16 regression expectations"
+    },
+    "scripts/test_scene_scheduling.py": {
+      "local_sha256": "1a96276c5a7af35fa7037421e50cc2fa2540b14203412f02f926d4fee160dc3f",
+      "reason": "Headless worker scheduling expectations + locked content routing contract"
+    },
+    "scripts/test_shared_base_boundaries.py": {
+      "local_sha256": "e5f6d7de9f6f826ec138286d53ee1967f6c2d9f49b06e4844c8e668750fee689",
+      "reason": "Standalone fine_edit.py resolution fallback (sibling / git archive origin/rc18); 2026-12-15: update duration-cap fixture >120s"
+    },
+    "scripts/test_shared_base_workflow.py": {
+      "local_sha256": "66727e4a839a765674c747f8ffb6a057d6b000523daf64df496cc8d4b65d6a2a",
+      "reason": "2026-12-15: expect 120s check_duration_ms and 150s conflict probe"
+    },
+    "scripts/test_timeline_delta.py": {
+      "local_sha256": "83774b8d0e42ad2b546446de5e4493a276e617435bc2ef25fc7963c42c56e6bb",
+      "reason": "Headless timeline delta expectations"
+    },
+    "scripts/translation_library.py": {
+      "local_sha256": "7562e6b4c0c1921d47b0edba5c7f961d758d0ff1e75f0406a4b7fe1bc019028e",
+      "reason": "Colleague field hardening (FFmpeg 9, exFAT safe_link_or_copy/AppleDouble, remount st_dev, Windows fcntl guard)"
+    }
+  },
+  "archived_files": {
+    "references/audience-interpretation-validation.md": {
+      "archive_path": "legacy/upstream-rc19-references/audience-interpretation-validation.md",
+      "local_sha256": "814bd58ae84a81483f40592126f06f2be315523ec8be9444e569b85fafa5069e",
+      "reason": "Archived legacy Resolve GUI reference; consolidated into concise headless-native references/"
+    },
+    "references/delivery.md": {
+      "archive_path": "legacy/upstream-rc19-references/delivery.md",
+      "local_sha256": "9d55a1dda15ee93cb51d10e792f4f43794691bd4761fc6c910b11b54fa353d10",
+      "reason": "Archived legacy Resolve GUI reference; consolidated into concise headless-native references/"
+    },
+    "references/edit-finishing.md": {
+      "archive_path": "legacy/upstream-rc19-references/edit-finishing.md",
+      "local_sha256": "b1437037d86e0d87079e58b92be9751c0a9a4fbfec8f8c199752be6d6ac7e928",
+      "reason": "Archived legacy Resolve GUI reference; consolidated into concise headless-native references/"
+    },
+    "references/execution-chain.md": {
+      "archive_path": "legacy/upstream-rc19-references/execution-chain.md",
+      "local_sha256": "0df3432de7a818230991cdb08cbd97f479b588399b2cf4a329fde4d58299c1a3",
+      "reason": "Archived legacy Resolve GUI reference; consolidated into concise headless-native references/"
+    },
+    "references/heygen-excel-cycle.md": {
+      "archive_path": "legacy/upstream-rc19-references/heygen-excel-cycle.md",
+      "local_sha256": "7ad97211d1d13a708760401513c1ded396995bef02781001da132076c50df941",
+      "reason": "Archived legacy Resolve GUI reference; consolidated into concise headless-native references/"
+    },
+    "references/heygen-upload.md": {
+      "archive_path": "legacy/upstream-rc19-references/heygen-upload.md",
+      "local_sha256": "9c2fd3c10793fc9aad6e16e9a6f77210e8de436e2e5cad464d1d24a05e8c339f",
+      "reason": "Archived legacy Resolve GUI reference; consolidated into concise headless-native references/"
+    },
+    "references/interpretation.md": {
+      "archive_path": "legacy/upstream-rc19-references/interpretation.md",
+      "local_sha256": "18984554fb5da461ff4bf0a6976a3fba1a274df3fa84d87498d10a992f59e1f4",
+      "reason": "Archived legacy Resolve GUI reference; consolidated into concise headless-native references/"
+    },
+    "references/local-environment.md": {
+      "archive_path": "legacy/upstream-rc19-references/local-environment.md",
+      "local_sha256": "5ca1b29605eb18d161c90b00605f5150de61b49ea4c3dfb13ea69cfe680657c2",
+      "reason": "Archived legacy Resolve GUI reference; consolidated into concise headless-native references/"
+    },
+    "references/resolve-revision.md": {
+      "archive_path": "legacy/upstream-rc19-references/resolve-revision.md",
+      "local_sha256": "3c529fc3a4f9c9468f21c8d53484622bc79db02b58c72c99072cae7e5466e9c4",
+      "reason": "Archived legacy Resolve GUI reference; consolidated into concise headless-native references/"
+    },
+    "references/resolve-workflow.md": {
+      "archive_path": "legacy/upstream-rc19-references/resolve-workflow.md",
+      "local_sha256": "5133a4c0e702843b3bc5f574968f5829af730c4c9b624a15a6efe9113eea7cd6",
+      "reason": "Archived legacy Resolve GUI reference; consolidated into concise headless-native references/"
+    },
+    "references/setup.md": {
+      "archive_path": "legacy/upstream-rc19-references/setup.md",
+      "local_sha256": "405b3db0af5d6063cc8ce76942120aa8885bf2927b598e2ddccd32a75c609016",
+      "reason": "Archived legacy Resolve GUI reference; consolidated into concise headless-native references/"
+    },
+    "references/translation-review.md": {
+      "archive_path": "legacy/upstream-rc19-references/translation-review.md",
+      "local_sha256": "816485a5f8f28caf1f281ad15c4c1736643d346a6e4f918870c7505a2e11d073",
+      "reason": "Archived legacy Resolve GUI reference; consolidated into concise headless-native references/"
+    }
+  }
+}

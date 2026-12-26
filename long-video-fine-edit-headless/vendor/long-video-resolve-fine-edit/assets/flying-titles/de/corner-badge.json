@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "locale": "de",
+  "version": "20261201-rc19-33-layout-body-font-shadow-v1",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fixed_per_language": true,
+  "rows": [
+    {
+      "text": "KI-erstellt",
+      "font": "Arial",
+      "style": "Bold",
+      "size": 0.027056842105263157,
+      "tracking": 1.12448717948718,
+      "center": [
+        0.86875,
+        0.0814814814814815
+      ]
+    },
+    {
+      "text": "Übersetzung & Lipsync",
+      "font": "Arial",
+      "style": "Regular",
+      "size": 0.016632752613240417,
+      "tracking": 1.0,
+      "center": [
+        0.8692708333333333,
+        0.04722222222222224
+      ]
+    },
+    {
+      "text": "Echte Inhalte & Szenen",
+      "font": "Arial",
+      "style": "Regular",
+      "size": 0.016460689655172413,
+      "tracking": 1.0,
+      "center": [
+        0.8692708333333333,
+        0.0212962962962963
+      ]
+    }
+  ],
+  "approved_copy": {
+    "layout_lines": [
+      "KI-erstellt",
+      "Übersetzung & Lipsync",
+      "Echte Inhalte & Szenen"
+    ],
+    "approved_sha256": "d310fa21e0a244ee68486d43053a116e5b9847ba04aa6b1f54a6042a3b594476"
+  },
+  "native_row_bounds_px": [
+    [
+      1670,
+      980,
+      1904,
+      1008
+    ],
+    [
+      1670,
+      1018,
+      1904,
+      1043
+    ],
+    [
+      1670,
+      1049,
+      1904,
+      1067
+    ]
+  ],
+  "source": "embedded in the same verified 33 layout components"
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "locale": "tr",
+  "version": "20261201-rc19-33-layout-body-font-shadow-v1",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fixed_per_language": true,
+  "rows": [
+    {
+      "text": "YZ üretimi",
+      "font": "Arial",
+      "style": "Bold",
+      "size": 0.027091397459165154,
+      "tracking": 1.07115384615385,
+      "center": [
+        0.8807291666666667,
+        0.08703703703703704
+      ]
+    },
+    {
+      "text": "Çeviri ve lip sync",
+      "font": "Arial",
+      "style": "Regular",
+      "size": 0.020788571428571427,
+      "tracking": 1.0,
+      "center": [
+        0.8796875000000001,
+        0.053703703703703684
+      ]
+    },
+    {
+      "text": "Gerçek içerik ve sahne",
+      "font": "Arial",
+      "style": "Regular",
+      "size": 0.015371830985915495,
+      "tracking": 1.0,
+      "center": [
+        0.8796875000000001,
+        0.024074074074074074
+      ]
+    }
+  ],
+  "approved_copy": {
+    "layout_lines": [
+      "YZ üretimi",
+      "Çeviri ve lip sync",
+      "Gerçek içerik ve sahne"
+    ],
+    "approved_sha256": "b84eb137830b12eeaddca58dd17989468a276429cb8ae300d97709b90633dc6c"
+  },
+  "native_row_bounds_px": [
+    [
+      1690,
+      973,
+      1904,
+      1002
+    ],
+    [
+      1690,
+      1012,
+      1904,
+      1040
+    ],
+    [
+      1690,
+      1046,
+      1904,
+      1067
+    ]
+  ],
+  "source": "embedded in the same verified 33 layout components"
+}

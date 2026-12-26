@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "locale": "mn",
+  "version": "mn-two-line-speaker-20261128-v1",
+  "status": "offline-changed-pending-native",
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "5ff8c67e3034a0815f7fe4bb3ef3a453cea11394c96b21b8b8363ce0c0330083"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "3ac2f45f921a614fcc1e81fbab6e5b2cb0f0003f68bf447bef121f04062ac793"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "6bc1e3f2ab5472167de87db64365436c0954c509ca269a06febc734e5d4e6fc1"
+    }
+  },
+  "speaker_target_lines": 1,
+  "speaker_total_lines": 2,
+  "speaker_chinese_fixed": "Microsoft YaHei Light 29",
+  "name_verbatim": true,
+  "native_rendered": false,
+  "save_reopen_checked": false,
+  "source_native_geometry": "Existing 20261127 font/bounds reference only; new compact geometry is pending actual native readback.",
+  "corner_badges_unchanged": true,
+  "automatic_apply": false,
+  "reason": "User is using Resolve; this turn continues local files only."
+}

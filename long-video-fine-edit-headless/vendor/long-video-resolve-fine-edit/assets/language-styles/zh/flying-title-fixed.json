@@ -1,0 +1,88 @@
+{
+  "schema": 2,
+  "policy": "fixed-chinese-flying-title-v2-user-standard",
+  "raster": [
+    1920,
+    1080
+  ],
+  "scope": "shared Chinese course, speaker and Chinese AI notice across language packs; foreign badges unchanged",
+  "source": {
+    "kind": "explicit-user-standard",
+    "correction_id": "2026-11-27-06",
+    "date": "2026-11-27",
+    "standard_points": {
+      "topic": 35,
+      "venue": 20,
+      "date": 15,
+      "ai_notice": 19,
+      "speaker": 29
+    },
+    "speaker_note": "Chinese speaker retains its prior 29 point standard",
+    "calibration": "Common point-to-Text+ scale for Microsoft YaHei Regular/Light at 1080p; CoreText 72-dpi reference and native Resolve glyph calibration within 1px rounding.",
+    "native_reference_glyph_heights": {
+      "topic": 36,
+      "venue": 19,
+      "date": 14,
+      "ai_notice": 19,
+      "speaker": 29
+    },
+    "fusion_size_per_standard_point": 0.00088
+  },
+  "styles": {
+    "topic": {
+      "font": "Microsoft YaHei",
+      "style": "Regular",
+      "size": 0.0308,
+      "tracking": 1,
+      "word_spacing": 1,
+      "h_justify": 0
+    },
+    "venue": {
+      "font": "Microsoft YaHei",
+      "style": "Light",
+      "size": 0.0176,
+      "tracking": 1,
+      "word_spacing": 1,
+      "h_justify": 0
+    },
+    "date": {
+      "font": "Microsoft YaHei",
+      "style": "Light",
+      "size": 0.0132,
+      "tracking": 1,
+      "word_spacing": 1,
+      "h_justify": 0
+    },
+    "ai_notice": {
+      "font": "Microsoft YaHei",
+      "style": "Light",
+      "size": 0.016720000000000002,
+      "tracking": 1,
+      "word_spacing": 1,
+      "h_justify": 0
+    },
+    "speaker": {
+      "font": "Microsoft YaHei",
+      "style": "Light",
+      "size": 0.02552,
+      "tracking": 1,
+      "word_spacing": 1,
+      "h_justify": 0
+    }
+  },
+  "automatic_chinese_resize": false,
+  "priority": [
+    "fixed user font, weight and point standard",
+    "keep Chinese speaker natural tracking",
+    "fit foreign text and date positions around fixed Chinese styles"
+  ],
+  "supersedes": {
+    "policy": "fixed-chinese-flying-title-v1",
+    "previous_point_standard": {
+      "topic": 36.96706008911133,
+      "venue": 23,
+      "date": 20,
+      "speaker": 29
+    }
+  }
+}

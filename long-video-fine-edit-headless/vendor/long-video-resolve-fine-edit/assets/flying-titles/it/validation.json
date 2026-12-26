@@ -1,0 +1,166 @@
+{
+  "status": "resolve-tested",
+  "scope": "Three basic native editable templates; source glyph sample, output link, bounds, saved/reopened. Course-specific long-title/subtitle layout still requires review.",
+  "resolve_version": [
+    21,
+    2,
+    0,
+    6,
+    ""
+  ],
+  "raster": [
+    1920,
+    1080
+  ],
+  "fps": 50,
+  "project": "精剪测试_无效段与语言模板_20261126",
+  "timeline_id": "sample-a0b661ae4051",
+  "rows": [
+    {
+      "locale": "it",
+      "kind": "target_course",
+      "frames": [
+        181080,
+        181200
+      ],
+      "clip_id": "sample-c833cdb09d1f",
+      "macro_edit_roundtrip": true,
+      "output_connected": true,
+      "native_bounds": {
+        "1": [
+          45,
+          699,
+          472,
+          743
+        ],
+        "2": [
+          44,
+          754,
+          501,
+          780
+        ],
+        "3": [
+          -1000000,
+          1001080,
+          -1000000,
+          1001080
+        ],
+        "4": [
+          1674,
+          966,
+          1908,
+          998
+        ],
+        "5": [
+          1674,
+          1007,
+          1908,
+          1032
+        ],
+        "6": [
+          1674,
+          1045,
+          1908,
+          1065
+        ]
+      },
+      "preview": "<LOCAL_WORKSPACE>/无效段清理与语言模板_20261126/pack-final-qa/it-target_course.png"
+    },
+    {
+      "locale": "it",
+      "kind": "speaker",
+      "frames": [
+        181200,
+        181320
+      ],
+      "clip_id": "sample-68cb06a38545",
+      "macro_edit_roundtrip": true,
+      "output_connected": true,
+      "native_bounds": {
+        "1": [
+          47,
+          695,
+          332,
+          728
+        ],
+        "2": [
+          47,
+          748,
+          164,
+          778
+        ],
+        "3": [
+          1674,
+          966,
+          1908,
+          998
+        ],
+        "4": [
+          1674,
+          1007,
+          1908,
+          1032
+        ],
+        "5": [
+          1674,
+          1045,
+          1908,
+          1065
+        ]
+      },
+      "preview": "<LOCAL_WORKSPACE>/无效段清理与语言模板_20261126/pack-final-qa/it-speaker.png"
+    },
+    {
+      "locale": "it",
+      "kind": "chinese_course",
+      "frames": [
+        181320,
+        181440
+      ],
+      "clip_id": "sample-3cbd9ddba78d",
+      "macro_edit_roundtrip": true,
+      "output_connected": true,
+      "native_bounds": {
+        "1": [
+          40,
+          716,
+          348,
+          752
+        ],
+        "2": [
+          40,
+          765,
+          257,
+          788
+        ],
+        "3": [
+          -1000000,
+          1001080,
+          -1000000,
+          1001080
+        ],
+        "4": [
+          1664,
+          996,
+          1908,
+          1023
+        ],
+        "5": [
+          1664,
+          1037,
+          1908,
+          1065
+        ]
+      },
+      "preview": "<LOCAL_WORKSPACE>/无效段清理与语言模板_20261126/pack-final-qa/it-chinese_course.png"
+    }
+  ],
+  "source_graph_adaptation": true,
+  "fixed_corner_source_text_preserved": true,
+  "control_labels_match_locale": true,
+  "template_sha256": {
+    "target_course": "1b17fc033ac069d2fdfc259809cdd26f965ba117ec5bc30502b3c39adb4216ac",
+    "speaker": "fe5c1d02ffff4d6a21d0af8b98c30a0efebf70bdf48f56960b60b9b129357498",
+    "chinese_course": "bac1043f90d22baecc084de6bbc812d3b7fc678ac6160a5a3421e12bd3888c19"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "category": "speech",
+  "subprofile": "speech.hosted_direct",
+  "display_name": "演讲 · 无口译含主持/互动",
+  "difficulty_tier": "M",
+  "interpretation_default": "absent",
+  "enable_interpretation_pipeline": false,
+  "enable_stage3_residual": false,
+  "cut_scope": "edges_and_unsubtitled_gaps",
+  "unsubtitled_speech_default": "protect_interaction_or_clean_silence",
+  "speaker_roles_policy": "host_and_lecturer",
+  "interaction_detection_mode": "av_multicam",
+  "tibetan_recitation_policy": {
+    "enabled": true,
+    "detect_unsubtitled": true,
+    "detect_subtitled": true,
+    "subtitled_restore_mode": "replace_av_keep_subtitle",
+    "min_unsubtitled_seconds": 2.0
+  },
+  "anchor_thresholds": {
+    "min_anchor_gap_seconds": 2.0,
+    "gesture_filter_mode": "standard",
+    "max_gesture_anchors_per_hour": 100,
+    "browse_max_interval_s": 15.0,
+    "ordinary_camera_cut_as_anchor": false
+  },
+  "axis03_policy": "inserts_only",
+  "default_render_review_mp4": true,
+  "prompt_focus": [
+    "本片无现场口译，严禁产生口译删除项，跳过 Stage 3 残译复查",
+    "定向核查片头尾包装/空场、主持人交接边界（Blue）与 >=1.5s 无字幕空段（区分笑声掌声保护 vs 纯静默清理）",
+    "完整标记玩笑↔正式讲法切换、PPT/视频中插、特殊手势及无字幕/有字幕藏文念诵原声保护"
+  ],
+  "video_category": "speech",
+  "video_subprofile": "speech.hosted_direct",
+  "interpretation_policy": "absent",
+  "allowed_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "required_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "allow_interpretation_cuts": false,
+  "stage4_sample_interval_s": 15.0,
+  "qa_section_mode": "disabled",
+  "policy_version": "20261211-content-contract-v1",
+  "policy_digest": "8fa2040c2e024093cce89436fde5b3cc6b0ba700b3aa37d6c7030f15ee8e8e81",
+  "stage_permissions": {
+    "intake": true,
+    "stage1": true,
+    "stage2": true,
+    "stage3": false,
+    "stage4": true,
+    "stage5": true,
+    "stage6": true,
+    "delivery": true
+  },
+  "allowed_cut_purposes": [
+    "empty_intro",
+    "packaged_intro",
+    "chapter_card",
+    "source_fade",
+    "extract_insert",
+    "subtitle_silent_tail",
+    "subtitle_silent_head",
+    "subtitle_gap_cleanup",
+    "nonsemantic_filler",
+    "automatic_short_shot"
+  ]
+}

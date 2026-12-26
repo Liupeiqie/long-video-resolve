@@ -1,0 +1,1290 @@
+{
+  "schema": "resolve-fine-fonts-v1",
+  "revision": "20261202-rc19-all-fonts-bundled-v1",
+  "template_revision": "20261201-rc19-shadow-weight-spacing-v1",
+  "faces": [
+    {
+      "family": "Arial",
+      "style": "Bold",
+      "postscript": "Arial-BoldMT",
+      "variation_values": {},
+      "file_id": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0",
+      "languages": [
+        "de",
+        "fr",
+        "it",
+        "mg",
+        "tr",
+        "uk"
+      ],
+      "uses": [
+        "flying-01-target_course",
+        "flying-02-speaker",
+        "flying-04-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "de",
+          "scope": "flying"
+        },
+        {
+          "locale": "fr",
+          "scope": "flying"
+        },
+        {
+          "locale": "it",
+          "scope": "flying"
+        },
+        {
+          "locale": "mg",
+          "scope": "flying"
+        },
+        {
+          "locale": "tr",
+          "scope": "flying"
+        },
+        {
+          "locale": "uk",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Arial",
+      "style": "Regular",
+      "postscript": "ArialMT",
+      "variation_values": {},
+      "file_id": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+      "languages": [
+        "de",
+        "fr",
+        "it",
+        "mg",
+        "tr",
+        "uk"
+      ],
+      "uses": [
+        "body-target",
+        "flying-01-target_course",
+        "flying-02-speaker",
+        "flying-04-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "de",
+          "scope": "flying"
+        },
+        {
+          "locale": "fr",
+          "scope": "body"
+        },
+        {
+          "locale": "fr",
+          "scope": "flying"
+        },
+        {
+          "locale": "it",
+          "scope": "flying"
+        },
+        {
+          "locale": "mg",
+          "scope": "flying"
+        },
+        {
+          "locale": "tr",
+          "scope": "body"
+        },
+        {
+          "locale": "tr",
+          "scope": "flying"
+        },
+        {
+          "locale": "uk",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Arial Unicode MS",
+      "style": "Regular",
+      "postscript": "ArialUnicodeMS",
+      "variation_values": {},
+      "file_id": "876af2cd4854644e7f3e7feb2f688997fdb3343c6df6693611209c9dfb47ccec",
+      "languages": [
+        "uk"
+      ],
+      "uses": [
+        "body-target"
+      ],
+      "usages": [
+        {
+          "locale": "uk",
+          "scope": "body"
+        }
+      ]
+    },
+    {
+      "family": "Calibri",
+      "style": "Bold",
+      "postscript": "Calibri-Bold",
+      "variation_values": {},
+      "file_id": "4d5c56c07c41315022cd5a24966ade3983ceebce8bc81524e56e4632dd3f242f",
+      "languages": [
+        "id"
+      ],
+      "uses": [
+        "flying-02-speaker"
+      ],
+      "usages": [
+        {
+          "locale": "id",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Calibri",
+      "style": "Regular",
+      "postscript": "Calibri",
+      "variation_values": {},
+      "file_id": "198e8dac512206f27c9bdbfeb3d5b3e55a33de9dcf58d801823ef8c5ef5a76dc",
+      "languages": [
+        "id"
+      ],
+      "uses": [
+        "flying-01-target_course",
+        "flying-02-speaker",
+        "flying-04-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "id",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Heebo",
+      "style": "Bold",
+      "postscript": "Heebo-Bold",
+      "variation_values": {},
+      "file_id": "54d93bf35b8272df73180f687879bda00284a3343d85c3f46ec04d39c89ed5a7",
+      "languages": [
+        "he"
+      ],
+      "uses": [
+        "flying-01-target_course",
+        "flying-02-speaker",
+        "flying-04-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "he",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Heebo",
+      "style": "Regular",
+      "postscript": "Heebo-Regular",
+      "variation_values": {},
+      "file_id": "e9dc1958e6a5aec129ee79f01e9cfb442680b73bf6c72964137daa581a3afd62",
+      "languages": [
+        "he"
+      ],
+      "uses": [
+        "body-target",
+        "flying-01-target_course",
+        "flying-02-speaker",
+        "flying-04-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "he",
+          "scope": "body"
+        },
+        {
+          "locale": "he",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Impact",
+      "style": "Regular",
+      "postscript": "Impact",
+      "variation_values": {},
+      "file_id": "57e95627fd36fe2740e5ee8a91ff1ae74fb216df9580bd23e30d6772814727be",
+      "languages": [
+        "id",
+        "mg"
+      ],
+      "uses": [
+        "flying-01-target_course",
+        "flying-02-speaker",
+        "flying-04-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "id",
+          "scope": "flying"
+        },
+        {
+          "locale": "mg",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Microsoft YaHei",
+      "style": "Light",
+      "postscript": "MicrosoftYaHeiLight",
+      "variation_values": {},
+      "file_id": "2db3f3100589c5795f7917ebc25779d23b69dd19047a963190d9357a5e0dc34c",
+      "languages": [
+        "de",
+        "fr",
+        "he",
+        "id",
+        "it",
+        "mg",
+        "mn",
+        "my",
+        "ta",
+        "tr",
+        "uk"
+      ],
+      "uses": [
+        "flying-02-speaker",
+        "flying-03-chinese_course",
+        "flying-05-chinese-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "de",
+          "scope": "flying"
+        },
+        {
+          "locale": "fr",
+          "scope": "flying"
+        },
+        {
+          "locale": "he",
+          "scope": "flying"
+        },
+        {
+          "locale": "id",
+          "scope": "flying"
+        },
+        {
+          "locale": "it",
+          "scope": "flying"
+        },
+        {
+          "locale": "mg",
+          "scope": "flying"
+        },
+        {
+          "locale": "mn",
+          "scope": "flying"
+        },
+        {
+          "locale": "my",
+          "scope": "flying"
+        },
+        {
+          "locale": "ta",
+          "scope": "flying"
+        },
+        {
+          "locale": "tr",
+          "scope": "flying"
+        },
+        {
+          "locale": "uk",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Microsoft YaHei",
+      "style": "Regular",
+      "postscript": "MicrosoftYaHei",
+      "variation_values": {},
+      "file_id": "e4b3b9d058750fb80899c24f68e35beda606ca92694eff0e9f7f91eec7a846aa",
+      "languages": [
+        "de",
+        "fr",
+        "he",
+        "id",
+        "it",
+        "mg",
+        "mn",
+        "my",
+        "ta",
+        "tr",
+        "uk"
+      ],
+      "uses": [
+        "flying-03-chinese_course"
+      ],
+      "usages": [
+        {
+          "locale": "de",
+          "scope": "flying"
+        },
+        {
+          "locale": "fr",
+          "scope": "flying"
+        },
+        {
+          "locale": "he",
+          "scope": "flying"
+        },
+        {
+          "locale": "id",
+          "scope": "flying"
+        },
+        {
+          "locale": "it",
+          "scope": "flying"
+        },
+        {
+          "locale": "mg",
+          "scope": "flying"
+        },
+        {
+          "locale": "mn",
+          "scope": "flying"
+        },
+        {
+          "locale": "my",
+          "scope": "flying"
+        },
+        {
+          "locale": "ta",
+          "scope": "flying"
+        },
+        {
+          "locale": "tr",
+          "scope": "flying"
+        },
+        {
+          "locale": "uk",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Monaco",
+      "style": "Regular",
+      "postscript": "Monaco",
+      "variation_values": {},
+      "file_id": "e110b2fb6248c654878dee87e9805ac0b2afc8fab19099cf92bfe12ea085c028",
+      "languages": [
+        "mn"
+      ],
+      "uses": [
+        "body-target"
+      ],
+      "usages": [
+        {
+          "locale": "mn",
+          "scope": "body"
+        }
+      ]
+    },
+    {
+      "family": "Myanmar MN",
+      "style": "Regular",
+      "postscript": "MyanmarMN",
+      "variation_values": {},
+      "file_id": "e6bf13d07c820a75b13e9d5060255d8e48ddeb3e69d46dd6ed4203b20a0d0d45",
+      "languages": [
+        "my"
+      ],
+      "uses": [
+        "flying-01-target_course",
+        "flying-02-speaker",
+        "flying-04-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "my",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Myanmar Sangam MN",
+      "style": "Bold",
+      "postscript": "MyanmarSangamMN-Bold",
+      "variation_values": {},
+      "file_id": "3772190509b76977ec1c57120e1bc6c78dab0551d6a448dde95fbe25092c1504",
+      "languages": [
+        "my"
+      ],
+      "uses": [
+        "flying-01-target_course",
+        "flying-02-speaker",
+        "flying-04-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "my",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Myanmar Sangam MN",
+      "style": "Regular",
+      "postscript": "MyanmarSangamMN",
+      "variation_values": {},
+      "file_id": "3772190509b76977ec1c57120e1bc6c78dab0551d6a448dde95fbe25092c1504",
+      "languages": [
+        "my"
+      ],
+      "uses": [
+        "flying-01-target_course"
+      ],
+      "usages": [
+        {
+          "locale": "my",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Nirmala UI",
+      "style": "Bold",
+      "postscript": "NirmalaUI-Bold",
+      "variation_values": {},
+      "file_id": "ad02cdfc06e144ac45f318e8e5a64cbe04c7479d4beb91d25f5a319a466b1767",
+      "languages": [
+        "ta"
+      ],
+      "uses": [
+        "flying-01-target_course",
+        "flying-02-speaker",
+        "flying-04-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "ta",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Nirmala UI",
+      "style": "Regular",
+      "postscript": "NirmalaUI",
+      "variation_values": {},
+      "file_id": "ad02cdfc06e144ac45f318e8e5a64cbe04c7479d4beb91d25f5a319a466b1767",
+      "languages": [
+        "ta"
+      ],
+      "uses": [
+        "flying-01-target_course",
+        "flying-02-speaker",
+        "flying-04-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "ta",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Noto Sans",
+      "style": "SemiBold",
+      "postscript": "NotoSans-SemiBold",
+      "variation_values": {
+        "2003265652": 600
+      },
+      "file_id": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
+      "languages": [
+        "mg"
+      ],
+      "uses": [
+        "body-target"
+      ],
+      "usages": [
+        {
+          "locale": "mg",
+          "scope": "body"
+        }
+      ]
+    },
+    {
+      "family": "Noto Sans Myanmar",
+      "style": "Regular",
+      "postscript": "NotoSansMyanmar-Regular",
+      "variation_values": {},
+      "file_id": "52189a3758c54cb0f37d6452d029d24a866fb1ef89bab970e320fe72cd7b0741",
+      "languages": [
+        "my"
+      ],
+      "uses": [
+        "body-target"
+      ],
+      "usages": [
+        {
+          "locale": "my",
+          "scope": "body"
+        }
+      ]
+    },
+    {
+      "family": "Noto Sans SC",
+      "style": "Regular",
+      "postscript": "NotoSansSC-Thin_Regular",
+      "variation_values": {
+        "2003265652": 400
+      },
+      "file_id": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "languages": [
+        "de",
+        "fr",
+        "he",
+        "id",
+        "it",
+        "mg",
+        "mn",
+        "my",
+        "ta",
+        "tr",
+        "uk"
+      ],
+      "uses": [
+        "body-chinese",
+        "body-target"
+      ],
+      "usages": [
+        {
+          "locale": "de",
+          "scope": "body"
+        },
+        {
+          "locale": "fr",
+          "scope": "body"
+        },
+        {
+          "locale": "he",
+          "scope": "body"
+        },
+        {
+          "locale": "id",
+          "scope": "body"
+        },
+        {
+          "locale": "it",
+          "scope": "body"
+        },
+        {
+          "locale": "mg",
+          "scope": "body"
+        },
+        {
+          "locale": "mn",
+          "scope": "body"
+        },
+        {
+          "locale": "my",
+          "scope": "body"
+        },
+        {
+          "locale": "ta",
+          "scope": "body"
+        },
+        {
+          "locale": "tr",
+          "scope": "body"
+        },
+        {
+          "locale": "uk",
+          "scope": "body"
+        }
+      ]
+    },
+    {
+      "family": "Noto Sans Tamil",
+      "style": "Regular",
+      "postscript": "NotoSansTamil-Regular",
+      "variation_values": {},
+      "file_id": "b842cf068ae3e2b5a2bd04b14d0e7fec74e7742dceadb59df14463f9ea5ca3a0",
+      "languages": [
+        "ta"
+      ],
+      "uses": [
+        "body-target"
+      ],
+      "usages": [
+        {
+          "locale": "ta",
+          "scope": "body"
+        }
+      ]
+    },
+    {
+      "family": "PT Mono",
+      "style": "Regular",
+      "postscript": "PTMono-Regular",
+      "variation_values": {},
+      "file_id": "449fd64aa2425eeba37237c73853a89daa94c6e43c1faafba0b53c2c13c3e2c7",
+      "languages": [
+        "mn",
+        "my"
+      ],
+      "uses": [
+        "flying-01-target_course"
+      ],
+      "usages": [
+        {
+          "locale": "mn",
+          "scope": "flying"
+        },
+        {
+          "locale": "my",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "PT Serif Caption",
+      "style": "Regular",
+      "postscript": "PTSerif-Caption",
+      "variation_values": {},
+      "file_id": "2848fdac9b77a47983ce867bda6408b7cd4e3535c19e1e1a88aa7ae7b7b9c45e",
+      "languages": [
+        "mn"
+      ],
+      "uses": [
+        "flying-01-target_course",
+        "flying-02-speaker",
+        "flying-04-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "mn",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Phosphate",
+      "style": "Solid",
+      "postscript": "Phosphate-Solid",
+      "variation_values": {},
+      "file_id": "5a41e3fd2fe555722aac02ef921dbc88e1c24ad86edbba5078b6c22d9a18df8b",
+      "languages": [
+        "mn"
+      ],
+      "uses": [
+        "flying-01-target_course"
+      ],
+      "usages": [
+        {
+          "locale": "mn",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Sarasa UI SC",
+      "style": "Regular",
+      "postscript": "Sarasa-UI-SC-Regular",
+      "variation_values": {},
+      "file_id": "81fc5857cbc9b05a16a75c7ad3e848032df52dddd29192f14b48d4b449c973f7",
+      "languages": [
+        "de",
+        "it"
+      ],
+      "uses": [
+        "body-target"
+      ],
+      "usages": [
+        {
+          "locale": "de",
+          "scope": "body"
+        },
+        {
+          "locale": "it",
+          "scope": "body"
+        }
+      ]
+    },
+    {
+      "family": "Times New Roman",
+      "style": "Regular",
+      "postscript": "TimesNewRomanPSMT",
+      "variation_values": {},
+      "file_id": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3",
+      "languages": [
+        "mg"
+      ],
+      "uses": [
+        "flying-01-target_course",
+        "flying-02-speaker",
+        "flying-04-corner-badge"
+      ],
+      "usages": [
+        {
+          "locale": "mg",
+          "scope": "flying"
+        }
+      ]
+    },
+    {
+      "family": "Tw Cen MT",
+      "style": "Regular",
+      "postscript": "TwCenMT-Regular",
+      "variation_values": {},
+      "file_id": "10df71cef84ae0d7031d7ffa072b185343365be0e59bec4ac231e7c77811584b",
+      "languages": [
+        "id"
+      ],
+      "uses": [
+        "flying-01-target_course"
+      ],
+      "usages": [
+        {
+          "locale": "id",
+          "scope": "flying"
+        }
+      ]
+    }
+  ],
+  "licenses": [
+    {
+      "id": "heebo-OFL-and-copyright",
+      "path": "licenses/heebo-OFL-and-copyright.txt",
+      "sha256": "81930cd066251f2080379881be652dc5df5d7ffee6a1a0901e0be0086cab4564",
+      "source_url": "https://openfontlicense.org/open-font-license-official-text/"
+    },
+    {
+      "id": "noto-sans-OFL-and-copyright",
+      "path": "licenses/noto-sans-OFL-and-copyright.txt",
+      "sha256": "3b51f29edeef932218d61e40581d499e4ccb6d19794d4d6171493fd506257cf4",
+      "source_url": "https://openfontlicense.org/open-font-license-official-text/"
+    },
+    {
+      "id": "noto-sans-myanmar-system-OFL-and-copyright",
+      "path": "licenses/noto-sans-myanmar-system-OFL-and-copyright.txt",
+      "sha256": "a318b4ccd3330be91102c66db2a1c3971d5bb0ff016bff093b831b3fb9d41795",
+      "source_url": "https://openfontlicense.org/open-font-license-official-text/"
+    },
+    {
+      "id": "noto-sans-sc-OFL-and-copyright",
+      "path": "licenses/noto-sans-sc-OFL-and-copyright.txt",
+      "sha256": "d8b00e8e4511188fb0ce403281f7d82d9d6c6d519e3e04abe3ac7e0bef61193c",
+      "source_url": "https://openfontlicense.org/open-font-license-official-text/"
+    },
+    {
+      "id": "noto-sans-tamil-OFL-and-copyright",
+      "path": "licenses/noto-sans-tamil-OFL-and-copyright.txt",
+      "sha256": "a86e899a0d0372fdd118db3afdac87a714ce94831d16ff65df833de744e65815",
+      "source_url": "https://openfontlicense.org/open-font-license-official-text/"
+    },
+    {
+      "id": "paratype-free-font-1.3-from-macos",
+      "path": "licenses/paratype-free-font-1.3-from-macos.txt",
+      "sha256": "4dd40387d2d8969dfb05f029e45c907f5e1743d20ae131987ce94d83053a14ae",
+      "source_url": "https://www.apple.com/legal/sla/"
+    },
+    {
+      "id": "PTMono-copyright-notice",
+      "path": "licenses/PTMono-copyright-notice.txt",
+      "sha256": "bc30fadb6a64bc220b008b3857cfda10e0b14fe7fb9f26dff404f6225ae45461",
+      "source_url": "https://www.apple.com/legal/sla/"
+    },
+    {
+      "id": "PTSerifCaption-copyright-notice",
+      "path": "licenses/PTSerifCaption-copyright-notice.txt",
+      "sha256": "07e08a9832a5c7dc4125cbed3c3a4d80d5ebbf25257c08211168e7c5cc71b2e4",
+      "source_url": "https://www.apple.com/legal/sla/"
+    },
+    {
+      "id": "sarasa-ui-sc-v1.0.42-LICENSE",
+      "path": "licenses/sarasa-ui-sc-v1.0.42-LICENSE.txt",
+      "sha256": "32c932e0dbae4f6e6386964bbc2d04178707665a05ca65cf636241af13d50a53",
+      "source_url": "https://github.com/be5invis/Sarasa-Gothic/tree/v1.0.42"
+    },
+    {
+      "id": "arial-unicode-original-notice",
+      "path": "licenses/arial-unicode-original-notice.txt",
+      "sha256": "6371f5f3ea1a6e9b6ed00049559831e3ab93f46c83a0f9612aa1083383f263df",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "arial-original-notice",
+      "path": "licenses/arial-original-notice.txt",
+      "sha256": "90a4d56eabd8e4e5bf068864bb97e0c5dae2b7a0bbc6cf75192d1ebe201fa1f9",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "monaco-original-notice",
+      "path": "licenses/monaco-original-notice.txt",
+      "sha256": "fdc84eadc64cee444a7c92697e81a50b385298b083e7caa7b7128af1dbe92e35",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "original-notice-d72db21f9242",
+      "path": "licenses/original-notice-d72db21f9242.txt",
+      "sha256": "7634e1889013b642863e1f58a8c2e4fe6453de3d9628ce8eb8f63f57cffd371b",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "original-notice-4d5c56c07c41",
+      "path": "licenses/original-notice-4d5c56c07c41.txt",
+      "sha256": "68a73150d1aacd357e6e7a87805cf22e585e27ab38aef3f3a6eb3a115be478cb",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "original-notice-198e8dac5122",
+      "path": "licenses/original-notice-198e8dac5122.txt",
+      "sha256": "d2143ec5c97fee671b70956bdb4de498760c3fb3ad6849af402dc7525a4b6641",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "original-notice-57e95627fd36",
+      "path": "licenses/original-notice-57e95627fd36.txt",
+      "sha256": "693a44357a4810dd03b1abe8f3a87535ed8317df2f5017526781b38797253fee",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "original-notice-2db3f3100589",
+      "path": "licenses/original-notice-2db3f3100589.txt",
+      "sha256": "f12f17c195531929b627d5c369edda472e4f62cb906ee766ffdb6311795b69b5",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "original-notice-e4b3b9d05875",
+      "path": "licenses/original-notice-e4b3b9d05875.txt",
+      "sha256": "b3a26ef7b9f9ecffdfddc2cc843ffd6c9e5733a4649569664e53f89a20bef299",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "original-notice-e6bf13d07c82",
+      "path": "licenses/original-notice-e6bf13d07c82.txt",
+      "sha256": "a05db6e8a422a41d9ff9fdfc88cf1a2639d3d450d62fc0007e0fdfb4bc598b80",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "original-notice-3772190509b7",
+      "path": "licenses/original-notice-3772190509b7.txt",
+      "sha256": "0eaf9c9e95aee7e7e4cb4a3fad6b4951fcedb7a14f060ff04da3923f34713454",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "original-notice-ad02cdfc06e1",
+      "path": "licenses/original-notice-ad02cdfc06e1.txt",
+      "sha256": "5f3787531ba285af060c9c818d735b24fc441b265b460023233d2879d1099cdf",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "original-notice-5a41e3fd2fe5",
+      "path": "licenses/original-notice-5a41e3fd2fe5.txt",
+      "sha256": "360481a9ff00c28b63b8480a23a28bc7f6945976829863403efffa2d133c0da1",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "original-notice-f3b4ffff71c2",
+      "path": "licenses/original-notice-f3b4ffff71c2.txt",
+      "sha256": "b69d9bb48863c0ce62c97ee621e6f3eeff29d15ab9ccec39a98c62a2356931f7",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    },
+    {
+      "id": "original-notice-10df71cef84a",
+      "path": "licenses/original-notice-10df71cef84a.txt",
+      "sha256": "0a1f85f9ab45215ddfdb6bade76109a0661383c96dd106cb3489e539ea7fb9ac",
+      "source": "embedded font name table; original notices preserved",
+      "license_grant": "original-license-applies"
+    }
+  ],
+  "policy": {
+    "silent_substitution": false,
+    "source_binaries_unchanged": true,
+    "entire_collections_preserved": true,
+    "resolve_font_visibility_requires_application_readback": true,
+    "body_payload_locales_complete": [
+      "mn",
+      "my",
+      "de",
+      "ta",
+      "tr",
+      "uk",
+      "it",
+      "id",
+      "mg",
+      "fr",
+      "he"
+    ],
+    "user_requested_repository_packaging": true,
+    "packaging_authority": "user-explicit-2026-12-02-15",
+    "original_licenses_apply": true,
+    "flying_payload_locales_complete": [
+      "mn",
+      "my",
+      "de",
+      "ta",
+      "tr",
+      "uk",
+      "it",
+      "id",
+      "mg",
+      "fr",
+      "he"
+    ]
+  },
+  "distribution": "complete-user-requested-font-payload-original-licenses-apply",
+  "files": [
+    {
+      "id": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0",
+      "sha256": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0",
+      "size": 750984,
+      "path": "payload/d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0.ttf",
+      "bundled": true,
+      "original_name": "Arial Bold.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "original-notice-d72db21f9242"
+      ],
+      "redistribution": "user-requested-repository-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-15"
+    },
+    {
+      "id": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+      "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+      "size": 773236,
+      "path": "payload/525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9.ttf",
+      "bundled": true,
+      "original_name": "Arial.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "arial-original-notice"
+      ],
+      "redistribution": "user-requested-local-team-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-06"
+    },
+    {
+      "id": "876af2cd4854644e7f3e7feb2f688997fdb3343c6df6693611209c9dfb47ccec",
+      "sha256": "876af2cd4854644e7f3e7feb2f688997fdb3343c6df6693611209c9dfb47ccec",
+      "size": 23278008,
+      "path": "payload/876af2cd4854644e7f3e7feb2f688997fdb3343c6df6693611209c9dfb47ccec.ttf",
+      "bundled": true,
+      "original_name": "Arial Unicode.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "arial-unicode-original-notice"
+      ],
+      "redistribution": "user-requested-local-team-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-06"
+    },
+    {
+      "id": "4d5c56c07c41315022cd5a24966ade3983ceebce8bc81524e56e4632dd3f242f",
+      "sha256": "4d5c56c07c41315022cd5a24966ade3983ceebce8bc81524e56e4632dd3f242f",
+      "size": 1613668,
+      "path": "payload/4d5c56c07c41315022cd5a24966ade3983ceebce8bc81524e56e4632dd3f242f.ttf",
+      "bundled": true,
+      "original_name": "ResolveFine-calibrib.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "original-notice-4d5c56c07c41"
+      ],
+      "redistribution": "user-requested-repository-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-15"
+    },
+    {
+      "id": "198e8dac512206f27c9bdbfeb3d5b3e55a33de9dcf58d801823ef8c5ef5a76dc",
+      "sha256": "198e8dac512206f27c9bdbfeb3d5b3e55a33de9dcf58d801823ef8c5ef5a76dc",
+      "size": 1648120,
+      "path": "payload/198e8dac512206f27c9bdbfeb3d5b3e55a33de9dcf58d801823ef8c5ef5a76dc.ttf",
+      "bundled": true,
+      "original_name": "calibri.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "original-notice-198e8dac5122"
+      ],
+      "redistribution": "user-requested-repository-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-15"
+    },
+    {
+      "id": "54d93bf35b8272df73180f687879bda00284a3343d85c3f46ec04d39c89ed5a7",
+      "sha256": "54d93bf35b8272df73180f687879bda00284a3343d85c3f46ec04d39c89ed5a7",
+      "size": 82508,
+      "path": "payload/54d93bf35b8272df73180f687879bda00284a3343d85c3f46ec04d39c89ed5a7.ttf",
+      "bundled": true,
+      "original_name": "ResolveFine-Heebo-Bold.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "heebo-OFL-and-copyright"
+      ],
+      "redistribution": "permitted"
+    },
+    {
+      "id": "e9dc1958e6a5aec129ee79f01e9cfb442680b73bf6c72964137daa581a3afd62",
+      "sha256": "e9dc1958e6a5aec129ee79f01e9cfb442680b73bf6c72964137daa581a3afd62",
+      "size": 81684,
+      "path": "payload/e9dc1958e6a5aec129ee79f01e9cfb442680b73bf6c72964137daa581a3afd62.ttf",
+      "bundled": true,
+      "original_name": "ResolveFine-Heebo-Regular.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "heebo-OFL-and-copyright"
+      ],
+      "redistribution": "permitted"
+    },
+    {
+      "id": "57e95627fd36fe2740e5ee8a91ff1ae74fb216df9580bd23e30d6772814727be",
+      "sha256": "57e95627fd36fe2740e5ee8a91ff1ae74fb216df9580bd23e30d6772814727be",
+      "size": 138488,
+      "path": "payload/57e95627fd36fe2740e5ee8a91ff1ae74fb216df9580bd23e30d6772814727be.ttf",
+      "bundled": true,
+      "original_name": "Impact.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "original-notice-57e95627fd36"
+      ],
+      "redistribution": "user-requested-repository-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-15"
+    },
+    {
+      "id": "2db3f3100589c5795f7917ebc25779d23b69dd19047a963190d9357a5e0dc34c",
+      "sha256": "2db3f3100589c5795f7917ebc25779d23b69dd19047a963190d9357a5e0dc34c",
+      "size": 12139380,
+      "path": "payload/2db3f3100589c5795f7917ebc25779d23b69dd19047a963190d9357a5e0dc34c.ttc",
+      "bundled": true,
+      "original_name": "msyhl.ttc",
+      "face_count": 2,
+      "license_ids": [
+        "original-notice-2db3f3100589"
+      ],
+      "redistribution": "user-requested-repository-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-15"
+    },
+    {
+      "id": "e4b3b9d058750fb80899c24f68e35beda606ca92694eff0e9f7f91eec7a846aa",
+      "sha256": "e4b3b9d058750fb80899c24f68e35beda606ca92694eff0e9f7f91eec7a846aa",
+      "size": 19647736,
+      "path": "payload/e4b3b9d058750fb80899c24f68e35beda606ca92694eff0e9f7f91eec7a846aa.ttc",
+      "bundled": true,
+      "original_name": "msyh.ttc",
+      "face_count": 2,
+      "license_ids": [
+        "original-notice-e4b3b9d05875"
+      ],
+      "redistribution": "user-requested-repository-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-15"
+    },
+    {
+      "id": "e110b2fb6248c654878dee87e9805ac0b2afc8fab19099cf92bfe12ea085c028",
+      "sha256": "e110b2fb6248c654878dee87e9805ac0b2afc8fab19099cf92bfe12ea085c028",
+      "size": 534216,
+      "path": "payload/e110b2fb6248c654878dee87e9805ac0b2afc8fab19099cf92bfe12ea085c028.ttf",
+      "bundled": true,
+      "original_name": "Monaco.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "monaco-original-notice"
+      ],
+      "redistribution": "user-requested-local-team-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-06"
+    },
+    {
+      "id": "e6bf13d07c820a75b13e9d5060255d8e48ddeb3e69d46dd6ed4203b20a0d0d45",
+      "sha256": "e6bf13d07c820a75b13e9d5060255d8e48ddeb3e69d46dd6ed4203b20a0d0d45",
+      "size": 242060,
+      "path": "payload/e6bf13d07c820a75b13e9d5060255d8e48ddeb3e69d46dd6ed4203b20a0d0d45.ttc",
+      "bundled": true,
+      "original_name": "Myanmar MN.ttc",
+      "face_count": 2,
+      "license_ids": [
+        "original-notice-e6bf13d07c82"
+      ],
+      "redistribution": "user-requested-repository-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-15"
+    },
+    {
+      "id": "3772190509b76977ec1c57120e1bc6c78dab0551d6a448dde95fbe25092c1504",
+      "sha256": "3772190509b76977ec1c57120e1bc6c78dab0551d6a448dde95fbe25092c1504",
+      "size": 193720,
+      "path": "payload/3772190509b76977ec1c57120e1bc6c78dab0551d6a448dde95fbe25092c1504.ttc",
+      "bundled": true,
+      "original_name": "Myanmar Sangam MN.ttc",
+      "face_count": 2,
+      "license_ids": [
+        "original-notice-3772190509b7"
+      ],
+      "redistribution": "user-requested-repository-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-15"
+    },
+    {
+      "id": "ad02cdfc06e144ac45f318e8e5a64cbe04c7479d4beb91d25f5a319a466b1767",
+      "sha256": "ad02cdfc06e144ac45f318e8e5a64cbe04c7479d4beb91d25f5a319a466b1767",
+      "size": 5304988,
+      "path": "payload/ad02cdfc06e144ac45f318e8e5a64cbe04c7479d4beb91d25f5a319a466b1767.ttc",
+      "bundled": true,
+      "original_name": "ResolveFine-Nirmala.ttc",
+      "face_count": 6,
+      "license_ids": [
+        "original-notice-ad02cdfc06e1"
+      ],
+      "redistribution": "user-requested-repository-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-15"
+    },
+    {
+      "id": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
+      "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d",
+      "size": 2049096,
+      "path": "payload/bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d.ttf",
+      "bundled": true,
+      "original_name": "NotoSans[wdth,wght].ttf",
+      "face_count": 1,
+      "license_ids": [
+        "noto-sans-OFL-and-copyright"
+      ],
+      "redistribution": "permitted"
+    },
+    {
+      "id": "52189a3758c54cb0f37d6452d029d24a866fb1ef89bab970e320fe72cd7b0741",
+      "sha256": "52189a3758c54cb0f37d6452d029d24a866fb1ef89bab970e320fe72cd7b0741",
+      "size": 1727576,
+      "path": "payload/52189a3758c54cb0f37d6452d029d24a866fb1ef89bab970e320fe72cd7b0741.ttc",
+      "bundled": true,
+      "original_name": "NotoSansMyanmar.ttc",
+      "face_count": 18,
+      "license_ids": [
+        "noto-sans-myanmar-system-OFL-and-copyright"
+      ],
+      "redistribution": "permitted"
+    },
+    {
+      "id": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+      "size": 17772300,
+      "path": "payload/a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da.ttf",
+      "bundled": true,
+      "original_name": "NotoSansSC-Variable.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "noto-sans-sc-OFL-and-copyright"
+      ],
+      "redistribution": "permitted"
+    },
+    {
+      "id": "b842cf068ae3e2b5a2bd04b14d0e7fec74e7742dceadb59df14463f9ea5ca3a0",
+      "sha256": "b842cf068ae3e2b5a2bd04b14d0e7fec74e7742dceadb59df14463f9ea5ca3a0",
+      "size": 97016,
+      "path": "payload/b842cf068ae3e2b5a2bd04b14d0e7fec74e7742dceadb59df14463f9ea5ca3a0.ttf",
+      "bundled": true,
+      "original_name": "NotoSansTamil-Regular.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "noto-sans-tamil-OFL-and-copyright"
+      ],
+      "redistribution": "permitted"
+    },
+    {
+      "id": "449fd64aa2425eeba37237c73853a89daa94c6e43c1faafba0b53c2c13c3e2c7",
+      "sha256": "449fd64aa2425eeba37237c73853a89daa94c6e43c1faafba0b53c2c13c3e2c7",
+      "size": 315876,
+      "path": "payload/449fd64aa2425eeba37237c73853a89daa94c6e43c1faafba0b53c2c13c3e2c7.ttc",
+      "bundled": true,
+      "original_name": "PTMono.ttc",
+      "face_count": 2,
+      "license_ids": [
+        "paratype-free-font-1.3-from-macos",
+        "PTMono-copyright-notice"
+      ],
+      "redistribution": "permitted"
+    },
+    {
+      "id": "2848fdac9b77a47983ce867bda6408b7cd4e3535c19e1e1a88aa7ae7b7b9c45e",
+      "sha256": "2848fdac9b77a47983ce867bda6408b7cd4e3535c19e1e1a88aa7ae7b7b9c45e",
+      "size": 706700,
+      "path": "payload/2848fdac9b77a47983ce867bda6408b7cd4e3535c19e1e1a88aa7ae7b7b9c45e.ttc",
+      "bundled": true,
+      "original_name": "PTSerifCaption.ttc",
+      "face_count": 2,
+      "license_ids": [
+        "paratype-free-font-1.3-from-macos",
+        "PTSerifCaption-copyright-notice"
+      ],
+      "redistribution": "permitted"
+    },
+    {
+      "id": "5a41e3fd2fe555722aac02ef921dbc88e1c24ad86edbba5078b6c22d9a18df8b",
+      "sha256": "5a41e3fd2fe555722aac02ef921dbc88e1c24ad86edbba5078b6c22d9a18df8b",
+      "size": 232068,
+      "path": "payload/5a41e3fd2fe555722aac02ef921dbc88e1c24ad86edbba5078b6c22d9a18df8b.ttc",
+      "bundled": true,
+      "original_name": "Phosphate.ttc",
+      "face_count": 2,
+      "license_ids": [
+        "original-notice-5a41e3fd2fe5"
+      ],
+      "redistribution": "user-requested-repository-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-15"
+    },
+    {
+      "id": "81fc5857cbc9b05a16a75c7ad3e848032df52dddd29192f14b48d4b449c973f7",
+      "sha256": "81fc5857cbc9b05a16a75c7ad3e848032df52dddd29192f14b48d4b449c973f7",
+      "size": 24049996,
+      "path": "payload/81fc5857cbc9b05a16a75c7ad3e848032df52dddd29192f14b48d4b449c973f7.ttf",
+      "bundled": true,
+      "original_name": "SarasaUiSC-Regular.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "sarasa-ui-sc-v1.0.42-LICENSE"
+      ],
+      "redistribution": "permitted"
+    },
+    {
+      "id": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3",
+      "sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3",
+      "size": 824920,
+      "path": "payload/f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3.ttf",
+      "bundled": true,
+      "original_name": "Times New Roman.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "original-notice-f3b4ffff71c2"
+      ],
+      "redistribution": "user-requested-repository-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-15"
+    },
+    {
+      "id": "10df71cef84ae0d7031d7ffa072b185343365be0e59bec4ac231e7c77811584b",
+      "sha256": "10df71cef84ae0d7031d7ffa072b185343365be0e59bec4ac231e7c77811584b",
+      "size": 76252,
+      "path": "payload/10df71cef84ae0d7031d7ffa072b185343365be0e59bec4ac231e7c77811584b.ttf",
+      "bundled": true,
+      "original_name": "ResolveFine-TwCenMT-Regular.ttf",
+      "face_count": 1,
+      "license_ids": [
+        "original-notice-10df71cef84a"
+      ],
+      "redistribution": "user-requested-repository-payload-original-license-applies",
+      "packaging_authority": "user-explicit-2026-12-02-15"
+    }
+  ],
+  "parent_revision": "20261202-rc19-four-body-fonts-bundled-v1"
+}

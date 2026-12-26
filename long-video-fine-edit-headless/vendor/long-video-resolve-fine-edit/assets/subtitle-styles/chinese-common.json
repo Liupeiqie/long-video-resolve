@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "policy": "common-chinese-id-v1",
+  "source_locale": "id",
+  "correction": "2026-12-01-13",
+  "run_style": {
+    "font": "Noto Sans SC",
+    "style": "Regular",
+    "size": 45
+  },
+  "nodes": {
+    "CharacterSizeY": 1.0,
+    "UseFrameFormatSettings": 1.0,
+    "Font": "Noto Sans SC",
+    "Style": "Regular",
+    "Size": 0.041666666666666664,
+    "HorizontalLeftCenterRight": 0.0,
+    "HorizontalJustificationNew": 3.0,
+    "VerticalJustificationNew": 3.0,
+    "CharacterSpacing": 1.0,
+    "CharacterSizeX": 1.0,
+    "Enabled1": 1.0,
+    "Red1": 1.0,
+    "Green1": 1.0,
+    "Blue1": 1.0,
+    "Alpha1": 1.0,
+    "Enabled2": 1.0,
+    "Red2": 1.0,
+    "Green2": 1.0,
+    "Blue2": 1.0,
+    "Opacity2": 1.0,
+    "Thickness2": 0.022222222222222223,
+    "Softness2": 0.0,
+    "Enabled3": 1.0,
+    "Red3": 0.0,
+    "Green3": 0.0,
+    "Blue3": 0.0,
+    "Opacity3": 1.0,
+    "Offset3": [
+      0.06666666666666667,
+      -0.06666666666666667
+    ],
+    "SoftnessX3": 4.0,
+    "SoftnessY3": 4.0,
+    "Softness3": 1.0
+  },
+  "template_inputs": {
+    "CharacterSizeY": 1.0,
+    "UseFrameFormatSettings": 1,
+    "Font": "Noto Sans SC",
+    "Style": "Regular",
+    "Size": 0.041666666666666664,
+    "Center": [
+      0.5,
+      0.05555555555555555
+    ],
+    "HorizontalLeftCenterRight": 0,
+    "HorizontalJustificationNew": 3,
+    "VerticalJustificationNew": 3,
+    "CharacterSpacing": 1,
+    "CharacterSizeX": 1.0,
+    "Enabled1": 1,
+    "Red1": 1,
+    "Green1": 1,
+    "Blue1": 1,
+    "Alpha1": 1,
+    "Enabled2": 1,
+    "Red2": 1.0,
+    "Green2": 1.0,
+    "Blue2": 1.0,
+    "Opacity2": 1,
+    "Thickness2": 0.022222222222222223,
+    "Softness2": 0,
+    "Enabled3": 1,
+    "Red3": 0,
+    "Green3": 0,
+    "Blue3": 0,
+    "Opacity3": 1,
+    "Offset3": [
+      0.06666666666666667,
+      -0.06666666666666667
+    ],
+    "SoftnessX3": 4,
+    "SoftnessY3": 4,
+    "Softness3": 1
+  },
+  "bottom_px": 1040,
+  "exception": [
+    "LineSpacing",
+    "foreign_gap_px",
+    "chinese_gap_px"
+  ],
+  "inspector_source": {
+    "font": "Noto Sans SC",
+    "style": "Regular",
+    "size": 45,
+    "character_spacing": 0,
+    "scale_x": 1,
+    "scale_y": 1,
+    "horizontal_alignment": "center",
+    "position": [
+      960,
+      30
+    ],
+    "fill": "white",
+    "outline": {
+      "color": "white",
+      "size": 1,
+      "outside_only": true
+    },
+    "shadow": {
+      "color": "black",
+      "offset": [
+        3,
+        -3
+      ],
+      "blur": 4,
+      "opacity_percent": 100
+    }
+  },
+  "native_reference": {
+    "profile_sha256": "886e1305e49c62943aa0bf8d23e098e817cd500f3998309ce20a893d2b7031a8",
+    "template_sha256": "3de969c8e79ac882739f2b23645ce448c08eb54f962eaa0e7cff27b7ff56668e"
+  },
+  "rule": "All Chinese body runs use the Indonesian baseline; line spacing alone may vary. Target-language runs retain their own settings."
+}

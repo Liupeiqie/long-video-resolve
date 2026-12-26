@@ -1,0 +1,52 @@
+{
+  "policy": "confirmed-effective-character-rates-v1",
+  "counter": "unicode_letters_digits",
+  "rate_unit": "effective_characters_per_minute",
+  "check_duration_ms": 120000,
+  "languages": {
+    "uk": {
+      "name": "乌克兰语",
+      "rate": 750
+    },
+    "it": {
+      "name": "意大利语",
+      "rate": 750
+    },
+    "mg": {
+      "name": "马达加斯加语",
+      "rate": 780
+    },
+    "he": {
+      "name": "希伯来语",
+      "rate": 650
+    },
+    "fr": {
+      "name": "法语",
+      "rate": 803
+    },
+    "my": {
+      "name": "缅甸语",
+      "rate": 420
+    },
+    "tr": {
+      "name": "土耳其语",
+      "rate": 770
+    },
+    "de": {
+      "name": "德语",
+      "rate": 850
+    },
+    "ta": {
+      "name": "泰米尔语",
+      "rate": 450
+    },
+    "mn": {
+      "name": "蒙古语",
+      "rate": 750
+    },
+    "id": {
+      "name": "印尼语",
+      "rate": 750
+    }
+  }
+}

@@ -1,0 +1,1457 @@
+{
+  "schema": 1,
+  "revision": "20261203-rc19-venue-natural-spacing-v1",
+  "locale": "my",
+  "status": "resolve-tested-template-module",
+  "layout": "33-compact-20261202",
+  "policy": "native-33-compact-v2",
+  "layout_constraints_sha256": "a4ac1a3e656009da658e930eb677bcd6de2dbd644c96db2dd06a33a008b17c6a",
+  "recipe_sha256": "11b0f6d45d7947c080de18426235e2f582506d4167c447968c0f2504c8ea3704",
+  "environment": {
+    "machine_fingerprint": "c339f96024244935f2f7a8befe668df48d2ed2fa245da63713415bbed4e6ad5d",
+    "system": "Darwin",
+    "release": "25.5.0",
+    "architecture": "arm64",
+    "resolve_app_version": "21.2.00006",
+    "resolve_sdk_version": "21.2.0.6",
+    "font_manifest_sha256": "c00188e818f74ba8af67bd4b87518a4fb477850f5a8bf175e88d75f943b4ec0e"
+  },
+  "technical_validation_only": true,
+  "technical_fixture_is_course_approval": false,
+  "measured_native_saved_reopened": true,
+  "baked_template_final_native_verified": true,
+  "native_saved_reopened": true,
+  "template_hashes": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "a10649bf42ff0ac3f358e78cd541a33da28f0ac39ca41b6422985398d1ea9bcc"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "31124a8b90696a49b95535bbe1a3000134f5779700df9728f636a087087f9c52"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "df9e124946bd0e535fe494c6f98c2e9af203d147d14d923f3edd722eea9064a3"
+    }
+  },
+  "components": [
+    {
+      "kind": "target_course",
+      "technical_fixture_only": false,
+      "evidence_scope": "technical-template-validation-only",
+      "sample_origin": "existing-reference-sample",
+      "sample_text": {
+        "topic": "အာရုံစူးစိုက်မှုနှင့် တရားအားထုတ်ခြင်း",
+        "venue": "ယေးလ်တက္ကသိုလ်",
+        "date": "2014.11.12"
+      },
+      "course_approved": false,
+      "source_template": {
+        "path": "history/left-before-compact-20261202/01-target_course.setting",
+        "sha256": "6e3af62f5190636d3eb854b78f57a43a59f0565d5416d73dd420a2de4f66c4ce"
+      },
+      "baked_template": {
+        "path": "01-target_course.setting",
+        "sha256": "cd56364ce15a6f73da24ef962e2fff36b40e8add76259ae3c4662dd988e34b11"
+      },
+      "native_comp": {
+        "path": "native-left-20261202/01-target_course-technical.comp",
+        "sha256": "26e5163198965c074f123091a5acd30c5c328d4b64b6c61508b835a03f6013df"
+      },
+      "preview": {
+        "path": "native-left-20261202/01-target_course-technical.png",
+        "sha256": "80d2be3074abb4ba372000043b9b701359f3d179e2a416f9729b0f841ea064db"
+      },
+      "native_fit": {
+        "policy": "native-33-compact-v2",
+        "kind": "target_course",
+        "before": [
+          [
+            48,
+            709,
+            432,
+            746
+          ],
+          [
+            49,
+            774,
+            167,
+            798
+          ],
+          [
+            412,
+            778,
+            545,
+            797
+          ]
+        ],
+        "rows": [
+          [
+            50,
+            732,
+            432,
+            767
+          ],
+          [
+            50,
+            781,
+            432,
+            803
+          ]
+        ],
+        "width_px": 382,
+        "styles": {
+          "topic": {
+            "font": "Myanmar Sangam MN",
+            "style": "Bold",
+            "size": 0.026432291666666663,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.025520833333333336,
+            "center_y": 0.30462962962962964
+          },
+          "venue": {
+            "font": "Myanmar Sangam MN",
+            "style": "Regular",
+            "size": 0.016210526315789474,
+            "tracking": 1.4800000000000002,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.026041666666666668,
+            "center_y": 0.2657407407407407
+          },
+          "date": {
+            "font": "PT Mono",
+            "style": "Regular",
+            "size": 0.016210526315789474,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.15625,
+            "center_y": 0.2648148148148148
+          }
+        },
+        "wraps": {},
+        "bar": {
+          "center_x": 0.0140625,
+          "center_y": 0.28935185185185186,
+          "height": 0.07685185185185185
+        },
+        "fonts_sizes_preserved": true,
+        "metadata_alignment": {
+          "venue": [
+            50,
+            781,
+            241,
+            803
+          ],
+          "date": [
+            301,
+            786,
+            432,
+            803
+          ],
+          "gap_px": 60,
+          "glyph_bottom_difference_px": 0,
+          "same_size": true
+        },
+        "spacing_adjustments": [
+          {
+            "role": "topic",
+            "natural_width_px": 382,
+            "requested_width_px": 382,
+            "actual_width_px": 382,
+            "tracking_before": 1.0,
+            "tracking_after": 1.0,
+            "unmatched_width_px": 0
+          },
+          {
+            "role": "venue",
+            "natural_width_px": 116,
+            "requested_width_px": 227,
+            "actual_width_px": 191,
+            "tracking_before": 1.0,
+            "tracking_after": 1.4800000000000002,
+            "unmatched_width_px": 36.0
+          }
+        ],
+        "right_edge_difference_px": 0,
+        "left_edge_difference_px": 0,
+        "alignment_measurement": {
+          "left_edges_px": [
+            50,
+            50
+          ],
+          "right_edges_px": [
+            432,
+            432
+          ],
+          "left_difference_px": 0,
+          "right_difference_px": 0,
+          "max_edge_delta_px": 1,
+          "passed": true
+        },
+        "alignment_geometry_passed": true,
+        "alignment_passed": true,
+        "alignment_status": "aligned",
+        "scope": "native glyph geometry; final rendered pixel and subtitle collision checks required"
+      },
+      "native_left_boxes": [
+        [
+          50,
+          732,
+          432,
+          767
+        ],
+        [
+          50,
+          781,
+          241,
+          803
+        ],
+        [
+          301,
+          786,
+          432,
+          803
+        ]
+      ],
+      "pixel_edges": {
+        "visible_fill_x": [
+          [
+            50,
+            432
+          ],
+          [
+            50,
+            432
+          ]
+        ],
+        "left_difference_px": 0,
+        "right_difference_px": 0,
+        "fill_threshold": 32
+      },
+      "measurement_saved_reopened": true,
+      "rendered_alignment_passed": true,
+      "baked_template_final_readback": "pending",
+      "body_same_screen": {
+        "cue": {
+          "cue_index": 1,
+          "frames": [
+            600,
+            750
+          ],
+          "target": "ဗုဒ္ဓဘာသာကို လေ့လာခြင်းနှင့်\nလက်တွေ့ကျင့်သုံးခြင်း",
+          "chinese": "双行缅文与中文、飞标同屏检查"
+        },
+        "glyph_boxes": [
+          [
+            684,
+            845,
+            1236,
+            913
+          ],
+          [
+            751,
+            923,
+            1169,
+            990
+          ],
+          [
+            652,
+            998,
+            1268,
+            1040
+          ]
+        ],
+        "clearance": {
+          "policy": "target-two-chinese-one-v1",
+          "min_gap_px": 8,
+          "overlapping_title_count": 6,
+          "passed": true
+        },
+        "observation": {
+          "cue_index": 1,
+          "frames": [
+            600,
+            750
+          ],
+          "target": "ဗုဒ္ဓဘာသာကို လေ့လာခြင်းနှင့်\nလက်တွေ့ကျင့်သုံးခြင်း",
+          "chinese": "双行缅文与中文、飞标同屏检查",
+          "clip_id": "sample-db2373c1395d",
+          "nodes": {
+            "Text1": {
+              "CharacterSizeY": 1.0,
+              "UseFrameFormatSettings": 1.0,
+              "Font": "Noto Sans Myanmar",
+              "Style": "Regular",
+              "Size": 0.06395030495749919,
+              "HorizontalLeftCenterRight": 0.0,
+              "HorizontalJustificationNew": 3.0,
+              "VerticalJustificationNew": 3.0,
+              "CharacterSpacing": 1.0,
+              "CharacterSizeX": 1.0,
+              "Enabled1": 1.0,
+              "Red1": 1.0,
+              "Green1": 1.0,
+              "Blue1": 1.0,
+              "Alpha1": 1.0,
+              "Enabled2": 1.0,
+              "Red2": 1.0,
+              "Green2": 1.0,
+              "Blue2": 1.0,
+              "Opacity2": 1.0,
+              "Thickness2": 0.022222222222222223,
+              "Softness2": 0.0,
+              "Enabled3": 1.0,
+              "Red3": 0.0,
+              "Green3": 0.0,
+              "Blue3": 0.0,
+              "Opacity3": 1.0,
+              "Offset3": [
+                0.06666666666666667,
+                -0.06666666666666667
+              ],
+              "SoftnessX3": 4.0,
+              "SoftnessY3": 4.0,
+              "Softness3": 1.0,
+              "LineSpacing": 1.0,
+              "StyledText": "ဗုဒ္ဓဘာသာကို လေ့လာခြင်းနှင့်",
+              "Center": [
+                0.5,
+                0.17870370370370398
+              ]
+            },
+            "Text2": {
+              "CharacterSizeY": 1.0,
+              "UseFrameFormatSettings": 1.0,
+              "Font": "Noto Sans Myanmar",
+              "Style": "Regular",
+              "Size": 0.06395030495749919,
+              "HorizontalLeftCenterRight": 0.0,
+              "HorizontalJustificationNew": 3.0,
+              "VerticalJustificationNew": 3.0,
+              "CharacterSpacing": 1.0,
+              "CharacterSizeX": 1.0,
+              "Enabled1": 1.0,
+              "Red1": 1.0,
+              "Green1": 1.0,
+              "Blue1": 1.0,
+              "Alpha1": 1.0,
+              "Enabled2": 1.0,
+              "Red2": 1.0,
+              "Green2": 1.0,
+              "Blue2": 1.0,
+              "Opacity2": 1.0,
+              "Thickness2": 0.022222222222222223,
+              "Softness2": 0.0,
+              "Enabled3": 1.0,
+              "Red3": 0.0,
+              "Green3": 0.0,
+              "Blue3": 0.0,
+              "Opacity3": 1.0,
+              "Offset3": [
+                0.06666666666666667,
+                -0.06666666666666667
+              ],
+              "SoftnessX3": 4.0,
+              "SoftnessY3": 4.0,
+              "Softness3": 1.0,
+              "LineSpacing": 1.0,
+              "StyledText": "လက်တွေ့ကျင့်သုံးခြင်း",
+              "Center": [
+                0.5,
+                0.10648148148148179
+              ]
+            },
+            "Text3": {
+              "CharacterSizeY": 1.0,
+              "UseFrameFormatSettings": 1.0,
+              "Font": "Noto Sans SC",
+              "Style": "Regular",
+              "Size": 0.041666666666666664,
+              "HorizontalLeftCenterRight": 0.0,
+              "HorizontalJustificationNew": 3.0,
+              "VerticalJustificationNew": 3.0,
+              "CharacterSpacing": 1.0,
+              "CharacterSizeX": 1.0,
+              "Enabled1": 1.0,
+              "Red1": 1.0,
+              "Green1": 1.0,
+              "Blue1": 1.0,
+              "Alpha1": 1.0,
+              "Enabled2": 1.0,
+              "Red2": 1.0,
+              "Green2": 1.0,
+              "Blue2": 1.0,
+              "Opacity2": 1.0,
+              "Thickness2": 0.022222222222222223,
+              "Softness2": 0.0,
+              "Enabled3": 1.0,
+              "Red3": 0.0,
+              "Green3": 0.0,
+              "Blue3": 0.0,
+              "Opacity3": 1.0,
+              "Offset3": [
+                0.06666666666666667,
+                -0.06666666666666667
+              ],
+              "SoftnessX3": 4.0,
+              "SoftnessY3": 4.0,
+              "Softness3": 1.0,
+              "LineSpacing": 1.0,
+              "StyledText": "双行缅文与中文、飞标同屏检查",
+              "Center": [
+                0.5,
+                0.05555555555555555
+              ]
+            }
+          },
+          "glyph_boxes": [
+            [
+              684,
+              845,
+              1236,
+              913
+            ],
+            [
+              751,
+              923,
+              1169,
+              990
+            ],
+            [
+              652,
+              998,
+              1268,
+              1040
+            ]
+          ],
+          "line_budget": {
+            "policy": "target-two-chinese-one-v1",
+            "target_lines": 2,
+            "chinese_lines": 1,
+            "total_lines": 3
+          },
+          "geometry": {
+            "policy": "target-two-chinese-one-v1",
+            "expected_boxes": [
+              [
+                684,
+                845,
+                1236,
+                913
+              ],
+              [
+                751,
+                923,
+                1169,
+                990
+              ],
+              [
+                652,
+                998,
+                1268,
+                1040
+              ]
+            ],
+            "bottom_px": 1040,
+            "gaps_px": [
+              10,
+              8
+            ],
+            "passed": true
+          },
+          "clip_transform": {
+            "ZoomX": 1.0,
+            "ZoomY": 1.0,
+            "Pan": 0.0,
+            "Tilt": 0.0,
+            "RotationAngle": 0.0,
+            "AnchorPointX": 0.0,
+            "AnchorPointY": 0.0,
+            "CropLeft": 0.0,
+            "CropRight": 0.0,
+            "CropTop": 0.0,
+            "CropBottom": 0.0,
+            "Opacity": 100.0
+          }
+        },
+        "clip_id": "sample-db2373c1395d"
+      }
+    },
+    {
+      "kind": "speaker",
+      "technical_fixture_only": false,
+      "evidence_scope": "technical-template-validation-only",
+      "sample_origin": "existing-reference-sample",
+      "sample_text": {
+        "target_name": "ခင်ပို ဆိုဒါဂျီ၏ တရားဟောကြားချက်",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "course_approved": false,
+      "source_template": {
+        "path": "history/left-before-compact-20261202/02-speaker.setting",
+        "sha256": "6444576c119a36c87ee9cc310b5ff333499250a580522917b8294812ef91d315"
+      },
+      "baked_template": {
+        "path": "02-speaker.setting",
+        "sha256": "1b811a30ff8fb37d7bea4aa3c21317c227fd12ad88e9941b4d1604872eea03a3"
+      },
+      "native_comp": {
+        "path": "native-left-20261202/02-speaker-technical.comp",
+        "sha256": "32cfc80074cd81b57cafeaf72960faf8fb686b9d314f391edcbac64732d5cc57"
+      },
+      "preview": {
+        "path": "native-left-20261202/02-speaker-technical.png",
+        "sha256": "b13c5513532c3a9da9c3c9ce18e7dd1a07f6c2f3fa6793c49dc9eb3dc469c5e4"
+      },
+      "native_fit": {
+        "policy": "native-33-compact-v2",
+        "kind": "speaker",
+        "before": [
+          [
+            45,
+            711,
+            332,
+            741
+          ],
+          [
+            45,
+            774,
+            235,
+            803
+          ]
+        ],
+        "rows": [
+          [
+            50,
+            736,
+            335,
+            764
+          ],
+          [
+            50,
+            776,
+            335,
+            803
+          ]
+        ],
+        "width_px": 285,
+        "styles": {
+          "target_name": {
+            "font": "Myanmar MN",
+            "style": "Regular",
+            "size": 0.01878004807705617,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.026041666666666668,
+            "center_y": 0.3055555555555556
+          },
+          "chinese_name": {
+            "font": "Microsoft YaHei",
+            "style": "Light",
+            "size": 0.023344878671775184,
+            "tracking": 1.3579670329670332,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.026041666666666668,
+            "center_y": 0.26944444444444443
+          }
+        },
+        "wraps": {},
+        "bar": {
+          "center_x": 0.0140625,
+          "center_y": 0.2875,
+          "height": 0.07314814814814814
+        },
+        "fonts_sizes_preserved": true,
+        "metadata_alignment": null,
+        "spacing_adjustments": [
+          {
+            "role": "target_name",
+            "natural_width_px": 285,
+            "requested_width_px": 285,
+            "actual_width_px": 285,
+            "tracking_before": 1.0,
+            "tracking_after": 1.0,
+            "unmatched_width_px": 0
+          },
+          {
+            "role": "chinese_name",
+            "natural_width_px": 188,
+            "requested_width_px": 285,
+            "actual_width_px": 285,
+            "tracking_before": 1.0,
+            "tracking_after": 1.3579670329670332,
+            "unmatched_width_px": 0
+          }
+        ],
+        "right_edge_difference_px": 0,
+        "left_edge_difference_px": 0,
+        "alignment_measurement": {
+          "left_edges_px": [
+            50,
+            50
+          ],
+          "right_edges_px": [
+            335,
+            335
+          ],
+          "left_difference_px": 0,
+          "right_difference_px": 0,
+          "max_edge_delta_px": 1,
+          "passed": true
+        },
+        "alignment_geometry_passed": true,
+        "alignment_passed": true,
+        "alignment_status": "aligned",
+        "scope": "native glyph geometry; final rendered pixel and subtitle collision checks required"
+      },
+      "native_left_boxes": [
+        [
+          50,
+          736,
+          335,
+          764
+        ],
+        [
+          50,
+          776,
+          335,
+          803
+        ]
+      ],
+      "pixel_edges": {
+        "visible_fill_x": [
+          [
+            50,
+            334
+          ],
+          [
+            51,
+            334
+          ]
+        ],
+        "left_difference_px": 1,
+        "right_difference_px": 0,
+        "fill_threshold": 32
+      },
+      "measurement_saved_reopened": true,
+      "rendered_alignment_passed": true,
+      "baked_template_final_readback": "pending",
+      "body_same_screen": {
+        "cue": {
+          "cue_index": 1,
+          "frames": [
+            800,
+            950
+          ],
+          "target": "ဗုဒ္ဓဘာသာကို လေ့လာခြင်းနှင့်\nလက်တွေ့ကျင့်သုံးခြင်း",
+          "chinese": "双行缅文与中文、飞标同屏检查"
+        },
+        "glyph_boxes": [
+          [
+            684,
+            845,
+            1236,
+            913
+          ],
+          [
+            751,
+            923,
+            1169,
+            990
+          ],
+          [
+            652,
+            998,
+            1268,
+            1040
+          ]
+        ],
+        "clearance": {
+          "policy": "target-two-chinese-one-v1",
+          "min_gap_px": 8,
+          "overlapping_title_count": 5,
+          "passed": true
+        },
+        "observation": {
+          "cue_index": 1,
+          "frames": [
+            800,
+            950
+          ],
+          "target": "ဗုဒ္ဓဘာသာကို လေ့လာခြင်းနှင့်\nလက်တွေ့ကျင့်သုံးခြင်း",
+          "chinese": "双行缅文与中文、飞标同屏检查",
+          "clip_id": "sample-925409b3faff",
+          "nodes": {
+            "Text1": {
+              "CharacterSizeY": 1.0,
+              "UseFrameFormatSettings": 1.0,
+              "Font": "Noto Sans Myanmar",
+              "Style": "Regular",
+              "Size": 0.06395030495749919,
+              "HorizontalLeftCenterRight": 0.0,
+              "HorizontalJustificationNew": 3.0,
+              "VerticalJustificationNew": 3.0,
+              "CharacterSpacing": 1.0,
+              "CharacterSizeX": 1.0,
+              "Enabled1": 1.0,
+              "Red1": 1.0,
+              "Green1": 1.0,
+              "Blue1": 1.0,
+              "Alpha1": 1.0,
+              "Enabled2": 1.0,
+              "Red2": 1.0,
+              "Green2": 1.0,
+              "Blue2": 1.0,
+              "Opacity2": 1.0,
+              "Thickness2": 0.022222222222222223,
+              "Softness2": 0.0,
+              "Enabled3": 1.0,
+              "Red3": 0.0,
+              "Green3": 0.0,
+              "Blue3": 0.0,
+              "Opacity3": 1.0,
+              "Offset3": [
+                0.06666666666666667,
+                -0.06666666666666667
+              ],
+              "SoftnessX3": 4.0,
+              "SoftnessY3": 4.0,
+              "Softness3": 1.0,
+              "LineSpacing": 1.0,
+              "StyledText": "ဗုဒ္ဓဘာသာကို လေ့လာခြင်းနှင့်",
+              "Center": [
+                0.5,
+                0.17870370370370398
+              ]
+            },
+            "Text2": {
+              "CharacterSizeY": 1.0,
+              "UseFrameFormatSettings": 1.0,
+              "Font": "Noto Sans Myanmar",
+              "Style": "Regular",
+              "Size": 0.06395030495749919,
+              "HorizontalLeftCenterRight": 0.0,
+              "HorizontalJustificationNew": 3.0,
+              "VerticalJustificationNew": 3.0,
+              "CharacterSpacing": 1.0,
+              "CharacterSizeX": 1.0,
+              "Enabled1": 1.0,
+              "Red1": 1.0,
+              "Green1": 1.0,
+              "Blue1": 1.0,
+              "Alpha1": 1.0,
+              "Enabled2": 1.0,
+              "Red2": 1.0,
+              "Green2": 1.0,
+              "Blue2": 1.0,
+              "Opacity2": 1.0,
+              "Thickness2": 0.022222222222222223,
+              "Softness2": 0.0,
+              "Enabled3": 1.0,
+              "Red3": 0.0,
+              "Green3": 0.0,
+              "Blue3": 0.0,
+              "Opacity3": 1.0,
+              "Offset3": [
+                0.06666666666666667,
+                -0.06666666666666667
+              ],
+              "SoftnessX3": 4.0,
+              "SoftnessY3": 4.0,
+              "Softness3": 1.0,
+              "LineSpacing": 1.0,
+              "StyledText": "လက်တွေ့ကျင့်သုံးခြင်း",
+              "Center": [
+                0.5,
+                0.10648148148148179
+              ]
+            },
+            "Text3": {
+              "CharacterSizeY": 1.0,
+              "UseFrameFormatSettings": 1.0,
+              "Font": "Noto Sans SC",
+              "Style": "Regular",
+              "Size": 0.041666666666666664,
+              "HorizontalLeftCenterRight": 0.0,
+              "HorizontalJustificationNew": 3.0,
+              "VerticalJustificationNew": 3.0,
+              "CharacterSpacing": 1.0,
+              "CharacterSizeX": 1.0,
+              "Enabled1": 1.0,
+              "Red1": 1.0,
+              "Green1": 1.0,
+              "Blue1": 1.0,
+              "Alpha1": 1.0,
+              "Enabled2": 1.0,
+              "Red2": 1.0,
+              "Green2": 1.0,
+              "Blue2": 1.0,
+              "Opacity2": 1.0,
+              "Thickness2": 0.022222222222222223,
+              "Softness2": 0.0,
+              "Enabled3": 1.0,
+              "Red3": 0.0,
+              "Green3": 0.0,
+              "Blue3": 0.0,
+              "Opacity3": 1.0,
+              "Offset3": [
+                0.06666666666666667,
+                -0.06666666666666667
+              ],
+              "SoftnessX3": 4.0,
+              "SoftnessY3": 4.0,
+              "Softness3": 1.0,
+              "LineSpacing": 1.0,
+              "StyledText": "双行缅文与中文、飞标同屏检查",
+              "Center": [
+                0.5,
+                0.05555555555555555
+              ]
+            }
+          },
+          "glyph_boxes": [
+            [
+              684,
+              845,
+              1236,
+              913
+            ],
+            [
+              751,
+              923,
+              1169,
+              990
+            ],
+            [
+              652,
+              998,
+              1268,
+              1040
+            ]
+          ],
+          "line_budget": {
+            "policy": "target-two-chinese-one-v1",
+            "target_lines": 2,
+            "chinese_lines": 1,
+            "total_lines": 3
+          },
+          "geometry": {
+            "policy": "target-two-chinese-one-v1",
+            "expected_boxes": [
+              [
+                684,
+                845,
+                1236,
+                913
+              ],
+              [
+                751,
+                923,
+                1169,
+                990
+              ],
+              [
+                652,
+                998,
+                1268,
+                1040
+              ]
+            ],
+            "bottom_px": 1040,
+            "gaps_px": [
+              10,
+              8
+            ],
+            "passed": true
+          },
+          "clip_transform": {
+            "ZoomX": 1.0,
+            "ZoomY": 1.0,
+            "Pan": 0.0,
+            "Tilt": 0.0,
+            "RotationAngle": 0.0,
+            "AnchorPointX": 0.0,
+            "AnchorPointY": 0.0,
+            "CropLeft": 0.0,
+            "CropRight": 0.0,
+            "CropTop": 0.0,
+            "CropBottom": 0.0,
+            "Opacity": 100.0
+          }
+        },
+        "clip_id": "sample-925409b3faff"
+      }
+    },
+    {
+      "kind": "chinese_course",
+      "technical_fixture_only": false,
+      "evidence_scope": "technical-template-validation-only",
+      "sample_origin": "existing-reference-sample",
+      "sample_text": {
+        "topic": "现代社会的专注与禅修",
+        "venue": "耶鲁大学",
+        "date": "2014/11/12"
+      },
+      "course_approved": false,
+      "source_template": {
+        "path": "history/left-before-compact-20261202/03-chinese_course.setting",
+        "sha256": "ffc252d914843c3c7ead651b24d998c218de1fb5196faae4712c5f990d72b710"
+      },
+      "baked_template": {
+        "path": "03-chinese_course.setting",
+        "sha256": "20686476645eb14c9fa92fc9f0a9d0d94b6029b28947d93603162cf6b16a52fb"
+      },
+      "native_comp": {
+        "path": "native-left-20261202/03-chinese_course-technical.comp",
+        "sha256": "7993c2f9830347043daedc336e57fb1e22155e5bff597371eb2616b540b445c7"
+      },
+      "preview": {
+        "path": "native-left-20261202/03-chinese_course-technical.png",
+        "sha256": "ef370c4209936a88304099bd06666f0c92f43ea1015c17ef6c1cf611677f92d2"
+      },
+      "native_fit": {
+        "policy": "native-33-compact-v2",
+        "kind": "chinese_course",
+        "before": [
+          [
+            50,
+            712,
+            384,
+            747
+          ],
+          [
+            50,
+            774,
+            148,
+            800
+          ],
+          [
+            273,
+            775,
+            383,
+            800
+          ]
+        ],
+        "rows": [
+          [
+            50,
+            732,
+            382,
+            765
+          ],
+          [
+            50,
+            779,
+            381,
+            803
+          ]
+        ],
+        "width_px": 332,
+        "styles": {
+          "topic": {
+            "font": "Microsoft YaHei",
+            "style": "Regular",
+            "size": 0.02852142857142857,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.026041666666666668,
+            "center_y": 0.3074074074074074
+          },
+          "venue": {
+            "font": "Microsoft YaHei",
+            "style": "Light",
+            "size": 0.020923076923076954,
+            "tracking": 1.5200000000000002,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.026041666666666668,
+            "center_y": 0.26851851851851855
+          },
+          "date": {
+            "font": "Microsoft YaHei",
+            "style": "Light",
+            "size": 0.020923076923076954,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.1416666666666667,
+            "center_y": 0.26851851851851855
+          }
+        },
+        "wraps": {},
+        "bar": {
+          "center_x": 0.0140625,
+          "center_y": 0.28935185185185186,
+          "height": 0.07685185185185185
+        },
+        "fonts_sizes_preserved": true,
+        "metadata_alignment": {
+          "venue": [
+            50,
+            779,
+            209,
+            803
+          ],
+          "date": [
+            273,
+            780,
+            381,
+            803
+          ],
+          "gap_px": 64,
+          "glyph_bottom_difference_px": 0,
+          "same_size": true
+        },
+        "spacing_adjustments": [
+          {
+            "role": "topic",
+            "natural_width_px": 332,
+            "requested_width_px": 332,
+            "actual_width_px": 332,
+            "tracking_before": 1.0,
+            "tracking_after": 1.0,
+            "unmatched_width_px": 0
+          },
+          {
+            "role": "venue",
+            "natural_width_px": 96,
+            "requested_width_px": 200,
+            "actual_width_px": 159,
+            "tracking_before": 1.0,
+            "tracking_after": 1.5200000000000002,
+            "unmatched_width_px": 41.0
+          }
+        ],
+        "right_edge_difference_px": 1,
+        "left_edge_difference_px": 0,
+        "alignment_measurement": {
+          "left_edges_px": [
+            50,
+            50
+          ],
+          "right_edges_px": [
+            382,
+            381
+          ],
+          "left_difference_px": 0,
+          "right_difference_px": 1,
+          "max_edge_delta_px": 1,
+          "passed": true
+        },
+        "alignment_geometry_passed": true,
+        "alignment_passed": true,
+        "alignment_status": "aligned",
+        "scope": "native glyph geometry; final rendered pixel and subtitle collision checks required"
+      },
+      "native_left_boxes": [
+        [
+          50,
+          732,
+          382,
+          765
+        ],
+        [
+          50,
+          779,
+          209,
+          803
+        ],
+        [
+          273,
+          780,
+          381,
+          803
+        ]
+      ],
+      "pixel_edges": {
+        "visible_fill_x": [
+          [
+            50,
+            382
+          ],
+          [
+            50,
+            381
+          ]
+        ],
+        "left_difference_px": 0,
+        "right_difference_px": 1,
+        "fill_threshold": 32
+      },
+      "measurement_saved_reopened": true,
+      "rendered_alignment_passed": true,
+      "baked_template_final_readback": "pending",
+      "body_same_screen": {
+        "cue": {
+          "cue_index": 1,
+          "frames": [
+            1000,
+            1150
+          ],
+          "target": "ဗုဒ္ဓဘာသာကို လေ့လာခြင်းနှင့်\nလက်တွေ့ကျင့်သုံးခြင်း",
+          "chinese": "双行缅文与中文、飞标同屏检查"
+        },
+        "glyph_boxes": [
+          [
+            684,
+            845,
+            1236,
+            913
+          ],
+          [
+            751,
+            923,
+            1169,
+            990
+          ],
+          [
+            652,
+            998,
+            1268,
+            1040
+          ]
+        ],
+        "clearance": {
+          "policy": "target-two-chinese-one-v1",
+          "min_gap_px": 8,
+          "overlapping_title_count": 5,
+          "passed": true
+        },
+        "observation": {
+          "cue_index": 1,
+          "frames": [
+            1000,
+            1150
+          ],
+          "target": "ဗုဒ္ဓဘာသာကို လေ့လာခြင်းနှင့်\nလက်တွေ့ကျင့်သုံးခြင်း",
+          "chinese": "双行缅文与中文、飞标同屏检查",
+          "clip_id": "sample-5b4bd0076bcc",
+          "nodes": {
+            "Text1": {
+              "CharacterSizeY": 1.0,
+              "UseFrameFormatSettings": 1.0,
+              "Font": "Noto Sans Myanmar",
+              "Style": "Regular",
+              "Size": 0.06395030495749919,
+              "HorizontalLeftCenterRight": 0.0,
+              "HorizontalJustificationNew": 3.0,
+              "VerticalJustificationNew": 3.0,
+              "CharacterSpacing": 1.0,
+              "CharacterSizeX": 1.0,
+              "Enabled1": 1.0,
+              "Red1": 1.0,
+              "Green1": 1.0,
+              "Blue1": 1.0,
+              "Alpha1": 1.0,
+              "Enabled2": 1.0,
+              "Red2": 1.0,
+              "Green2": 1.0,
+              "Blue2": 1.0,
+              "Opacity2": 1.0,
+              "Thickness2": 0.022222222222222223,
+              "Softness2": 0.0,
+              "Enabled3": 1.0,
+              "Red3": 0.0,
+              "Green3": 0.0,
+              "Blue3": 0.0,
+              "Opacity3": 1.0,
+              "Offset3": [
+                0.06666666666666667,
+                -0.06666666666666667
+              ],
+              "SoftnessX3": 4.0,
+              "SoftnessY3": 4.0,
+              "Softness3": 1.0,
+              "LineSpacing": 1.0,
+              "StyledText": "ဗုဒ္ဓဘာသာကို လေ့လာခြင်းနှင့်",
+              "Center": [
+                0.5,
+                0.17870370370370398
+              ]
+            },
+            "Text2": {
+              "CharacterSizeY": 1.0,
+              "UseFrameFormatSettings": 1.0,
+              "Font": "Noto Sans Myanmar",
+              "Style": "Regular",
+              "Size": 0.06395030495749919,
+              "HorizontalLeftCenterRight": 0.0,
+              "HorizontalJustificationNew": 3.0,
+              "VerticalJustificationNew": 3.0,
+              "CharacterSpacing": 1.0,
+              "CharacterSizeX": 1.0,
+              "Enabled1": 1.0,
+              "Red1": 1.0,
+              "Green1": 1.0,
+              "Blue1": 1.0,
+              "Alpha1": 1.0,
+              "Enabled2": 1.0,
+              "Red2": 1.0,
+              "Green2": 1.0,
+              "Blue2": 1.0,
+              "Opacity2": 1.0,
+              "Thickness2": 0.022222222222222223,
+              "Softness2": 0.0,
+              "Enabled3": 1.0,
+              "Red3": 0.0,
+              "Green3": 0.0,
+              "Blue3": 0.0,
+              "Opacity3": 1.0,
+              "Offset3": [
+                0.06666666666666667,
+                -0.06666666666666667
+              ],
+              "SoftnessX3": 4.0,
+              "SoftnessY3": 4.0,
+              "Softness3": 1.0,
+              "LineSpacing": 1.0,
+              "StyledText": "လက်တွေ့ကျင့်သုံးခြင်း",
+              "Center": [
+                0.5,
+                0.10648148148148179
+              ]
+            },
+            "Text3": {
+              "CharacterSizeY": 1.0,
+              "UseFrameFormatSettings": 1.0,
+              "Font": "Noto Sans SC",
+              "Style": "Regular",
+              "Size": 0.041666666666666664,
+              "HorizontalLeftCenterRight": 0.0,
+              "HorizontalJustificationNew": 3.0,
+              "VerticalJustificationNew": 3.0,
+              "CharacterSpacing": 1.0,
+              "CharacterSizeX": 1.0,
+              "Enabled1": 1.0,
+              "Red1": 1.0,
+              "Green1": 1.0,
+              "Blue1": 1.0,
+              "Alpha1": 1.0,
+              "Enabled2": 1.0,
+              "Red2": 1.0,
+              "Green2": 1.0,
+              "Blue2": 1.0,
+              "Opacity2": 1.0,
+              "Thickness2": 0.022222222222222223,
+              "Softness2": 0.0,
+              "Enabled3": 1.0,
+              "Red3": 0.0,
+              "Green3": 0.0,
+              "Blue3": 0.0,
+              "Opacity3": 1.0,
+              "Offset3": [
+                0.06666666666666667,
+                -0.06666666666666667
+              ],
+              "SoftnessX3": 4.0,
+              "SoftnessY3": 4.0,
+              "Softness3": 1.0,
+              "LineSpacing": 1.0,
+              "StyledText": "双行缅文与中文、飞标同屏检查",
+              "Center": [
+                0.5,
+                0.05555555555555555
+              ]
+            }
+          },
+          "glyph_boxes": [
+            [
+              684,
+              845,
+              1236,
+              913
+            ],
+            [
+              751,
+              923,
+              1169,
+              990
+            ],
+            [
+              652,
+              998,
+              1268,
+              1040
+            ]
+          ],
+          "line_budget": {
+            "policy": "target-two-chinese-one-v1",
+            "target_lines": 2,
+            "chinese_lines": 1,
+            "total_lines": 3
+          },
+          "geometry": {
+            "policy": "target-two-chinese-one-v1",
+            "expected_boxes": [
+              [
+                684,
+                845,
+                1236,
+                913
+              ],
+              [
+                751,
+                923,
+                1169,
+                990
+              ],
+              [
+                652,
+                998,
+                1268,
+                1040
+              ]
+            ],
+            "bottom_px": 1040,
+            "gaps_px": [
+              10,
+              8
+            ],
+            "passed": true
+          },
+          "clip_transform": {
+            "ZoomX": 1.0,
+            "ZoomY": 1.0,
+            "Pan": 0.0,
+            "Tilt": 0.0,
+            "RotationAngle": 0.0,
+            "AnchorPointX": 0.0,
+            "AnchorPointY": 0.0,
+            "CropLeft": 0.0,
+            "CropRight": 0.0,
+            "CropTop": 0.0,
+            "CropBottom": 0.0,
+            "Opacity": 100.0
+          }
+        },
+        "clip_id": "sample-5b4bd0076bcc"
+      }
+    }
+  ],
+  "rejected_course_samples": [],
+  "rejected_attempt_count": 0,
+  "rejected_unique_role_count": 0,
+  "global_rejected_attempt_count": 20,
+  "global_rejected_unique_role_count": 19,
+  "actual_course_timeline_5_1_2_verified": false,
+  "fixed_badges_unchanged": true,
+  "scope": "33 technical samples measured in this machine, saved and reopened. Baked neutral bytes require final native readback. Real course text and 5/1/2 scheduling are independently verified.",
+  "final_baked_native_readback": [
+    {
+      "locale": "my",
+      "kind": "target_course",
+      "template_sha256": "cd56364ce15a6f73da24ef962e2fff36b40e8add76259ae3c4662dd988e34b11",
+      "glyph_boxes": [
+        [
+          50,
+          732,
+          432,
+          767
+        ],
+        [
+          50,
+          781,
+          241,
+          803
+        ],
+        [
+          301,
+          786,
+          432,
+          803
+        ]
+      ],
+      "frames": [
+        600,
+        750
+      ],
+      "clip_id": "sample-d948f27b37e5",
+      "native_composition_role_checked": true,
+      "native_output_checked": true,
+      "actual_comp_sha256": "26e5163198965c074f123091a5acd30c5c328d4b64b6c61508b835a03f6013df",
+      "native_comp": {
+        "path": "native-left-20261202/target_course-final.comp",
+        "sha256": "26e5163198965c074f123091a5acd30c5c328d4b64b6c61508b835a03f6013df"
+      },
+      "saved_reopened": true
+    },
+    {
+      "locale": "my",
+      "kind": "speaker",
+      "template_sha256": "1b811a30ff8fb37d7bea4aa3c21317c227fd12ad88e9941b4d1604872eea03a3",
+      "glyph_boxes": [
+        [
+          50,
+          736,
+          335,
+          764
+        ],
+        [
+          50,
+          776,
+          335,
+          803
+        ]
+      ],
+      "frames": [
+        800,
+        950
+      ],
+      "clip_id": "sample-faaf46353a17",
+      "native_composition_role_checked": true,
+      "native_output_checked": true,
+      "actual_comp_sha256": "32cfc80074cd81b57cafeaf72960faf8fb686b9d314f391edcbac64732d5cc57",
+      "native_comp": {
+        "path": "native-left-20261202/speaker-final.comp",
+        "sha256": "32cfc80074cd81b57cafeaf72960faf8fb686b9d314f391edcbac64732d5cc57"
+      },
+      "saved_reopened": true
+    },
+    {
+      "locale": "my",
+      "kind": "chinese_course",
+      "template_sha256": "20686476645eb14c9fa92fc9f0a9d0d94b6029b28947d93603162cf6b16a52fb",
+      "glyph_boxes": [
+        [
+          50,
+          732,
+          382,
+          765
+        ],
+        [
+          50,
+          779,
+          209,
+          803
+        ],
+        [
+          273,
+          780,
+          381,
+          803
+        ]
+      ],
+      "frames": [
+        1000,
+        1150
+      ],
+      "clip_id": "sample-41eb95dcbd22",
+      "native_composition_role_checked": true,
+      "native_output_checked": true,
+      "actual_comp_sha256": "7993c2f9830347043daedc336e57fb1e22155e5bff597371eb2616b540b445c7",
+      "native_comp": {
+        "path": "native-left-20261202/chinese_course-final.comp",
+        "sha256": "7993c2f9830347043daedc336e57fb1e22155e5bff597371eb2616b540b445c7"
+      },
+      "saved_reopened": true
+    }
+  ]
+}

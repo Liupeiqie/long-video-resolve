@@ -1,0 +1,82 @@
+{
+  "schema": "replay-fixtures-manifest-v1",
+  "baseline_commit": "8027322",
+  "unittest_baseline_8027322": {
+    "python": "<LOCAL_VENV>/bin/python",
+    "python_version": "3.12.5",
+    "ran": 646,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0
+  },
+  "required_modules": {
+    "numpy": "2.5.5",
+    "opentimelineio": "0.18.1",
+    "PIL": "13.0.0",
+    "sherpa_onnx": "2.0.3"
+  },
+  "campplus_model": {
+    "path": "~/.local/share/long-video-headless/models/campplus/3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx",
+    "sha256": "53cab20ba8f2eb2f6e2d89ecc18e88ef3222169b61b4419cbc13666744a4574b"
+  },
+  "courses": {
+    "cambridge_lecture": {
+      "original_run_root": "<LOCAL_WORKSPACE>/test-runs/cold-v31-cambridge-20261128/2015.10.16. 英国 剑桥大学【修持佛道：一个自身的结束还是一个通向更美好世界的开始】-中文/临时/演讲/rough-cut",
+      "stages": [
+        "adjudicate",
+        "scenes",
+        "decisions",
+        "anchors",
+        "finish"
+      ],
+      "pinned_sha256": {
+        "course.json": "4206d646356387b73bac3a6a323aafe986a653712689f971a0d68329dfb906db",
+        "rough-cut/01.sdk.json": "813ee309d0e108ec787bb2e575432dc43b284a80c88a2d71ba05799e5aba4903",
+        "rough-cut/evidence/acoustics/source-mix.npy": "edeb8099995cc69c552ba958706dee1bb2f7eccb4f076fc03739ddc19b7eb937",
+        "rough-cut/evidence/acoustics/source-frame-rms.npy": "8259860a71d67ed6d55b976354c75272f86928d4b37705fca19a4b01edae2654",
+        "rough-cut/evidence/acoustics/silence-valleys.json": "5a4ce6fdcac1e07eef32ee63aad15f3f01cd3e5096d01eb48f095307d82392ce",
+        "rough-cut/evidence/acoustics/boundary-ctc.json": "394739678d0169bd3642023029037825d0d82b731afe3a3e04bd81598f2cb666",
+        "rough-cut/evidence/decisions/same-course-voice-scores.json": "8cf8235cd76a81ebf93c1814727278db0e4804f70858f99054de9939b7479ea1",
+        "rough-cut/evidence/perception/plan.json": "0d9dc95c8b2e6b99e742ec7c3040558212e9b869d8dd609eecd5f9945a1722d7"
+      }
+    },
+    "waseda_lecture": {
+      "original_run_root": "<LOCAL_WORKSPACE>/test-runs/api-waseda-lecture-20261128/2015.10.01. 日本东京 早稻田大学【快乐人生-佛法可以改变世界】-中文/临时/演讲/rough-cut",
+      "stages": [
+        "adjudicate",
+        "scenes",
+        "decisions",
+        "residual",
+        "anchors",
+        "finish"
+      ],
+      "pinned_sha256": {
+        "course.json": "88f51a4b47cdb9bc154df2611c90f3e4150dfd7fa507ffcfae0e0e2a7f4f38ae",
+        "rough-cut/01.sdk.json": "cf62a563146b116b76d4c5c4a4207996f4adb690bef953e39d5fa4d47f2996db",
+        "rough-cut/evidence/acoustics/source-mix.npy": "5ff373985a259e3a982013a097fdb41e3955641b6853646e0ef0df2b5f9dd36a",
+        "rough-cut/evidence/acoustics/source-frame-rms.npy": "2a6ac93717e9b74f4d7719787fe457a9388a30886b76e25a576e610514e33f7d",
+        "rough-cut/evidence/acoustics/silence-valleys.json": "fa4d00ec0bc31e79e5602ae168b008a4d9b8a44e2c64f5d6c5b45bc8e1caf4c5",
+        "rough-cut/evidence/acoustics/boundary-ctc.json": "b37440bbb0bdc93bc22ed2766b7fdeb7b4a3c20f1d0b43817b4128f6f87c2e40",
+        "rough-cut/evidence/decisions/same-course-voice-scores.json": "2340eb9fafc07db0324abdb06d6bdce50705cf3d2e759ec8ceccb17d0a06ee8f",
+        "rough-cut/evidence/perception/plan.json": "404bf40bcaa5c8b524e1f2144c73ebcc3565c454a39246849b5e4576830b8f6f"
+      }
+    },
+    "waseda_qa": {
+      "original_run_root": "<LOCAL_WORKSPACE>/test-runs/api-fast-waseda-qa-20261129/2015.10.01. 日本东京 早稻田大学【快乐人生-佛法可以改变世界】-中文/临时/问答/rough-cut",
+      "stages": [
+        "adjudicate",
+        "scenes"
+      ],
+      "pinned_sha256": {
+        "course.json": "e92cf2284e403dcf5771f57cbf4d62288aa6baa9790acd4124d071537903fa6f",
+        "rough-cut/01.sdk.json": "f4bc37eb179ef939dbbb09079f872ea9f5f0c2d0fefaeb4cf36da86c354b03c0",
+        "rough-cut/evidence/acoustics/source-mix.npy": "b2760fdfc11c41f303e1d744d854e1393b571bab87005cbe00001d1b473fb254",
+        "rough-cut/evidence/acoustics/source-frame-rms.npy": "a41cdc8fe9f6a9e1e4034ea361915ee123b67863b18f155a0f48f1fb836ec025",
+        "rough-cut/evidence/acoustics/silence-valleys.json": "0e763a1c90fb10151a617e4ee83d43a85761e02da735ff507a04a8f6e7870b2a",
+        "rough-cut/evidence/acoustics/boundary-ctc.json": "73cbd3ab032d174f93b10045abc437d7857ec3742315dcc114c775f8bb191eef",
+        "rough-cut/evidence/decisions/same-course-voice-scores.json": "285abb1a0a6b611a87d6826f93061cd3900d0c2c88c643b2d537717ea88362a4",
+        "rough-cut/evidence/perception/plan.json": "255e5f8a325339cb798760ab49d0d17587617d38cdbf710f37c60f7f22a51df6"
+      }
+    }
+  }
+}

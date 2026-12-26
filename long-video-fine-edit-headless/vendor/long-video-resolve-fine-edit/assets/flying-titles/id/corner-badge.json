@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "locale": "id",
+  "version": "20261201-rc19-33-layout-body-font-shadow-v1",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fixed_per_language": true,
+  "rows": [
+    {
+      "text": "Dengan   AI",
+      "font": "Impact",
+      "style": "Regular",
+      "size": 0.02391069767441861,
+      "tracking": 1.1,
+      "center": [
+        0.8984375,
+        0.07870370370370372
+      ]
+    },
+    {
+      "text": "Terjemahan & lip sync",
+      "font": "Calibri",
+      "style": "Regular",
+      "size": 0.013015053763440861,
+      "tracking": 1.0,
+      "center": [
+        0.8989583333333334,
+        0.045370370370370394
+      ]
+    },
+    {
+      "text": "Konten & adegan nyata",
+      "font": "Calibri",
+      "style": "Regular",
+      "size": 0.012435616438356166,
+      "tracking": 1.0,
+      "center": [
+        0.8984375,
+        0.0222222222222222
+      ]
+    }
+  ],
+  "approved_copy": {
+    "layout_lines": [
+      "Dengan   AI",
+      "Terjemahan & lip sync",
+      "Konten & adegan nyata"
+    ],
+    "approved_sha256": "3ff5e1538c9a0496ff1c9e278ab8872ee14ce1a45e1d62852c3225f9b125e15b"
+  },
+  "native_row_bounds_px": [
+    [
+      1726,
+      983,
+      1904,
+      1011
+    ],
+    [
+      1726,
+      1024,
+      1904,
+      1043
+    ],
+    [
+      1726,
+      1050,
+      1904,
+      1067
+    ]
+  ],
+  "source": "embedded in the same verified 33 layout components"
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "category": "speech",
+  "subprofile": "speech.interpreted",
+  "display_name": "演讲 · 带现场交传口译",
+  "difficulty_tier": "H",
+  "interpretation_default": "present",
+  "enable_interpretation_pipeline": true,
+  "enable_stage3_residual": true,
+  "cut_scope": "full_interpretation_and_packaging",
+  "unsubtitled_speech_default": "interpretation_or_interaction",
+  "speaker_roles_policy": "multi_role_with_interpreter",
+  "interaction_detection_mode": "av_multicam",
+  "tibetan_recitation_policy": {
+    "enabled": true,
+    "detect_unsubtitled": true,
+    "detect_subtitled": true,
+    "subtitled_restore_mode": "replace_av_keep_subtitle",
+    "min_unsubtitled_seconds": 2.0
+  },
+  "anchor_thresholds": {
+    "min_anchor_gap_seconds": 2.0,
+    "gesture_filter_mode": "standard",
+    "max_gesture_anchors_per_hour": 120,
+    "browse_max_interval_s": 15.0,
+    "ordinary_camera_cut_as_anchor": false
+  },
+  "axis03_policy": "inserts_and_interpretation_audience",
+  "default_render_review_mp4": true,
+  "prompt_focus": [
+    "切除包装片头、独立重复交传口译、仅为确认译法的口译协调往返、讲法末非实质尾声及字幕静默拖尾",
+    "完整保留主持人引介/致谢、笑声/掌声及开口前空档（Cyan不配音区）、玩笑↔正式讲法切换（Blue）",
+    "有字幕与无字幕的藏文念诵/仪轨均按原声画中插保护，供精剪原样替换",
+    "三号轴仅提取独立中插与被删口译时段重叠的观众镜头"
+  ],
+  "video_category": "speech",
+  "video_subprofile": "speech.interpreted",
+  "interpretation_policy": "present",
+  "allowed_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage3",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "required_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage3",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "allow_interpretation_cuts": true,
+  "stage4_sample_interval_s": 15.0,
+  "qa_section_mode": "disabled",
+  "policy_version": "20261211-content-contract-v1",
+  "policy_digest": "5adc6d4bb6af2c5dc99dd9d4b232b94f360af0e2e2663827ba8f0fd2b3b34c8e",
+  "stage_permissions": {
+    "intake": true,
+    "stage1": true,
+    "stage2": true,
+    "stage3": true,
+    "stage4": true,
+    "stage5": true,
+    "stage6": true,
+    "delivery": true
+  },
+  "allowed_cut_purposes": [
+    "empty_intro",
+    "packaged_intro",
+    "chapter_card",
+    "source_fade",
+    "extract_insert",
+    "subtitle_silent_tail",
+    "subtitle_silent_head",
+    "subtitle_gap_cleanup",
+    "nonsemantic_filler",
+    "automatic_short_shot",
+    "repeat_interpretation",
+    "interpretation_coordination",
+    "post_lecture_tail",
+    "long_silence"
+  ]
+}

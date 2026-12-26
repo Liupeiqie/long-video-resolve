@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "locale": "mn",
+  "version": "mn-corner-no-period-20261128-v1",
+  "status": "native-corner-only-tested",
+  "scope": "Fixed corner replacement and removal of ASCII periods only; prior whole-pack status retained.",
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "055e24447dd4bc672840df08fdaa679dd3c4aa09c2c649d1e695b186ddc5f78d"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "229ca886fd60c51d41f00bf479960754d4a436ed07be9a816d50091dff3fd9db"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "6bc1e3f2ab5472167de87db64365436c0954c509ca269a06febc734e5d4e6fc1"
+    }
+  },
+  "corner_badges": {
+    "target": {
+      "spec": "corner-badge.json",
+      "spec_sha256": "ffc23ee0e1c87f03ad87542bae552f94fa5e9d6913ae0ed5f60a7e48f98f4dbe",
+      "template": "04-corner-badge.setting",
+      "template_sha256": "6d9bd3b55aefdd478edc7546a744648bc28ba7491bda0a0cbcd97a7c15ea489a",
+      "macro": "CornerBadgeMN",
+      "embedded_in": [
+        "target_course",
+        "speaker"
+      ]
+    },
+    "chinese": {
+      "spec": "chinese-corner-badge.json",
+      "spec_sha256": "01fa6de3ec759ee0fe55905159c2108e30dd75dcb4c57290c9354a35cda193e6",
+      "template": "05-chinese-corner-badge.setting",
+      "template_sha256": "4e6f8979e8da45247a66f4a9641ce8fcc5c4157ccaf3b143d06efc8e7457e09b",
+      "macro": "CornerBadgeZH",
+      "embedded_in": [
+        "chinese_course"
+      ]
+    }
+  },
+  "components": [
+    {
+      "kind": "target_course",
+      "clip_id": "sample-ce9dd639b1da",
+      "frames": [
+        181440,
+        181600
+      ],
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native/mn-target_course.png",
+        "sha256": "9abcffbbed1c69b6887f7cb99e05d3bb5c014147cf291554ce04d17af825c0ed"
+      },
+      "visible_boxes": [
+        [
+          1605,
+          986,
+          1902,
+          1019
+        ],
+        [
+          1605,
+          1027,
+          1902,
+          1045
+        ],
+        [
+          1605,
+          1053,
+          1902,
+          1069
+        ]
+      ],
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native/mn-target_course-native.comp",
+        "sha256": "7b5f67fdb98fbb918fa6d68cd70f17ddeee22597422de45a7ec29c7a24124966"
+      },
+      "outside_badge_pixels_unchanged": true,
+      "reopened_preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native/mn-target_course-reopened-verified.png",
+        "sha256": "9abcffbbed1c69b6887f7cb99e05d3bb5c014147cf291554ce04d17af825c0ed"
+      },
+      "reopened_native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native/mn-target_course-reopened-verified.comp",
+        "sha256": "d5f7c59437df205d1f02187ef848e1b532e85f8c40ba9df54e9b7a162a985f77"
+      },
+      "saved_inputs_exact_match": true,
+      "reopen_pixel_delta_max": 0,
+      "reopen_pixel_changed_count": 0
+    },
+    {
+      "kind": "speaker",
+      "clip_id": "sample-70af722f30ea",
+      "frames": [
+        181600,
+        181760
+      ],
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native/mn-speaker.png",
+        "sha256": "c51aaee3677729e6a887c82f0e42c553f64858853c3ea7c5c7bfd12bf2d1f2a0"
+      },
+      "visible_boxes": [
+        [
+          1605,
+          986,
+          1902,
+          1019
+        ],
+        [
+          1605,
+          1027,
+          1902,
+          1045
+        ],
+        [
+          1605,
+          1053,
+          1902,
+          1069
+        ]
+      ],
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native/mn-speaker-native.comp",
+        "sha256": "1cb551655eb6ac1cee34d6c5851b3e9a1aeea7330b3781d6df4e16bb890eb3bd"
+      },
+      "outside_badge_pixels_unchanged": true,
+      "reopened_preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native/mn-speaker-reopened-verified.png",
+        "sha256": "c51aaee3677729e6a887c82f0e42c553f64858853c3ea7c5c7bfd12bf2d1f2a0"
+      },
+      "reopened_native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native/mn-speaker-reopened-verified.comp",
+        "sha256": "3f32199f608104764c3aba55c725f25d0556cc931072b49951ad0cca9d61d939"
+      },
+      "saved_inputs_exact_match": true,
+      "reopen_pixel_delta_max": 0,
+      "reopen_pixel_changed_count": 0
+    },
+    {
+      "kind": "standalone",
+      "clip_id": "sample-c9ec0c6fb3d0",
+      "frames": [
+        181760,
+        181920
+      ],
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native/mn-standalone.png",
+        "sha256": "adf847049f6c6968181c659f6af623e7519429e0acd4c8591c1a4939640cef26"
+      },
+      "visible_boxes": [
+        [
+          1605,
+          986,
+          1902,
+          1019
+        ],
+        [
+          1605,
+          1027,
+          1902,
+          1045
+        ],
+        [
+          1605,
+          1053,
+          1902,
+          1069
+        ]
+      ],
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native/mn-standalone-native.comp",
+        "sha256": "c8527133510ec1e799dcf59321d5566b389d5a9d00b0c7ac375747b3eb7f88d0"
+      },
+      "outside_badge_pixels_unchanged": false,
+      "reopened_preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native/mn-standalone-reopened-verified.png",
+        "sha256": "adf847049f6c6968181c659f6af623e7519429e0acd4c8591c1a4939640cef26"
+      },
+      "reopened_native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native/mn-standalone-reopened-verified.comp",
+        "sha256": "c4abe38ee4929156840e7035a912a17ec464e3e97d082459ff69b309a5d679a7"
+      },
+      "saved_inputs_exact_match": true,
+      "reopen_pixel_delta_max": 0,
+      "reopen_pixel_changed_count": 0
+    }
+  ],
+  "visible_row_boxes": [
+    [
+      1605,
+      986,
+      1902,
+      1019
+    ],
+    [
+      1605,
+      1027,
+      1902,
+      1045
+    ],
+    [
+      1605,
+      1053,
+      1902,
+      1069
+    ]
+  ],
+  "left_edge_spread_px": 0,
+  "right_edge_spread_px": 0,
+  "reference_row_unchanged": true,
+  "selected_source_bottom_unchanged": true,
+  "saved_reopened": true,
+  "outside_badge_pixels_unchanged": true,
+  "prior_whole_pack_status": "resolve-tested",
+  "automatic_apply_status_promoted": false,
+  "unchanged_left_block_evidence": "validation-adopted.json",
+  "native_receipt": "<LOCAL_WORKSPACE>/RC19_蒙马角标DRP与去句点_20261128/native-validation.json",
+  "native_receipt_sha256": "543a8565db1959415ab4da55f6b8657595aea8f2f91619a82b6fa5b2d1b0621e",
+  "correction_id": "2026-11-28-25",
+  "formal_course_modified": false
+}

@@ -1,0 +1,8 @@
+scenedetect==0.7.3
+faster-whisper==1.2.1
+numpy>=2.0.0
+Pillow>=10.0.0
+onnxruntime>=1.19.0
+sherpa-onnx>=1.10.0
+huggingface-hub>=0.25.0
+OpenTimelineIO==0.18.1

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "revision": "20261202-approved-title-copy-v1",
+  "correction_id": "2026-12-02-01",
+  "speaker_labels": [
+    {
+      "match_without_whitespace": ["索达吉堪布传讲", "索达吉堪布宣讲"],
+      "display": "索达吉堪布宣讲"
+    }
+  ],
+  "scope": "Only this explicitly approved speaker display label; no other names or source text are rewritten."
+}

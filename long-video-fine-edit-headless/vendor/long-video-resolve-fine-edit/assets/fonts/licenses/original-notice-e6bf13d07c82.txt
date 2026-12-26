@@ -1,0 +1,11 @@
+Myanmar MN.ttc
+Original embedded font notices. Original product license applies.
+Bundled at user request 2026-12-02-15; this bundle does not grant additional font rights.
+SHA256: e6bf13d07c820a75b13e9d5060255d8e48ddeb3e69d46dd6ed4203b20a0d0d45
+
+Face 0 / MyanmarMN
+Copyright (c) 2010 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved.
+
+Face 1 / MyanmarMN-Bold
+Copyright (c) 2010 by Murasu Systems Sdn. Bhd. Malaysia. All rights reserved.
+

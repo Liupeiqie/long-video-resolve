@@ -1,0 +1,22 @@
+{
+  "schema": 2,
+  "policy": "fine-final-hd-video-srt-v3",
+  "video_variants": {
+    "hd": ""
+  },
+  "export_clean_video": false,
+  "export_audio": false,
+  "audio": null,
+  "naming": "YYYY.MM.DD. 地址【主题】内容标识-目标语",
+  "folders": {
+    "root_layout": "成品目录/<课程项目名>",
+    "project_sibling_root": "成品目录",
+    "video": "成品目录/<课程项目名>/视频",
+    "subtitle": "成品目录/<课程项目名>/字幕",
+    "forbid_inside_project_root": true
+  },
+  "native_render_validation": false,
+  "subtitle_count": 1,
+  "retain_process_timeline": true,
+  "changes_adopted_timeline_tracks": false
+}

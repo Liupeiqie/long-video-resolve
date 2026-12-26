@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "format": "mov",
+  "codec_family": "H.265",
+  "encoder": "Auto",
+  "video_kbps": 10240,
+  "multipass": true,
+  "allowed_profiles": [
+    "Main",
+    "Main 4:2:2 10"
+  ],
+  "audio_codec": "AAC",
+  "audio_kbps": 150,
+  "audio_channels": 2
+}

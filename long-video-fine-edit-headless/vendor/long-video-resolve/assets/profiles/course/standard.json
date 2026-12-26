@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "category": "course",
+  "subprofile": "course.standard",
+  "display_name": "课程 · 常规固定机位系统课",
+  "difficulty_tier": "L",
+  "interpretation_default": "absent",
+  "enable_interpretation_pipeline": false,
+  "enable_stage3_residual": false,
+  "cut_scope": "edges_and_anomaly_silence_only",
+  "unsubtitled_speech_default": "tibetan_recitation_or_audio_interaction_protection",
+  "speaker_roles_policy": "single_lecturer",
+  "interaction_detection_mode": "audio_and_caption_only",
+  "tibetan_recitation_policy": {
+    "enabled": true,
+    "detect_unsubtitled": true,
+    "detect_subtitled": true,
+    "subtitled_restore_mode": "replace_av_keep_subtitle",
+    "min_unsubtitled_seconds": 2.0
+  },
+  "anchor_thresholds": {
+    "min_anchor_gap_seconds": 5.0,
+    "gesture_filter_mode": "strict_deictic",
+    "max_gesture_anchors_per_hour": 60,
+    "browse_max_interval_s": 15.0,
+    "ordinary_camera_cut_as_anchor": false
+  },
+  "axis03_policy": "inserts_only",
+  "default_render_review_mp4": false,
+  "prompt_focus": [
+    "系统课程关闭口译与 Stage 3 残译，正片连续讲授默认 0 删剪，仅清理首尾包装/课前课后空场与录制故障死寂",
+    "核心难点为【锚点与保护】：①无字幕及有字幕藏文念诵/仪轨均按原声画中插导出（有字幕念诵标记 replace_av_keep_subtitle 供精剪原样替换并保留字幕）",
+    "②精准识别堪布笑（Cyan原声保护）与玩笑↔正式讲法语态切换（Blue硬边界）",
+    "③课程无观众画面，严禁依赖观众镜头判断互动，必须通过远场原声+字幕问句/停顿识别台下回应/笑声互动并保护",
+    "④固定机位严防日常自然比划泛滥打锚（最小间距5s），仅锁定特殊指代/演示手势与 PPT/播放视频中插（播片原声保护+播中补讲逐句成组）"
+  ],
+  "video_category": "course",
+  "video_subprofile": "course.standard",
+  "interpretation_policy": "absent",
+  "allowed_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "required_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "allow_interpretation_cuts": false,
+  "stage4_sample_interval_s": 15.0,
+  "qa_section_mode": "disabled",
+  "policy_version": "20261211-content-contract-v1",
+  "policy_digest": "0f7496dff547fa33127f3b896489ccc90926669a81fe39d9f977fa3ad3d0dfb1",
+  "stage_permissions": {
+    "intake": true,
+    "stage1": true,
+    "stage2": true,
+    "stage3": false,
+    "stage4": true,
+    "stage5": true,
+    "stage6": true,
+    "delivery": true
+  },
+  "allowed_cut_purposes": [
+    "empty_intro",
+    "packaged_intro",
+    "chapter_card",
+    "source_fade",
+    "extract_insert",
+    "subtitle_silent_tail",
+    "subtitle_silent_head",
+    "subtitle_gap_cleanup",
+    "nonsemantic_filler",
+    "automatic_short_shot",
+    "anomaly_silence"
+  ]
+}

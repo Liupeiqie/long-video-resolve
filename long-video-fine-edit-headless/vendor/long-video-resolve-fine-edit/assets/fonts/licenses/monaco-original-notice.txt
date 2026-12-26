@@ -1,0 +1,32 @@
+Monaco: original embedded names and notices
+
+{
+  "0": [
+    "© 1990-2008 Apple Inc. © 1990-97 Type Solutions Inc. © 1990-97 The Font Bureau Inc.  TrueType outline design of Monaco typeface created by Kris Holmes and Charles Bigelow.",
+    "Copyright 1990-2008 Apple Inc. Copyright 1990-97 Type Solutions Inc. Copyright 1990-97 The Font Bureau Inc.  TrueType outline design of Monaco typeface created by Kris Holmes and Charles Bigelow."
+  ],
+  "1": [
+    "Monaco"
+  ],
+  "2": [
+    "Regular",
+    "標準體",
+    "Ordinær",
+    "Normal",
+    "Normaali",
+    "Regolare",
+    "レギュラー",
+    "일반체",
+    "Regulier",
+    "Обычный",
+    "常规体"
+  ],
+  "5": [
+    "17.0d1e5"
+  ],
+  "6": [
+    "Monaco"
+  ]
+}
+
+Included locally at the user's explicit request (correction 2026-12-02-06). Original font license applies. This receipt does not grant an open redistribution license. Public redistribution is not authorized by this packaging request.

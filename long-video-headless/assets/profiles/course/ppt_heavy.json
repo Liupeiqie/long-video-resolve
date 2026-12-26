@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "category": "course",
+  "subprofile": "course.ppt_heavy",
+  "display_name": "课程 · 高频 PPT/课件系统课",
+  "difficulty_tier": "L",
+  "interpretation_default": "absent",
+  "enable_interpretation_pipeline": false,
+  "enable_stage3_residual": false,
+  "cut_scope": "edges_and_anomaly_silence_only",
+  "unsubtitled_speech_default": "tibetan_recitation_or_audio_interaction_protection",
+  "speaker_roles_policy": "single_lecturer",
+  "interaction_detection_mode": "audio_and_caption_only",
+  "tibetan_recitation_policy": {
+    "enabled": true,
+    "detect_unsubtitled": true,
+    "detect_subtitled": true,
+    "subtitled_restore_mode": "replace_av_keep_subtitle",
+    "min_unsubtitled_seconds": 2.0
+  },
+  "anchor_thresholds": {
+    "min_anchor_gap_seconds": 4.0,
+    "gesture_filter_mode": "strict_deictic",
+    "max_gesture_anchors_per_hour": 60,
+    "browse_max_interval_s": 10.0,
+    "ppt_slide_change_sensitive": true,
+    "ordinary_camera_cut_as_anchor": false
+  },
+  "axis03_policy": "inserts_only",
+  "default_render_review_mp4": false,
+  "prompt_focus": [
+    "继承常规系统课程全部锚点与保护规则（藏文念诵无字幕/有字幕双形态、堪布笑、无观众画面互动、防普通手势泛滥）",
+    "对高频 PPT 切页、板书与播放视频中插提高翻页捕获灵敏度，打成对 insert_boundaries + Purple 展示锚点，播中补讲按单句独立成组"
+  ],
+  "video_category": "course",
+  "video_subprofile": "course.ppt_heavy",
+  "interpretation_policy": "absent",
+  "allowed_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "required_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "allow_interpretation_cuts": false,
+  "stage4_sample_interval_s": 10.0,
+  "qa_section_mode": "disabled",
+  "policy_version": "20261211-content-contract-v1",
+  "policy_digest": "92f94d85d4f7cc7e96047f77d629eb49d72bc0625da29ac61c3452e4a30a1569",
+  "stage_permissions": {
+    "intake": true,
+    "stage1": true,
+    "stage2": true,
+    "stage3": false,
+    "stage4": true,
+    "stage5": true,
+    "stage6": true,
+    "delivery": true
+  },
+  "allowed_cut_purposes": [
+    "empty_intro",
+    "packaged_intro",
+    "chapter_card",
+    "source_fade",
+    "extract_insert",
+    "subtitle_silent_tail",
+    "subtitle_silent_head",
+    "subtitle_gap_cleanup",
+    "nonsemantic_filler",
+    "automatic_short_shot",
+    "anomaly_silence"
+  ]
+}

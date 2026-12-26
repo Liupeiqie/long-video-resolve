@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "template_sha256": "d1e61e57497b7b591255bc0b026d6e5e5b07c1ac67f846be7fcddb409dd2c662",
+  "source_sha256": "ee8457fa33ca623b7cd2e8d5b2a597e6300f0dee6f32e6ca46dffbc662e2d2ee",
+  "status": "pending-online-roundtrip",
+  "reusable": false,
+  "scope": "page-export-required",
+  "evidence": null
+}

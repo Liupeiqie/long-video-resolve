@@ -1,0 +1,714 @@
+{
+  "upstream": "64888aee5d363386be437bf708663db2b0681230",
+  "profiles": {
+    "de": {
+      "status": "resolve-verified",
+      "raster": [
+        1920,
+        1080
+      ],
+      "style": {
+        "font": "Sarasa UI SC",
+        "style": "Regular",
+        "size": 48,
+        "bottom": 27,
+        "line_spacing": 0,
+        "outline": 2,
+        "outline_rgb": [
+          0,
+          0,
+          0
+        ],
+        "shadow_x": 3,
+        "shadow_y": 3,
+        "shadow_blur": 4,
+        "target_font": {
+          "font": "Sarasa UI SC",
+          "style": "Regular",
+          "size": 48,
+          "scale_x": 0.94,
+          "weight_px": 0.25
+        },
+        "chinese_font": {
+          "font": "Noto Sans SC",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "outline": 1,
+          "outline_rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        "layout": {
+          "bottom_px": 1040,
+          "min_top_px": 700,
+          "max_width_px": 1500,
+          "foreign_gap_px": 10,
+          "chinese_gap_px": 8,
+          "native_single_line_drop_px": 29,
+          "centers": [
+            [
+              0.5,
+              0.16296296296296295
+            ],
+            [
+              0.5,
+              0.10833333333333334
+            ],
+            [
+              0.5,
+              0.05555555555555555
+            ]
+          ]
+        }
+      }
+    },
+    "fr": {
+      "status": "resolve-verified",
+      "raster": [
+        1920,
+        1080
+      ],
+      "style": {
+        "font": "Arial",
+        "style": "Regular",
+        "size": 48,
+        "bottom": 22,
+        "line_spacing": 0,
+        "outline": 1,
+        "outline_rgb": [
+          0,
+          0,
+          0
+        ],
+        "shadow_x": 2,
+        "shadow_y": 2,
+        "shadow_blur": 3,
+        "target_font": {
+          "font": "Arial",
+          "style": "Regular",
+          "size": 48,
+          "scale_x": 1.0,
+          "weight_px": 0
+        },
+        "chinese_font": {
+          "font": "PingFang SC",
+          "style": "Medium",
+          "size": 45,
+          "scale_x": 1,
+          "outline": 1,
+          "outline_rgb": [
+            0,
+            0,
+            0
+          ],
+          "fallback_font": "Noto Sans SC"
+        },
+        "layout": {
+          "bottom_px": 1040,
+          "min_top_px": 700,
+          "max_width_px": 1520,
+          "foreign_gap_px": 10,
+          "chinese_gap_px": 8,
+          "native_single_line_drop_px": 28,
+          "centers": [
+            [
+              0.5,
+              0.1648148148148148
+            ],
+            [
+              0.5015625,
+              0.11388888888888889
+            ],
+            [
+              0.5,
+              0.05555555555555555
+            ]
+          ],
+          "native_width_mode": "font-advance"
+        }
+      }
+    },
+    "he": {
+      "status": "resolve-verified",
+      "raster": [
+        1920,
+        1080
+      ],
+      "style": {
+        "font": "Heebo",
+        "style": "Regular",
+        "size": 45,
+        "bottom": 30,
+        "line_spacing": -5,
+        "outline": 1,
+        "outline_rgb": [
+          255,
+          255,
+          255
+        ],
+        "shadow_x": 3,
+        "shadow_y": 3,
+        "shadow_blur": 4,
+        "target_font": {
+          "font": "Heebo",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "weight_px": 0
+        },
+        "chinese_font": {
+          "font": "Noto Sans SC",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "outline": 1,
+          "outline_rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        "layout": {
+          "bottom_px": 1040,
+          "min_top_px": 700,
+          "max_width_px": 1500,
+          "foreign_gap_px": 10,
+          "chinese_gap_px": 8,
+          "native_single_line_drop_px": 31,
+          "centers": [
+            [
+              0.5002604166666667,
+              0.17222222222222222
+            ],
+            [
+              0.49947916666666664,
+              0.11481481481481481
+            ],
+            [
+              0.5,
+              0.05555555555555555
+            ]
+          ]
+        }
+      }
+    },
+    "id": {
+      "status": "resolve-verified",
+      "raster": [
+        1920,
+        1080
+      ],
+      "style": {
+        "font": "Noto Sans SC",
+        "style": "Regular",
+        "size": 45,
+        "bottom": 30,
+        "line_spacing": -5,
+        "outline": 1,
+        "outline_rgb": [
+          255,
+          255,
+          255
+        ],
+        "shadow_x": 3,
+        "shadow_y": 3,
+        "shadow_blur": 4,
+        "target_font": {
+          "font": "Noto Sans SC",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "weight_px": 0
+        },
+        "chinese_font": {
+          "font": "Noto Sans SC",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "outline": 1,
+          "outline_rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        "layout": {
+          "bottom_px": 1040,
+          "min_top_px": 700,
+          "max_width_px": 1500,
+          "foreign_gap_px": 10,
+          "chinese_gap_px": 8,
+          "native_single_line_drop_px": 30,
+          "centers": [
+            [
+              0.49947916666666664,
+              0.1675925925925926
+            ],
+            [
+              0.49973958333333335,
+              0.1111111111111111
+            ],
+            [
+              0.5,
+              0.05555555555555555
+            ]
+          ]
+        }
+      }
+    },
+    "it": {
+      "status": "resolve-verified",
+      "raster": [
+        1920,
+        1080
+      ],
+      "style": {
+        "font": "Sarasa UI SC",
+        "style": "Regular",
+        "size": 48,
+        "bottom": 27,
+        "line_spacing": 0,
+        "outline": 2,
+        "outline_rgb": [
+          0,
+          0,
+          0
+        ],
+        "shadow_x": 3,
+        "shadow_y": 3,
+        "shadow_blur": 4,
+        "target_font": {
+          "font": "Sarasa UI SC",
+          "style": "Regular",
+          "size": 48,
+          "scale_x": 0.94,
+          "weight_px": 0.25
+        },
+        "chinese_font": {
+          "font": "Noto Sans SC",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "outline": 1,
+          "outline_rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        "layout": {
+          "bottom_px": 1040,
+          "min_top_px": 700,
+          "max_width_px": 1500,
+          "target_max_width_px": 1330,
+          "foreign_gap_px": 10,
+          "chinese_gap_px": 8,
+          "native_single_line_drop_px": 29,
+          "centers": [
+            [
+              0.49947916666666664,
+              0.16296296296296295
+            ],
+            [
+              0.5002604166666667,
+              0.10833333333333334
+            ],
+            [
+              0.5,
+              0.05555555555555555
+            ]
+          ]
+        }
+      }
+    },
+    "mg": {
+      "status": "resolve-verified",
+      "raster": [
+        1920,
+        1080
+      ],
+      "style": {
+        "font": "Noto Sans",
+        "style": "SemiBold",
+        "size": 45,
+        "bottom": 30,
+        "line_spacing": -5,
+        "outline": 1,
+        "outline_rgb": [
+          255,
+          255,
+          255
+        ],
+        "shadow_x": 3,
+        "shadow_y": 3,
+        "shadow_blur": 4,
+        "target_font": {
+          "font": "Noto Sans",
+          "style": "SemiBold",
+          "size": 45,
+          "scale_x": 1,
+          "weight_px": 0
+        },
+        "chinese_font": {
+          "font": "Noto Sans SC",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "outline": 1,
+          "outline_rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        "layout": {
+          "bottom_px": 1040,
+          "min_top_px": 700,
+          "max_width_px": 1500,
+          "foreign_gap_px": 10,
+          "chinese_gap_px": 8,
+          "native_single_line_drop_px": 28,
+          "centers": [
+            [
+              0.49973958333333335,
+              0.16203703703703703
+            ],
+            [
+              0.5,
+              0.10925925925925925
+            ],
+            [
+              0.5,
+              0.05555555555555555
+            ]
+          ]
+        }
+      }
+    },
+    "mn": {
+      "status": "resolve-verified",
+      "raster": [
+        1920,
+        1080
+      ],
+      "style": {
+        "font": "Arial Unicode MS",
+        "style": "Regular",
+        "size": 48,
+        "bottom": 0,
+        "line_spacing": 0,
+        "outline": 0,
+        "outline_rgb": [
+          0,
+          0,
+          0
+        ],
+        "shadow_x": 3,
+        "shadow_y": 3,
+        "shadow_blur": 4,
+        "target_font": {
+          "font": "Arial Unicode MS",
+          "style": "Regular",
+          "size": 48,
+          "scale_x": 1,
+          "weight_px": 0
+        },
+        "chinese_font": {
+          "font": "Noto Sans SC",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "outline": 1,
+          "outline_rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        "layout": {
+          "bottom_px": 1040,
+          "min_top_px": 700,
+          "max_width_px": 1500,
+          "foreign_gap_px": 10,
+          "chinese_gap_px": 8,
+          "native_single_line_drop_px": 32,
+          "centers": [
+            [
+              0.50078125,
+              0.175
+            ],
+            [
+              0.5002604166666667,
+              0.12129629629629629
+            ],
+            [
+              0.5,
+              0.05555555555555555
+            ]
+          ]
+        }
+      }
+    },
+    "my": {
+      "status": "resolve-verified",
+      "raster": [
+        1920,
+        1080
+      ],
+      "style": {
+        "font": "Noto Sans Myanmar",
+        "style": "Regular",
+        "size": 47,
+        "bottom": 30,
+        "line_spacing": -5,
+        "outline": 1,
+        "outline_rgb": [
+          255,
+          255,
+          255
+        ],
+        "shadow_x": 3,
+        "shadow_y": 3,
+        "shadow_blur": 4,
+        "target_font": {
+          "font": "Noto Sans Myanmar",
+          "style": "Regular",
+          "size": 47,
+          "scale_x": 1,
+          "weight_px": 0
+        },
+        "chinese_font": {
+          "font": "Noto Sans SC",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "outline": 1,
+          "outline_rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        "layout": {
+          "bottom_px": 1040,
+          "min_top_px": 700,
+          "max_width_px": 1500,
+          "foreign_gap_px": 10,
+          "chinese_gap_px": 8,
+          "enforce_gaps": true,
+          "native_target_raise_px": 18,
+          "native_single_line_drop_px": 49,
+          "centers": [
+            [
+              0.5,
+              0.17870370370370398
+            ],
+            [
+              0.5,
+              0.10740740740740772
+            ],
+            [
+              0.5,
+              0.05555555555555555
+            ]
+          ]
+        }
+      }
+    },
+    "ta": {
+      "status": "resolve-verified",
+      "raster": [
+        1920,
+        1080
+      ],
+      "style": {
+        "font": "Noto Sans Tamil",
+        "style": "Regular",
+        "size": 45,
+        "bottom": 54,
+        "line_spacing": -5,
+        "outline": 1,
+        "outline_rgb": [
+          255,
+          255,
+          255
+        ],
+        "shadow_x": 3,
+        "shadow_y": 3,
+        "shadow_blur": 4,
+        "target_font": {
+          "font": "Noto Sans Tamil",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "weight_px": 0
+        },
+        "chinese_font": {
+          "font": "Noto Sans SC",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "outline": 1,
+          "outline_rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        "layout": {
+          "bottom_px": 1016,
+          "min_top_px": 700,
+          "max_width_px": 1500,
+          "foreign_gap_px": 10,
+          "chinese_gap_px": 8,
+          "native_single_line_drop_px": 25,
+          "centers": [
+            [
+              0.5005208333333333,
+              0.18703703703703703
+            ],
+            [
+              0.5005208333333333,
+              0.13333333333333333
+            ],
+            [
+              0.5,
+              0.07777777777777778
+            ]
+          ]
+        }
+      }
+    },
+    "tr": {
+      "status": "resolve-verified",
+      "raster": [
+        1920,
+        1080
+      ],
+      "style": {
+        "font": "Arial",
+        "style": "Regular",
+        "size": 48,
+        "bottom": 22,
+        "line_spacing": 0,
+        "outline": 2,
+        "outline_rgb": [
+          0,
+          0,
+          0
+        ],
+        "shadow_x": 3,
+        "shadow_y": 3,
+        "shadow_blur": 4,
+        "target_font": {
+          "font": "Arial",
+          "style": "Regular",
+          "size": 48,
+          "scale_x": 0.94,
+          "weight_px": 0.25
+        },
+        "chinese_font": {
+          "font": "Noto Sans SC",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "outline": 1,
+          "outline_rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        "layout": {
+          "bottom_px": 1040,
+          "min_top_px": 700,
+          "max_width_px": 1500,
+          "foreign_gap_px": 10,
+          "chinese_gap_px": 8,
+          "native_single_line_drop_px": 28,
+          "centers": [
+            [
+              0.49947916666666664,
+              0.16574074074074074
+            ],
+            [
+              0.5002604166666667,
+              0.11388888888888889
+            ],
+            [
+              0.5,
+              0.05555555555555555
+            ]
+          ]
+        }
+      }
+    },
+    "uk": {
+      "status": "resolve-verified",
+      "raster": [
+        1920,
+        1080
+      ],
+      "style": {
+        "font": "Arial Unicode MS",
+        "style": "Regular",
+        "size": 48,
+        "bottom": 25,
+        "line_spacing": -5,
+        "outline": 2,
+        "outline_rgb": [
+          0,
+          0,
+          0
+        ],
+        "shadow_x": 3,
+        "shadow_y": 3,
+        "shadow_blur": 4,
+        "target_font": {
+          "font": "Arial Unicode MS",
+          "style": "Regular",
+          "size": 48,
+          "scale_x": 0.945,
+          "weight_px": 0.25
+        },
+        "chinese_font": {
+          "font": "Noto Sans SC",
+          "style": "Regular",
+          "size": 45,
+          "scale_x": 1,
+          "outline": 1,
+          "outline_rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        "layout": {
+          "bottom_px": 1040,
+          "min_top_px": 700,
+          "max_width_px": 1500,
+          "foreign_gap_px": 10,
+          "chinese_gap_px": 8,
+          "native_single_line_drop_px": 30,
+          "centers": [
+            [
+              0.5005208333333333,
+              0.16296296296296295
+            ],
+            [
+              0.5002604166666667,
+              0.1074074074074074
+            ],
+            [
+              0.5,
+              0.05555555555555555
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

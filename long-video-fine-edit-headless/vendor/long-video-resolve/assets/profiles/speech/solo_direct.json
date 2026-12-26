@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "category": "speech",
+  "subprofile": "speech.solo_direct",
+  "display_name": "演讲 · 无口译纯主讲",
+  "difficulty_tier": "L",
+  "interpretation_default": "absent",
+  "enable_interpretation_pipeline": false,
+  "enable_stage3_residual": false,
+  "cut_scope": "edges_and_long_silence",
+  "unsubtitled_speech_default": "protect_recitation_or_laughter",
+  "speaker_roles_policy": "single_lecturer",
+  "interaction_detection_mode": "audio_and_caption_only",
+  "tibetan_recitation_policy": {
+    "enabled": true,
+    "detect_unsubtitled": true,
+    "detect_subtitled": true,
+    "subtitled_restore_mode": "replace_av_keep_subtitle",
+    "min_unsubtitled_seconds": 2.0
+  },
+  "anchor_thresholds": {
+    "min_anchor_gap_seconds": 3.0,
+    "gesture_filter_mode": "strict_deictic",
+    "max_gesture_anchors_per_hour": 70,
+    "browse_max_interval_s": 15.0,
+    "ordinary_camera_cut_as_anchor": false
+  },
+  "axis03_policy": "inserts_only",
+  "default_render_review_mp4": false,
+  "prompt_focus": [
+    "本片为无口译纯主讲演讲，跳过口译删剪与 Stage 3 残译，专注首尾清理与锚点/保护",
+    "重点捕捉堪布笑、玩笑↔讲法切换、PPT/播放视频中插、特殊手势及无字幕/有字幕藏文念诵原声保护"
+  ],
+  "video_category": "speech",
+  "video_subprofile": "speech.solo_direct",
+  "interpretation_policy": "absent",
+  "allowed_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "required_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "allow_interpretation_cuts": false,
+  "stage4_sample_interval_s": 15.0,
+  "qa_section_mode": "disabled",
+  "policy_version": "20261211-content-contract-v1",
+  "policy_digest": "b2a48e10d565f8f65d423f3f4d83bda091da399b5506298693b150c1cdfda6b3",
+  "stage_permissions": {
+    "intake": true,
+    "stage1": true,
+    "stage2": true,
+    "stage3": false,
+    "stage4": true,
+    "stage5": true,
+    "stage6": true,
+    "delivery": true
+  },
+  "allowed_cut_purposes": [
+    "empty_intro",
+    "packaged_intro",
+    "chapter_card",
+    "source_fade",
+    "extract_insert",
+    "subtitle_silent_tail",
+    "subtitle_silent_head",
+    "subtitle_gap_cleanup",
+    "nonsemantic_filler",
+    "automatic_short_shot",
+    "long_silence"
+  ]
+}

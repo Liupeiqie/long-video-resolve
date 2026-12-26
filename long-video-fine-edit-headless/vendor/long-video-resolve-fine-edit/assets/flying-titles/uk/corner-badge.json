@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "locale": "uk",
+  "version": "20261201-rc19-33-layout-body-font-shadow-v1",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fixed_per_language": true,
+  "rows": [
+    {
+      "text": "Створено ШІ",
+      "font": "Arial",
+      "style": "Bold",
+      "size": 0.021121408657373445,
+      "tracking": 1.0,
+      "center": [
+        0.8963541666666667,
+        0.08055555555555555
+      ]
+    },
+    {
+      "text": "Переклад і ліпсинк",
+      "font": "Arial",
+      "style": "Regular",
+      "size": 0.015216393442622952,
+      "tracking": 1.0,
+      "center": [
+        0.8963541666666667,
+        0.04722222222222225
+      ]
+    },
+    {
+      "text": "Зміст і сцени реальні",
+      "font": "Arial",
+      "style": "Regular",
+      "size": 0.013600000000000001,
+      "tracking": 1.0,
+      "center": [
+        0.8963541666666667,
+        0.023148148148148164
+      ]
+    }
+  ],
+  "approved_copy": {
+    "layout_lines": [
+      "Створено ШІ",
+      "Переклад і ліпсинк",
+      "Зміст і сцени реальні"
+    ],
+    "approved_sha256": "507b3aa77666b95a03d2dc0e160b41087801d46ecbaa283513c97e6552ea670a"
+  },
+  "native_row_bounds_px": [
+    [
+      1722,
+      983,
+      1904,
+      1011
+    ],
+    [
+      1722,
+      1022,
+      1904,
+      1042
+    ],
+    [
+      1721,
+      1048,
+      1904,
+      1067
+    ]
+  ],
+  "source": "embedded in the same verified 33 layout components"
+}

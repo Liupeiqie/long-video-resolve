@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "locale": "my",
+  "language": "缅甸语",
+  "version": "20261203-rc19-venue-natural-spacing-v1-my",
+  "raster": [
+    1920,
+    1080
+  ],
+  "text_direction": "ltr",
+  "status": "resolve-tested",
+  "evidence": "validation-left-20261202.json",
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "a10649bf42ff0ac3f358e78cd541a33da28f0ac39ca41b6422985398d1ea9bcc"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "31124a8b90696a49b95535bbe1a3000134f5779700df9728f636a087087f9c52"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "df9e124946bd0e535fe494c6f98c2e9af203d147d14d923f3edd722eea9064a3"
+    }
+  },
+  "styles": {
+    "target_course": {
+      "topic": {
+        "font": "Myanmar Sangam MN",
+        "style": "Bold",
+        "size": 0.033,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.025520833333333336,
+        "center_y": 0.30462962962962964
+      },
+      "venue": {
+        "font": "Myanmar MN",
+        "style": "Regular",
+        "size": 0.0205,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.026041666666666668,
+        "center_y": 0.2657407407407407
+      },
+      "date": {
+        "font": "PT Mono",
+        "style": "Regular",
+        "size": 0.0205,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.15625,
+        "center_y": 0.2648148148148148
+      }
+    },
+    "speaker": {
+      "target_name": {
+        "font": "Myanmar Sangam MN",
+        "style": "Bold",
+        "size": 0.0255,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.026041666666666668,
+        "center_y": 0.3055555555555556
+      },
+      "chinese_name": {
+        "font": "Microsoft YaHei",
+        "style": "Light",
+        "size": 0.023344878671775184,
+        "tracking": 1.3579670329670332,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.026041666666666668,
+        "center_y": 0.26944444444444443
+      }
+    },
+    "chinese_course": {
+      "topic": {
+        "font": "Microsoft YaHei",
+        "style": "Regular",
+        "size": 0.02852142857142857,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.026041666666666668,
+        "center_y": 0.3074074074074074
+      },
+      "venue": {
+        "font": "Microsoft YaHei",
+        "style": "Light",
+        "size": 0.020923076923076954,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.026041666666666668,
+        "center_y": 0.26851851851851855
+      },
+      "date": {
+        "font": "Microsoft YaHei",
+        "style": "Light",
+        "size": 0.020923076923076954,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.1416666666666667,
+        "center_y": 0.26851851851851855
+      }
+    }
+  },
+  "layout": {
+    "reference": "33-compact-20261202",
+    "title_max_lines": 1,
+    "automatic_shrink": false,
+    "preserve_translation_linebreaks": true,
+    "left_block_required": true,
+    "fixed_chinese": false,
+    "speaker_target_lines": 1,
+    "speaker_width_policy": "left-aligned-within-640",
+    "max_right_px": 640,
+    "subtitle_region_px": [
+      240,
+      840,
+      1535,
+      1072
+    ],
+    "left_bar": {
+      "target_course": {
+        "center_x": 0.0140625,
+        "center_y": 0.28935185185185186,
+        "height": 0.07685185185185185
+      },
+      "speaker": {
+        "center_x": 0.0140625,
+        "center_y": 0.2875,
+        "height": 0.07314814814814814
+      },
+      "chinese_course": {
+        "center_x": 0.0140625,
+        "center_y": 0.28935185185185186,
+        "height": 0.07685185185185185
+      }
+    },
+    "combined_metadata": {},
+    "metadata_baseline_required": true,
+    "font_size_changes_authorized": {
+      "date": "same as venue; no automatic shrink",
+      "speaker_target_name": "native comparison selected 1.10 original; pending final layout save/reopen"
+    },
+    "metadata_equal_size": true,
+    "max_bottom_px": 803,
+    "algorithm_version": "native-33-compact-v2",
+    "topic_lines": 1,
+    "metadata_max_gap_px": 480,
+    "layout_constraints_sha256": "a4ac1a3e656009da658e930eb677bcd6de2dbd644c96db2dd06a33a008b17c6a",
+    "target_metadata_date_y_offset_px": -5,
+    "metadata_venue_keep_natural_tracking": true
+  },
+  "font_notes": {
+    "target_heading": "Myanmar Sangam MN Bold",
+    "target_metadata": "Myanmar Sangam MN Regular",
+    "target_speaker_and_badge": "Myanmar MN Regular",
+    "shaping": "Unicode Myanmar; preserve combining signs, stacked consonants and original line breaks. CharacterSpacing=1.",
+    "distribution": "Font files are not distributed.",
+    "target_badge_row1": "Myanmar Sangam MN Bold"
+  },
+  "derived_from": {
+    "locale": "mn",
+    "version": "mn-jerusalem-1080-v1",
+    "pack_sha256": "19eb16e1ce48340839882c57cd28b565609e985eb052e952322c64c1b8a25bfc",
+    "templates": {
+      "target_course": {
+        "path": "01-target_course.setting",
+        "sha256": "7f31e9bcd629a10099d91cf582ae56a48e4dff74a4f01d9e558f2900616231ac"
+      },
+      "speaker": {
+        "path": "02-speaker.setting",
+        "sha256": "e668f69982097d2148e8c099452d725e854b5daa8f1bd68e992b10565bd0b162"
+      },
+      "chinese_course": {
+        "path": "03-chinese_course.setting",
+        "sha256": "b4962d441ff52602fc2983d7cd3cd07e12d951561a1cde7a3f1306c3b5d37448"
+      }
+    }
+  },
+  "corner_badges": {
+    "target": {
+      "spec": "corner-badge.json",
+      "spec_sha256": "40a171af7b7906aed67d99f9ac7ce66fd2f28ccf30d6841ea4ff8792a5c34a49",
+      "template": "04-corner-badge.setting",
+      "template_sha256": "9b2cce4b2b4019407b127d3eb7db0a1c592d8f76aeeda227b55202babce506ca",
+      "macro": "CornerBadgeMY",
+      "embedded_in": [
+        "target_course",
+        "speaker"
+      ]
+    },
+    "chinese": {
+      "spec": "chinese-corner-badge.json",
+      "spec_sha256": "6809ca97f761b7575b96651e94386b4d28946f3f4ba796e649e0e2a480488727",
+      "template": "05-chinese-corner-badge.setting",
+      "template_sha256": "a69ccd5f8c363b5f8b6bf785b3709cf5f6c4cb1ede16a3c91c7892c243e39c54",
+      "macro": "CornerBadgeMYZH",
+      "embedded_in": [
+        "chinese_course"
+      ]
+    }
+  },
+  "copy_review": {
+    "status": "user-approved",
+    "approved_sha256": "bdf077151c5ecd4b3ce1bb6da33c90199d1ae49a40f8fb224f1605eb511b9725"
+  },
+  "parent_version": "20261201-rc19-33-layout-body-font-shadow-v1-my",
+  "left_block_policy": "native-33-compact-v2",
+  "left_block_evidence": "validation-left-20261202.json",
+  "local_update": "20261202-rc19-layout-contract-cadence-v1",
+  "native_component_status": "final-baked-template-import-export-glyph-save-reopen-verified; per-course-fit-required",
+  "layout_adoption": {
+    "status": "adopted-template-module",
+    "date": "2026-12-02",
+    "source": "approved visual design",
+    "per_course_native_fit_required": true,
+    "actual_course_subtitles_verified": false,
+    "native_saved_reopened": true
+  },
+  "corner_badge_evidence": "validation-badges-33-20261201.json",
+  "previous_left_native_evidence": "validation-33-20261201.json"
+}

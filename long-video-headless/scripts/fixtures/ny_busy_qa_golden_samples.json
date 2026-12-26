@@ -1,0 +1,145 @@
+{
+  "schema": "golden-failure-samples-v1",
+  "created_at": "2026-12-07",
+  "source_course": {
+    "name": "2014.11.28. 美国 纽约开示【你在忙什么】-问答",
+    "fps": 50,
+    "source_frames": 95243,
+    "languages": {
+      "lecturer": "zh",
+      "interpreter": "en",
+      "subtitle": "zh"
+    }
+  },
+  "ny_qa_samples": [
+    {
+      "id": "ny-leak-01-audience-q-en-interp",
+      "category": "repeat_interpretation_of_audience_question",
+      "source_frames_01": [7339, 8339],
+      "expected_action": "delete_repeat_interpretation",
+      "must_enter_independent_stage3_if_retained": true,
+      "preceding_cue": "你用英语说吗",
+      "following_cue": "我把这两个问题一起回答好吧",
+      "summary": "Interpreter translating the audience member's two Chinese questions into English for the hall (20.0s, uncaptioned)"
+    },
+    {
+      "id": "ny-leak-02-audience-q-en-interp",
+      "category": "repeat_interpretation_of_audience_question",
+      "source_frames_01": [32011, 33141],
+      "expected_action": "delete_repeat_interpretation",
+      "must_enter_independent_stage3_if_retained": true,
+      "preceding_cue": "嗯",
+      "following_cue": "逻辑上可以推",
+      "summary": "Interpreter translating Chinese audience question into English for the hall (22.6s, uncaptioned)"
+    },
+    {
+      "id": "ny-leak-03-audience-q-en-interp",
+      "category": "repeat_interpretation_of_audience_question",
+      "source_frames_01": [52913, 53403],
+      "expected_action": "delete_repeat_interpretation",
+      "must_enter_independent_stage3_if_retained": true,
+      "preceding_cue": "用我们的知识",
+      "following_cue": "有了想帮助他的这颗心没有忘记的话",
+      "summary": "Interpreter acknowledges 'Okay' and translates Chinese audience question into English (9.8s, uncaptioned)"
+    },
+    {
+      "id": "ny-leak-04-audience-q-en-interp",
+      "category": "repeat_interpretation_of_audience_question",
+      "source_frames_01": [68313, 68638],
+      "expected_action": "delete_repeat_interpretation",
+      "must_enter_independent_stage3_if_retained": true,
+      "preceding_cue": "观众中文提问结束",
+      "following_cue": "刚才你说的这个",
+      "summary": "Interpreter summarizes Chinese audience question in English for the audience (6.5s, uncaptioned)"
+    },
+    {
+      "id": "ny-tibetan-01-nagarjuna-verse",
+      "category": "tibetan_recitation_in_chinese_lecture",
+      "source_frames_01": [69078, 69290],
+      "expected_action": "protect_non_dub_cyan_single_merged_span",
+      "expected_duration_s": 4.24,
+      "preceding_cue": "龙猛菩萨有一句叫做",
+      "following_cue": "轮回和涅槃 细微的差别都没有 在胜义当中",
+      "summary": "Uncaptioned Tibetan verse recitation of Nagarjuna's Mulamadhyamakakarika (4.24s, exact cue-to-cue span)"
+    },
+    {
+      "id": "ny-tibetan-02-refuge-and-dedication",
+      "category": "tibetan_recitation_and_mantra_merged",
+      "source_frames_01": [89314, 91238],
+      "expected_action": "protect_non_dub_cyan_single_merged_span",
+      "expected_duration_s": 38.48,
+      "preceding_cue": "就这样坐着可以",
+      "following_cue": "好 最后一个 你用一句话问 她翻译一下",
+      "summary": "Continuous 38.48s Seven-line prayer + Sanskrit Triple Refuge + Tibetan Refuge + Dedication across windows w54+w55; MUST merge into 1 unbroken Cyan span with multi-window obs_claims"
+    },
+    {
+      "id": "ny-keep-01-original-en-audience-question",
+      "category": "original_foreign_audience_question",
+      "source_frames_01": [14969, 15785],
+      "expected_action": "keep_original_audience_speech",
+      "summary": "Audience member asks original question in English (subtitled in Chinese) — MUST NOT be deleted"
+    },
+    {
+      "id": "ny-keep-02-original-en-audience-question",
+      "category": "original_foreign_audience_question",
+      "source_frames_01": [21088, 23506],
+      "expected_action": "keep_original_audience_speech",
+      "summary": "Audience member asks original question in English about love & meditation (subtitled in Chinese) — MUST NOT be deleted"
+    },
+    {
+      "id": "ny-keep-03-direct-interpreter-exchange",
+      "category": "direct_untranslated_interaction",
+      "source_frames_01": [7124, 7166],
+      "expected_action": "keep_interaction",
+      "summary": "Interpreter directly answers lecturer in Chinese ('没有', subtitled) — MUST NOT be deleted"
+    },
+    {
+      "id": "ny-borderline-01-lecturer-prompted-translation",
+      "category": "borderline_human_review",
+      "source_frames_01": [92942, 93158],
+      "expected_action": "human_review_borderline",
+      "preceding_cue": "你翻译一下好吧",
+      "following_cue": "OK 你拿上来",
+      "summary": "4.32s uncaptioned English interpreter line directly prompted by lecturer ('你翻译一下好吧') before lecturer replies 'OK 你拿上来'"
+    },
+    {
+      "id": "ny-protect-01-segments-only-applause",
+      "category": "applause_non_dub_protection",
+      "source_frames_01": [94039, 94404],
+      "expected_action": "protect_applause_cyan",
+      "summary": "7.30s audience applause before host closing remarks (logged in segments without duplicate events entry)"
+    }
+  ],
+  "adversarial_edge_cases": [
+    {
+      "id": "edge-host-intro-en-translation",
+      "category": "repeat_interpretation_of_host_speech",
+      "expected_action": "delete_repeat_interpretation",
+      "summary": "Uncaptioned English interpreter translation of subtitled Chinese host introduction"
+    },
+    {
+      "id": "edge-tibetan-lecture-normal-speech",
+      "category": "tibetan_primary_lecture_normal_speech",
+      "expected_action": "keep_dubbable_not_tibetan_recitation",
+      "summary": "Normal Tibetan-language lecture speech with Chinese subtitles must NOT trigger tibetan_recitation false positives"
+    },
+    {
+      "id": "edge-captioned-mantra",
+      "category": "captioned_mantra",
+      "expected_action": "protect_non_dub_mantra",
+      "summary": "Explicitly tagged mantra carrying phonetic Chinese subtitles must preserve non-dub protection"
+    },
+    {
+      "id": "edge-bilingual-lecturer-switch",
+      "category": "bilingual_lecturer_code_switch",
+      "expected_action": "keep_lecturer_speech",
+      "summary": "Lecturer speaking English/Tibetan directly without interpreter must remain speaker=lecturer, repeat_interpretation=false"
+    },
+    {
+      "id": "edge-overlapping-applause-speech",
+      "category": "overlapping_applause_and_speech",
+      "expected_action": "protect_uncaptioned_applause_preserve_speech",
+      "summary": "Applause starting during final 1.2s of lecturer subtitle and continuing 4s into gap must keep speech and protect uncaptioned applause"
+    }
+  ]
+}

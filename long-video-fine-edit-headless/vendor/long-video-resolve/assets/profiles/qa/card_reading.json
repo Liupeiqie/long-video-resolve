@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "category": "qa",
+  "subprofile": "qa.card_reading",
+  "display_name": "问答 · 念纸条/代读问题",
+  "difficulty_tier": "L",
+  "interpretation_default": "absent",
+  "enable_interpretation_pipeline": false,
+  "enable_stage3_residual": false,
+  "cut_scope": "edges_and_card_pause",
+  "unsubtitled_speech_default": "protect_laughter_or_clean_pause",
+  "speaker_roles_policy": "single_or_host_lecturer",
+  "interaction_detection_mode": "audio_and_caption_only",
+  "tibetan_recitation_policy": {
+    "enabled": true,
+    "detect_unsubtitled": true,
+    "detect_subtitled": true,
+    "subtitled_restore_mode": "replace_av_keep_subtitle",
+    "min_unsubtitled_seconds": 2.0
+  },
+  "anchor_thresholds": {
+    "min_anchor_gap_seconds": 3.0,
+    "gesture_filter_mode": "strict_deictic",
+    "max_gesture_anchors_per_hour": 70,
+    "browse_max_interval_s": 15.0,
+    "ordinary_camera_cut_as_anchor": false
+  },
+  "axis03_policy": "inserts_only",
+  "default_render_review_mp4": false,
+  "prompt_focus": [
+    "本片为念纸条/代读问题型问答，无口译、无观众接麦；仅在念题↔作答边界打 Blue 锚点并清理过长翻纸静默"
+  ],
+  "video_category": "qa",
+  "video_subprofile": "qa.card_reading",
+  "interpretation_policy": "absent",
+  "allowed_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "required_stages": [
+    "intake",
+    "stage1",
+    "stage2",
+    "stage4",
+    "stage5",
+    "stage6",
+    "delivery"
+  ],
+  "allow_interpretation_cuts": false,
+  "stage4_sample_interval_s": 15.0,
+  "qa_section_mode": "card_reading",
+  "policy_version": "20261211-content-contract-v1",
+  "policy_digest": "2bee055391101d796a35faaad2df432fd5d0ede4fb981877350c1e946f2a9834",
+  "stage_permissions": {
+    "intake": true,
+    "stage1": true,
+    "stage2": true,
+    "stage3": false,
+    "stage4": true,
+    "stage5": true,
+    "stage6": true,
+    "delivery": true
+  },
+  "allowed_cut_purposes": [
+    "empty_intro",
+    "packaged_intro",
+    "chapter_card",
+    "source_fade",
+    "extract_insert",
+    "subtitle_silent_tail",
+    "subtitle_silent_head",
+    "subtitle_gap_cleanup",
+    "nonsemantic_filler",
+    "automatic_short_shot",
+    "card_pause"
+  ]
+}

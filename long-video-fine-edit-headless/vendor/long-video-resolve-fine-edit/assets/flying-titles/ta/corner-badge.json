@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "locale": "ta",
+  "version": "20261203-rc19-my-ta-compact-badge-v1",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fixed_per_language": true,
+  "rows": [
+    {
+      "text": "AI உருவாக்கம்",
+      "font": "Nirmala UI",
+      "style": "Bold",
+      "size": 0.026770998161326144,
+      "tracking": 1.0,
+      "center": [
+        0.8604166666666666,
+        0.07777777777777778
+      ]
+    },
+    {
+      "text": "மொழிபெயர்ப்பு, உதட்டசைவு",
+      "font": "Nirmala UI",
+      "style": "Regular",
+      "size": 0.013688520710059172,
+      "tracking": 1.0,
+      "center": [
+        0.8598958333333333,
+        0.04351851851851851
+      ]
+    },
+    {
+      "text": "உள்ளடக்கமும் காட்சிகளும் உண்மை",
+      "font": "Nirmala UI",
+      "style": "Regular",
+      "size": 0.01085925187032419,
+      "tracking": 1.0,
+      "center": [
+        0.8604166666666666,
+        0.01944444444444443
+      ]
+    }
+  ],
+  "approved_copy": {
+    "layout_lines": [
+      "AI உருவாக்கம்",
+      "மொழிபெயர்ப்பு, உதட்டசைவு",
+      "உள்ளடக்கமும் காட்சிகளும் உண்மை"
+    ],
+    "approved_sha256": "959dd5480f08d9a6c1049d85a5ab3fa78739964719c52f730742d42bcf541a8f"
+  },
+  "native_row_bounds_px": [
+    [
+      1652,
+      980,
+      1904,
+      1015
+    ],
+    [
+      1652,
+      1024,
+      1904,
+      1043
+    ],
+    [
+      1652,
+      1052,
+      1905,
+      1067
+    ]
+  ],
+  "source": "embedded in the same verified 33 layout components"
+}

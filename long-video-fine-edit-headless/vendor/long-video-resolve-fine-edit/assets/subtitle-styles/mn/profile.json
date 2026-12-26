@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "policy": "native-subtitle-style-v1",
+  "scope": "resolve-native-subtitle-track",
+  "raster": [
+    1920,
+    1080
+  ],
+  "units": "Resolve Inspector display units; not Premiere points or Fusion Text+ Size",
+  "changes_caption_text_or_timing": false,
+  "cross_locale_fallback": false,
+  "locale": "mn",
+  "language": "蒙古语",
+  "status": "pending-reference-migration",
+  "settings": {
+    "font": null,
+    "style": null,
+    "fill_color": null,
+    "size": null,
+    "line_spacing": null,
+    "character_spacing": null,
+    "font_case": null,
+    "horizontal_alignment": null,
+    "outline_color": null,
+    "outline_size": null,
+    "outline_outside_only": null,
+    "position_x": null,
+    "position_y": null,
+    "scale_x": null,
+    "scale_y": null,
+    "scale_linked": null,
+    "opacity_percent": null,
+    "anchor": null,
+    "shadow_enabled": null,
+    "shadow_color": null,
+    "shadow_offset_x": null,
+    "shadow_offset_y": null,
+    "shadow_blur": null,
+    "shadow_opacity_percent": null
+  },
+  "source": {
+    "kind": "mongolian-finished-video-and-premiere-project",
+    "user_choice": "沿用现有蒙古语参考，移植并核验达芬奇参数",
+    "course": "耶路撒冷 希伯来大学《业因果下的生命流转》演讲-蒙古语",
+    "premiere_sha256": "50d44e2d19c04ea361d991eb4fd7a12557fa318dd2cf550f1ce19d9aa7e4249e",
+    "prior_local_reference_index": "精剪测试/蒙语飞标_20261121/reference-paths.json",
+    "video_bytes": 2386802817,
+    "unverified_font_clue": "Monaco in PR FormattedTextData; not an approved Resolve font choice"
+  },
+  "legacy_course_observation": {
+    "course": "耶鲁大学《现代社会的专注与禅修》",
+    "font": "Arial Unicode MS",
+    "style": "Regular",
+    "size": 44,
+    "position_x": 960,
+    "position_y": 110,
+    "shadow_color": "#000000",
+    "shadow_opacity_percent": 75,
+    "scope": "historical-course-only",
+    "is_language_standard": false
+  },
+  "validation": {
+    "premiere_source_hash_verified": true,
+    "isolated_reference_copy_opened": true,
+    "resolve_native_verified": false,
+    "applied_to_formal_course": false
+  },
+  "pending": [
+    "PR 字体记录须与字幕属性及成片字形交叉核定",
+    "尚未核准 Resolve 正文的字体、字重、字号、行距、字距、描边、阴影及位置",
+    "Computer Use 选中字幕读取属性返回 AXError.notImplemented；SDK 无完整原生字幕轨样式写入方法",
+    "需在归档内固定独立测试工程完成参数回读、长双语与飞标同屏及保存重开"
+  ]
+}

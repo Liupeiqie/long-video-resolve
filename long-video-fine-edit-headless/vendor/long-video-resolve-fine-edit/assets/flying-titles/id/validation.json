@@ -1,0 +1,343 @@
+{
+  "schema": 1,
+  "locale": "id",
+  "version": "id-cn-finish-second-row-badge-20261128-v1",
+  "status": "native-components-verified",
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "f1c531bd407c39ed928308b31daf87371aa8a8be2fd8d75c981e51d3fa46ad0d"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "a5c71e08c3dfdb28e69cede3649ff4f5483b6f944e06c4cdffd67596bd911e12"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "97e72b23beffa3d8ca167d737de7f5a459598d7bf39342b0901cb63fbdc90282"
+    }
+  },
+  "pack_sha256_at_test": "962e4da59bbe9aca482bac5dda338ca80e1ecb605593e0cfe0e3c59a645c166c",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fps": 50,
+  "resolve": [
+    21,
+    2,
+    0,
+    6
+  ],
+  "rows": [
+    {
+      "locale": "id",
+      "kind": "target_course",
+      "frames": [
+        180960,
+        181120
+      ],
+      "clip_id": "sample-765778393bba",
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/id-target_course-native.comp",
+        "sha256": "f3e2fffa8d44d852122cc21ac4910870c0c2206d1386279837a73d54641a831a"
+      },
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/id-target_course.png",
+        "sha256": "94c700b9eecac0f7f433e1e5071e1e709ab4042b95660cdfd8b53f9faccabccd"
+      },
+      "output_connected": true,
+      "macro_edit_roundtrip": true,
+      "fields_verified": true,
+      "left_native_bounds": [
+        [
+          48,
+          715,
+          673,
+          749
+        ],
+        [
+          48,
+          778,
+          240,
+          799
+        ],
+        [
+          530,
+          777,
+          679,
+          799
+        ]
+      ],
+      "pack": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/stage/long-video-resolve-fine-edit/assets/flying-titles/id/pack.json",
+        "sha256": "962e4da59bbe9aca482bac5dda338ca80e1ecb605593e0cfe0e3c59a645c166c"
+      },
+      "badge_visible_boxes": [
+        [
+          1701,
+          985,
+          1906,
+          1017
+        ],
+        [
+          1701,
+          1023,
+          1906,
+          1043
+        ],
+        [
+          1701,
+          1050,
+          1906,
+          1070
+        ]
+      ],
+      "reference_row_unchanged": true
+    },
+    {
+      "locale": "id",
+      "kind": "speaker",
+      "frames": [
+        181120,
+        181280
+      ],
+      "clip_id": "sample-6d299501c21f",
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/id-speaker-native.comp",
+        "sha256": "929550af731986c6a06801dfe5901a8b3e9566f2563ab375b1c0183cf0df972e"
+      },
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/id-speaker.png",
+        "sha256": "d165df52ceb5fe5eb81b45826a5bf552d55c23d215459b59a2b58b2ebb4bc390"
+      },
+      "output_connected": true,
+      "macro_edit_roundtrip": true,
+      "fields_verified": true,
+      "left_native_bounds": [
+        [
+          48,
+          712,
+          536,
+          747
+        ],
+        [
+          47,
+          756,
+          255,
+          787
+        ]
+      ],
+      "pack": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/stage/long-video-resolve-fine-edit/assets/flying-titles/id/pack.json",
+        "sha256": "962e4da59bbe9aca482bac5dda338ca80e1ecb605593e0cfe0e3c59a645c166c"
+      },
+      "badge_visible_boxes": [
+        [
+          1701,
+          985,
+          1906,
+          1017
+        ],
+        [
+          1701,
+          1023,
+          1906,
+          1043
+        ],
+        [
+          1701,
+          1050,
+          1906,
+          1070
+        ]
+      ],
+      "reference_row_unchanged": true
+    },
+    {
+      "locale": "id",
+      "kind": "chinese_course",
+      "frames": [
+        181280,
+        181440
+      ],
+      "clip_id": "sample-67d37350bbd2",
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/id-chinese_course-native.comp",
+        "sha256": "2bce793fc8fa5ad4c395e7efe1fdd046171efadb451bf0016a106c8070cff8dc"
+      },
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/id-chinese_course.png",
+        "sha256": "1cb4c4286eaa46b44f1a0bb1ee108928a4795bacae3fcdd858c40b2344f26228"
+      },
+      "output_connected": true,
+      "macro_edit_roundtrip": true,
+      "fields_verified": true,
+      "left_native_bounds": [
+        [
+          48,
+          709,
+          373,
+          748
+        ],
+        [
+          48,
+          769,
+          151,
+          791
+        ],
+        [
+          299,
+          772,
+          373,
+          789
+        ]
+      ],
+      "pack": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/stage/long-video-resolve-fine-edit/assets/flying-titles/id/pack.json",
+        "sha256": "962e4da59bbe9aca482bac5dda338ca80e1ecb605593e0cfe0e3c59a645c166c"
+      },
+      "left_visible_edges": {
+        "visible_fill_x": [
+          [
+            49,
+            371
+          ],
+          [
+            50,
+            372
+          ]
+        ],
+        "left_difference_px": 1,
+        "right_difference_px": 1,
+        "fill_threshold": 32
+      }
+    }
+  ],
+  "saved_reopened": true,
+  "course_project_restored_unchanged": true,
+  "automatic_apply_promoted": false,
+  "remaining": "Per-course native fit, actual subtitle visibility, and any source-natural speaker exception remain separate gates.",
+  "reference_row_unchanged": true,
+  "reference_width_px": 205,
+  "standalone": {
+    "frames": [
+      181440,
+      181600
+    ],
+    "clip_id": "sample-c63d8b441445",
+    "preview": {
+      "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/id-standalone.png",
+      "sha256": "e37cbe8291f697d9ff12681582c22da796fe172752da4d983558a76e752d32ed"
+    },
+    "badge_visible_boxes": [
+      [
+        1701,
+        985,
+        1906,
+        1017
+      ],
+      [
+        1701,
+        1023,
+        1906,
+        1043
+      ],
+      [
+        1701,
+        1050,
+        1906,
+        1070
+      ]
+    ]
+  },
+  "badge": {
+    "reference": "second original visible row",
+    "reference_row_unchanged": true,
+    "reference_box": [
+      1701,
+      1023,
+      1906,
+      1043
+    ],
+    "target_width_px": 205,
+    "before_native_bounds": [
+      [
+        1701,
+        980,
+        1890,
+        1011
+      ],
+      [
+        1700,
+        1022,
+        1907,
+        1045
+      ],
+      [
+        1702,
+        1050,
+        1918,
+        1073
+      ]
+    ],
+    "visible_boxes": [
+      [
+        1701,
+        985,
+        1906,
+        1017
+      ],
+      [
+        1701,
+        1023,
+        1906,
+        1043
+      ],
+      [
+        1701,
+        1050,
+        1906,
+        1070
+      ]
+    ],
+    "rows": [
+      {
+        "font": "Impact",
+        "style": "Regular",
+        "size": 0.027519120959715017,
+        "tracking": 1.1,
+        "h_justify": 0.0,
+        "word_spacing": 1.0,
+        "center_x": 0.8854791666666667,
+        "center_y": 0.07537037037037037
+      },
+      {
+        "font": "Calibri",
+        "style": "Regular",
+        "size": 0.015,
+        "tracking": 1.0,
+        "h_justify": 0.0,
+        "word_spacing": 1.0,
+        "center_x": 0.886,
+        "center_y": 0.046
+      },
+      {
+        "font": "Calibri",
+        "style": "Regular",
+        "size": 0.014376368363437326,
+        "tracking": 1.0,
+        "h_justify": 0.0,
+        "word_spacing": 1.0,
+        "center_x": 0.8849583333333333,
+        "center_y": 0.020925925925925928
+      }
+    ],
+    "second_text": "Terjemahan & lip sync",
+    "text": [
+      "Dengan   AI",
+      "Terjemahan & lip sync",
+      "Konten & adegan nyata"
+    ]
+  }
+}

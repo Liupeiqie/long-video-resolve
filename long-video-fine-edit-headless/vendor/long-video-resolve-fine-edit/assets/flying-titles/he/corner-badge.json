@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "locale": "he",
+  "version": "20261201-rc19-33-layout-body-font-shadow-v1",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fixed_per_language": true,
+  "rows": [
+    {
+      "text": "נוצר  ב־AI",
+      "font": "Heebo",
+      "style": "Bold",
+      "size": 0.03545379310344828,
+      "tracking": 1.075,
+      "center": [
+        0.8901041666666667,
+        0.07500000000000001
+      ]
+    },
+    {
+      "text": "תרגום וסנכרון שפתיים",
+      "font": "Heebo",
+      "style": "Regular",
+      "size": 0.019500000000000003,
+      "tracking": 1.015,
+      "center": [
+        0.8895833333333334,
+        0.045370370370370394
+      ]
+    },
+    {
+      "text": "התוכן והסצנות אמיתיים",
+      "font": "Heebo",
+      "style": "Regular",
+      "size": 0.019596059113300496,
+      "tracking": 1.0,
+      "center": [
+        0.8895833333333334,
+        0.02222222222222224
+      ]
+    }
+  ],
+  "approved_copy": {
+    "layout_lines": [
+      "נוצר  ב־AI",
+      "תרגום וסנכרון שפתיים",
+      "התוכן והסצנות אמיתיים"
+    ],
+    "approved_sha256": "8194ef548a61dac88b348e8ebc1d8e82ddf094cabb420cc8ae1b6cf525db58a6"
+  },
+  "native_row_bounds_px": [
+    [
+      1709,
+      983,
+      1904,
+      1011
+    ],
+    [
+      1709,
+      1024,
+      1904,
+      1042
+    ],
+    [
+      1709,
+      1049,
+      1904,
+      1067
+    ]
+  ],
+  "source": "embedded in the same verified 33 layout components"
+}

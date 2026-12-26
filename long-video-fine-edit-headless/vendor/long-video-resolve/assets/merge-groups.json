@@ -1,0 +1,15 @@
+{
+  "policy": "mongolian-reference-three-language-groups-v1",
+  "pilot_language": "mn",
+  "pilot_group": "pilot-mn",
+  "parallel_groups": [
+    {"id": "group-1", "languages": ["fr", "it", "de"]},
+    {"id": "group-2", "languages": ["uk", "he", "tr"]},
+    {"id": "group-3", "languages": ["id", "mg", "my", "ta"]}
+  ],
+  "dispatch": "one-real-agent-per-group",
+  "retry_scope": "failed-language-only",
+  "reference": "reviewed-source-cue-groups-not-copied-timecodes",
+  "pending_shared_padding_may_release_parallel_groups": true,
+  "completion": "every-requested-language-objectively-verified-ready"
+}

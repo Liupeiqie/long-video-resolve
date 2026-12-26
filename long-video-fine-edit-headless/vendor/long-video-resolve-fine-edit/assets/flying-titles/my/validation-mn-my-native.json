@@ -1,0 +1,258 @@
+{
+  "schema": 1,
+  "locale": "my",
+  "version": "my-two-line-speaker-native-preview-20261128-v2",
+  "status": "requested-components-native-verified",
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "cf04fed1ad339002a21ef19a8f5a3373dba9bc28e49b7497d36a52709a2438ae"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "37e25b1e32725955acb5c3ea9611675e63eab786ad3c344b601d6b04c29fbcaa"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "2b1800313abb88c1ea7543e75bf8354af4e7624104682b96c63908f0b4fdca64"
+    }
+  },
+  "rows": [
+    {
+      "locale": "my",
+      "kind": "target_course",
+      "frames": [
+        180000,
+        180160
+      ],
+      "clip_id": "sample-73abe1650b08",
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙缅两行与测试工程归档_20261128/native-preview/native-v1/my-target_course.png",
+        "sha256": "ccd364db315572c2f141bccca3a168e845559d79934000b1f47803a982b7dff6"
+      },
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙缅两行与测试工程归档_20261128/native-preview/native-v1/my-target_course-native.comp",
+        "sha256": "232ab14e789343fec05c45fc722d235620de5d4f5db070a38d302973252ede0b"
+      },
+      "output_connected": true,
+      "macro_edit_roundtrip": true,
+      "native_left_bounds": [
+        [
+          48,
+          743,
+          513,
+          787
+        ],
+        [
+          48,
+          799,
+          257,
+          839
+        ],
+        [
+          370,
+          811,
+          514,
+          832
+        ]
+      ],
+      "fit": null,
+      "styles": {
+        "topic": {
+          "font": "Myanmar Sangam MN",
+          "style": "Bold",
+          "size": 0.032,
+          "tracking": 1.0,
+          "word_spacing": 1.0,
+          "h_justify": 1.0,
+          "center_x": 0.025,
+          "center_y": 0.28955555555555557
+        },
+        "venue": {
+          "font": "Myanmar Sangam MN",
+          "style": "Regular",
+          "size": 0.02894230769230769,
+          "tracking": 1.0,
+          "word_spacing": 1.0,
+          "h_justify": 0.0,
+          "center_x": 0.025,
+          "center_y": 0.24
+        },
+        "date": {
+          "font": "PT Mono",
+          "style": "Regular",
+          "size": 0.0176,
+          "tracking": 1.0,
+          "word_spacing": 1.0,
+          "h_justify": 0.0,
+          "center_x": 0.268,
+          "center_y": 0.24
+        }
+      },
+      "pack_at_test": {
+        "path": "<LOCAL_WORKSPACE>/Documents/ChatGPT/多语种-Reslove 长视频工作流/long-video-resolve-rc19-work/long-video-resolve-fine-edit/assets/flying-titles/my/pack.json",
+        "sha256": "8d0ae8870c6df656068c363c94ad0bc5d4f16403bd423bd831743b4ece27b6a1"
+      },
+      "saved_reopened_preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙缅两行与测试工程归档_20261128/native-preview/native-v1/my-target_course-reopened.png",
+        "sha256": "ccd364db315572c2f141bccca3a168e845559d79934000b1f47803a982b7dff6"
+      }
+    },
+    {
+      "locale": "my",
+      "kind": "speaker",
+      "frames": [
+        180160,
+        180320
+      ],
+      "clip_id": "sample-f9c33b456541",
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙缅两行与测试工程归档_20261128/native-preview/native-v1/my-speaker.png",
+        "sha256": "2eb1e9e99eaa43fe222ffe52b5d59700ea113f85b0dba686f0c5be82cd6cc21e"
+      },
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙缅两行与测试工程归档_20261128/native-preview/native-v1/my-speaker-native.comp",
+        "sha256": "7de5d556cc6d3efcc8cc9e9207f14344e11aa7086512aa8929fcc6eb349bc49d"
+      },
+      "output_connected": true,
+      "macro_edit_roundtrip": true,
+      "native_left_bounds": [
+        [
+          48,
+          708,
+          398,
+          744
+        ],
+        [
+          48,
+          756,
+          256,
+          787
+        ]
+      ],
+      "fit": {
+        "policy": "native-left-rectangle-v3-cn-standard",
+        "kind": "speaker",
+        "before": [
+          [
+            48,
+            709,
+            398,
+            745
+          ],
+          [
+            48,
+            756,
+            256,
+            787
+          ]
+        ],
+        "rows": [
+          [
+            48,
+            708,
+            398,
+            744
+          ],
+          [
+            48,
+            756,
+            256,
+            787
+          ]
+        ],
+        "width_px": 350,
+        "styles": {
+          "target_name": {
+            "font": "Myanmar MN",
+            "style": "Regular",
+            "size": 0.022950034357514474,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.025520833333333336,
+            "center_y": 0.3277777777777778
+          },
+          "chinese_name": {
+            "font": "Microsoft YaHei",
+            "style": "Light",
+            "size": 0.02552,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.025520833333333336,
+            "center_y": 0.286
+          }
+        },
+        "wraps": {},
+        "bar": {
+          "center_x": 0.016666666666666666,
+          "center_y": 0.30787037037037035,
+          "height": 0.08055555555555556
+        }
+      },
+      "styles": {
+        "target_name": {
+          "font": "Myanmar MN",
+          "style": "Regular",
+          "size": 0.022950034357514474,
+          "tracking": 1.0,
+          "word_spacing": 1.0,
+          "h_justify": 0.0,
+          "center_x": 0.025520833333333336,
+          "center_y": 0.3277777777777778
+        },
+        "chinese_name": {
+          "font": "Microsoft YaHei",
+          "style": "Light",
+          "size": 0.02552,
+          "tracking": 1.0,
+          "word_spacing": 1.0,
+          "h_justify": 0.0,
+          "center_x": 0.025520833333333336,
+          "center_y": 0.286
+        }
+      },
+      "pack_at_test": {
+        "path": "<LOCAL_WORKSPACE>/Documents/ChatGPT/多语种-Reslove 长视频工作流/long-video-resolve-rc19-work/long-video-resolve-fine-edit/assets/flying-titles/my/pack.json",
+        "sha256": "8d0ae8870c6df656068c363c94ad0bc5d4f16403bd423bd831743b4ece27b6a1"
+      },
+      "visible_edges": {
+        "visible_fill_x": [
+          [
+            49,
+            397
+          ],
+          [
+            50,
+            255
+          ]
+        ],
+        "left_difference_px": 1,
+        "right_difference_px": 142,
+        "fill_threshold": 32
+      },
+      "saved_reopened_preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_蒙缅两行与测试工程归档_20261128/native-preview/native-v1/my-speaker-reopened.png",
+        "sha256": "2eb1e9e99eaa43fe222ffe52b5d59700ea113f85b0dba686f0c5be82cd6cc21e"
+      }
+    }
+  ],
+  "saved_reopened": true,
+  "native_resolve": [
+    21,
+    2,
+    0,
+    6,
+    ""
+  ],
+  "raster": [
+    1920,
+    1080
+  ],
+  "fps": 50,
+  "fixed_badges_unchanged": true,
+  "speaker_total_lines": 2,
+  "automatic_apply_promoted": false,
+  "remaining": "User layout approval, actual course text fit and subtitle same-frame validation remain separate."
+}

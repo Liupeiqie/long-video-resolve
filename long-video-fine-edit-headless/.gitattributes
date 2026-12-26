@@ -1,0 +1,15 @@
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+agents/openai.yaml text eol=lf
+*.setting -text
+*.drt -text
+requirements.txt text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+vendor/long-video-resolve-fine-edit/references/红蓝绿标规则.md -text
+vendor/long-video-resolve-fine-edit/assets/fonts/payload/** -text
+vendor/long-video-resolve-fine-edit/assets/fonts/licenses/** -text
+assets/static-titles/**/*.png -text
+assets/core/* -text
+scripts/raster.cjs text eol=lf

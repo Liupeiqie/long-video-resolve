@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "locale": "mg",
+  "version": "mg-rectangle-badge-20261128-v1",
+  "status": "adopted-native-badge-rectangle-tested",
+  "scope": "target-language badge only; existing whole-pack application status unchanged",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fps": 50,
+  "native_resolve": [
+    21,
+    2,
+    0,
+    6,
+    ""
+  ],
+  "saved_reopened": true,
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "13cad318cfb103e58738507be3601392fd4ade9e51a0592424c1b45f7946b3c7"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "42d707d05116c1ae7ba6ec96d134cd20baad9724ab324282f91a6d1c6ba78546"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "4805f1af0db04fb7cf9961fdfd522937c2e05cfd97b07f3e6a1808cc5f8c3029"
+    }
+  },
+  "corner_badges": {
+    "chinese": {
+      "spec": "chinese-corner-badge.json",
+      "spec_sha256": "01fa6de3ec759ee0fe55905159c2108e30dd75dcb4c57290c9354a35cda193e6",
+      "template": "05-chinese-corner-badge.setting",
+      "template_sha256": "4e6f8979e8da45247a66f4a9641ce8fcc5c4157ccaf3b143d06efc8e7457e09b",
+      "macro": "CornerBadgeZH",
+      "embedded_in": [
+        "chinese_course"
+      ]
+    },
+    "target": {
+      "spec": "corner-badge.json",
+      "spec_sha256": "d8980a1d0ce0998151dc63e83ddb3b23ce73f31f8d815537fcb39635b1e8b78b",
+      "template": "04-corner-badge.setting",
+      "template_sha256": "9a8ff0e1a25d05dd61db3b8888b1ad32c2cb3d90d1bfa475d785430210896535",
+      "macro": "CornerBadgeMG",
+      "embedded_in": [
+        "target_course",
+        "speaker"
+      ]
+    }
+  },
+  "visible_row_boxes": [
+    [
+      1412,
+      984,
+      1663,
+      1001
+    ],
+    [
+      1412,
+      1006,
+      1663,
+      1039
+    ],
+    [
+      1412,
+      1044,
+      1663,
+      1064
+    ]
+  ],
+  "width_px": 251,
+  "left_edge_spread_px": 0,
+  "right_edge_spread_px": 0,
+  "visible_gaps_px": [
+    5,
+    5
+  ],
+  "reference_row_unchanged": true,
+  "original_bottom_unchanged": true,
+  "text_fonts_weights_unchanged": true,
+  "outside_badge_pixels_unchanged": true,
+  "components": [
+    {
+      "kind": "target_course",
+      "clip_id": "sample-43395a476f18",
+      "frames": [
+        180160,
+        180320
+      ],
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_马语角标矩形_20261128/native-v1/mg-target_course.png",
+        "sha256": "ddc61e0b0ab87e4ac2edeb553a2e6a8b1e520f8b62dc16ee3b6b537fbe48b0c6"
+      },
+      "visible_boxes": [
+        [
+          1412,
+          984,
+          1663,
+          1001
+        ],
+        [
+          1412,
+          1006,
+          1663,
+          1039
+        ],
+        [
+          1412,
+          1044,
+          1663,
+          1064
+        ]
+      ],
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_马语角标矩形_20261128/native-v1/mg-target_course-native.comp",
+        "sha256": "09ec2ba3c79eb931a75e01261d6f75b6be03bf405c38f8a65943005f9193cf47"
+      },
+      "outside_badge_pixels_unchanged": true,
+      "reopened_preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_马语角标矩形_20261128/native-v1/mg-target_course-reopened.png",
+        "sha256": "ddc61e0b0ab87e4ac2edeb553a2e6a8b1e520f8b62dc16ee3b6b537fbe48b0c6"
+      }
+    },
+    {
+      "kind": "speaker",
+      "clip_id": "sample-d277741bb9fd",
+      "frames": [
+        180320,
+        180480
+      ],
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_马语角标矩形_20261128/native-v1/mg-speaker.png",
+        "sha256": "7d505271a01b3d446c4c2ef892f8ce81e105362fa05b0a0a8ea65820e3f1f0ce"
+      },
+      "visible_boxes": [
+        [
+          1412,
+          984,
+          1663,
+          1001
+        ],
+        [
+          1412,
+          1006,
+          1663,
+          1039
+        ],
+        [
+          1412,
+          1044,
+          1663,
+          1064
+        ]
+      ],
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_马语角标矩形_20261128/native-v1/mg-speaker-native.comp",
+        "sha256": "dcbefbbdb38ecfb8c8738966064c11d24c439fdb82eecc41713f7631c4294713"
+      },
+      "outside_badge_pixels_unchanged": true,
+      "reopened_preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_马语角标矩形_20261128/native-v1/mg-speaker-reopened.png",
+        "sha256": "7d505271a01b3d446c4c2ef892f8ce81e105362fa05b0a0a8ea65820e3f1f0ce"
+      }
+    },
+    {
+      "kind": "standalone",
+      "clip_id": "sample-f9d93e865638",
+      "frames": [
+        180480,
+        180640
+      ],
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_马语角标矩形_20261128/native-v1/mg-standalone.png",
+        "sha256": "80516a990ea5b31754cf764ef46f301e264c61a3192dae83131c87da553f47e0"
+      },
+      "visible_boxes": [
+        [
+          1412,
+          984,
+          1663,
+          1001
+        ],
+        [
+          1412,
+          1006,
+          1663,
+          1039
+        ],
+        [
+          1412,
+          1044,
+          1663,
+          1064
+        ]
+      ],
+      "native_comp": null,
+      "outside_badge_pixels_unchanged": false,
+      "reopened_preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_马语角标矩形_20261128/native-v1/mg-standalone-reopened.png",
+        "sha256": "80516a990ea5b31754cf764ef46f301e264c61a3192dae83131c87da553f47e0"
+      }
+    }
+  ],
+  "source_native_receipt": "<LOCAL_WORKSPACE>/RC19_马语角标矩形_20261128/native-validation.json",
+  "source_native_sha256": "8b062da3bda2612f2d25ed54910dc387ece59ffca0a6e61d86a52a0cc93a24fb",
+  "prior_evidence": "validation.json",
+  "automatic_apply_status_promoted": false,
+  "formal_course_modified": false,
+  "correction_id": "2026-11-28-16",
+  "user_layout_adopted": true
+}

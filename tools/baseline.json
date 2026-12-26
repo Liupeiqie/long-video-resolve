@@ -1,0 +1,981 @@
+[
+  {
+    "job": {
+      "locale": "fr",
+      "category": "lecture",
+      "target": {
+        "title": "Le sens du bonheur",
+        "venue": "Paris",
+        "date": "2014.11.12"
+      },
+      "chinese": {
+        "title": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Enseigné par Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Le sens du bonheur",
+        "venue": "Paris",
+        "date": "2014.11.12"
+      },
+      "chinese_course": {
+        "topic": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "expected": {
+      "target_course": "c41c41f5b58a206c5512469be7ef5ae30d84d262f9147eb994466184c969d5d6",
+      "speaker": "0c81cc9b190622688f0f4cb7159ac6435b968740d411225df0563f126c498d07",
+      "chinese_course": "a0f6f88775218dff418788bb0b5943031035568a773095a6f675026c1e8dde31"
+    }
+  },
+  {
+    "job": {
+      "locale": "fr",
+      "category": "qa",
+      "target": {
+        "title": "Questions",
+        "venue": "Université de Paris",
+        "date": "2014.11.10"
+      },
+      "chinese": {
+        "venue": "耶鲁大学",
+        "date": "2014/11/10"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Enseigné par Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Université de Paris",
+        "venue": "Questions",
+        "date": "2014.11.10"
+      },
+      "chinese_course": {
+        "topic": "耶鲁大学",
+        "venue": "现场互动",
+        "date": "2014/11/10"
+      }
+    },
+    "expected": {
+      "target_course": "2109a1621da425f641cd9c780aca73b9da923b3caba80ac9c50f76662fa9a9ef",
+      "speaker": "0c81cc9b190622688f0f4cb7159ac6435b968740d411225df0563f126c498d07",
+      "chinese_course": "5ad689d24a93bbdc0d61832d5f5ceb59d8ef4fc302cde84d68db4eccda93ea95"
+    }
+  },
+  {
+    "job": {
+      "locale": "fr",
+      "category": "course"
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Enseigné par Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      }
+    },
+    "expected": {
+      "target_course": "039418cc9c26fbd7cfb5065cf1581fbfa22b5a94f573ac1e0925d40bb63c1afc",
+      "speaker": "f1648936ae65b188200971d3e3368e52c80ef365e40e39671a4a4a8fb190b0f5"
+    }
+  },
+  {
+    "job": {
+      "locale": "mn",
+      "category": "lecture",
+      "target": {
+        "title": "Аз жаргалын утга учир",
+        "venue": "Улаанбаатар",
+        "date": "2014.11.12"
+      },
+      "chinese": {
+        "title": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Хэнпо Содаргье ном айлдав",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Аз жаргалын утга учир",
+        "venue": "Улаанбаатар",
+        "date": "2014.11.12"
+      },
+      "chinese_course": {
+        "topic": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "expected": {
+      "target_course": "1df4bf29eb2645e480be3cc2e8454c23adcd7e236e2dffed08ed2513093a11c5",
+      "speaker": "5972928a9fa8586db6d49b096f793e766b7e1e87b78e1b0160279719cfec0fb5",
+      "chinese_course": "a0f6f88775218dff418788bb0b5943031035568a773095a6f675026c1e8dde31"
+    }
+  },
+  {
+    "job": {
+      "locale": "mn",
+      "category": "qa",
+      "target": {
+        "title": "Асуулт",
+        "venue": "Йелийн их сургууль",
+        "date": "2014.11.10"
+      },
+      "chinese": {
+        "venue": "耶鲁大学",
+        "date": "2014/11/10"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Хэнпо Содаргье ном айлдав",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Йелийн их сургууль",
+        "venue": "Асуулт",
+        "date": "2014.11.10"
+      },
+      "chinese_course": {
+        "topic": "耶鲁大学",
+        "venue": "现场互动",
+        "date": "2014/11/10"
+      }
+    },
+    "expected": {
+      "target_course": "3f8c8e814d56c8105afac2bd28c5d90ac5889cb9e661918d83fc3724e895e2fd",
+      "speaker": "5972928a9fa8586db6d49b096f793e766b7e1e87b78e1b0160279719cfec0fb5",
+      "chinese_course": "5ad689d24a93bbdc0d61832d5f5ceb59d8ef4fc302cde84d68db4eccda93ea95"
+    }
+  },
+  {
+    "job": {
+      "locale": "mn",
+      "category": "course"
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Хэнпо Содаргье ном айлдав",
+        "chinese_name": "索达吉堪布宣讲"
+      }
+    },
+    "expected": {
+      "target_course": "e0355867716e4780353273def297f14862847dcae588fb0418182e048144c4df",
+      "speaker": "dd07602a33704188bcd695646a5f145cbd42bb077c7d64f0f647c3f6ed90672a"
+    }
+  },
+  {
+    "job": {
+      "locale": "uk",
+      "category": "lecture",
+      "target": {
+        "title": "Справжнє щастя",
+        "venue": "Київ",
+        "date": "2014.11.12"
+      },
+      "chinese": {
+        "title": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Навчає Кхенпо Содарг'є",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Справжнє щастя",
+        "venue": "Київ",
+        "date": "2014.11.12"
+      },
+      "chinese_course": {
+        "topic": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "expected": {
+      "target_course": "ad8edd4eb44a91394762672338aa7c9a2c7f9a6af0fc7585633edc34630aec55",
+      "speaker": "68f43cb4c6ccf90b6b7fd30b60887f2d2b36f81a5b141c25faec1fccdadcb9e9",
+      "chinese_course": "a0f6f88775218dff418788bb0b5943031035568a773095a6f675026c1e8dde31"
+    }
+  },
+  {
+    "job": {
+      "locale": "uk",
+      "category": "qa",
+      "target": {
+        "title": "Запитання",
+        "venue": "Київський університет",
+        "date": "2014.11.10"
+      },
+      "chinese": {
+        "venue": "耶鲁大学",
+        "date": "2014/11/10"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Навчає Кхенпо Содарг'є",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Київський університет",
+        "venue": "Запитання",
+        "date": "2014.11.10"
+      },
+      "chinese_course": {
+        "topic": "耶鲁大学",
+        "venue": "现场互动",
+        "date": "2014/11/10"
+      }
+    },
+    "expected": {
+      "target_course": "8e5b5695875975fe226f11db7eb5653feff790de5a4f83f94e0bff3fea8cd360",
+      "speaker": "68f43cb4c6ccf90b6b7fd30b60887f2d2b36f81a5b141c25faec1fccdadcb9e9",
+      "chinese_course": "5ad689d24a93bbdc0d61832d5f5ceb59d8ef4fc302cde84d68db4eccda93ea95"
+    }
+  },
+  {
+    "job": {
+      "locale": "uk",
+      "category": "course"
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Навчає Кхенпо Содарг'є",
+        "chinese_name": "索达吉堪布宣讲"
+      }
+    },
+    "expected": {
+      "target_course": "a972ded927e60b14b5dc6357027b4eae73972f819486b2452e5cca46ae2a0415",
+      "speaker": "2b36b1ed38bb723a4383c873de622f296abbb5aa4e3dd84ee801bf9362fb50cd"
+    }
+  },
+  {
+    "job": {
+      "locale": "de",
+      "category": "lecture",
+      "target": {
+        "title": "Das wahre Glück",
+        "venue": "Berlin",
+        "date": "2014.11.12"
+      },
+      "chinese": {
+        "title": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Vortrag von Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Das wahre Glück",
+        "venue": "Berlin",
+        "date": "2014.11.12"
+      },
+      "chinese_course": {
+        "topic": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "expected": {
+      "target_course": "48d615a9d45b5d8942af7a7fe45446de66205cc4207328eb21ef0747ecb14d9a",
+      "speaker": "ef8cfeb0b93a265bbbfc4f45cb8292a453b8724f0fc707688b4371ddafd30553",
+      "chinese_course": "a0f6f88775218dff418788bb0b5943031035568a773095a6f675026c1e8dde31"
+    }
+  },
+  {
+    "job": {
+      "locale": "de",
+      "category": "qa",
+      "target": {
+        "title": "Fragen",
+        "venue": "Universität Berlin",
+        "date": "2014.11.10"
+      },
+      "chinese": {
+        "venue": "耶鲁大学",
+        "date": "2014/11/10"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Vortrag von Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Universität Berlin",
+        "venue": "Fragen",
+        "date": "2014.11.10"
+      },
+      "chinese_course": {
+        "topic": "耶鲁大学",
+        "venue": "现场互动",
+        "date": "2014/11/10"
+      }
+    },
+    "expected": {
+      "target_course": "48741db23640cf69c82c4dea69ddc1b01688643352eb07f9ebbcfe2f994194ad",
+      "speaker": "ef8cfeb0b93a265bbbfc4f45cb8292a453b8724f0fc707688b4371ddafd30553",
+      "chinese_course": "5ad689d24a93bbdc0d61832d5f5ceb59d8ef4fc302cde84d68db4eccda93ea95"
+    }
+  },
+  {
+    "job": {
+      "locale": "de",
+      "category": "course"
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Vortrag von Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      }
+    },
+    "expected": {
+      "target_course": "140c5b85983f8a7893048e3ea9faf9551687626439b733ca6fb4c2953048e7ba",
+      "speaker": "2813af7a78062d29f168f9fbfacbb921dc33235c5e4fb0d02acd3e1b840680b3"
+    }
+  },
+  {
+    "job": {
+      "locale": "it",
+      "category": "lecture",
+      "target": {
+        "title": "La vera felicità",
+        "venue": "Roma",
+        "date": "2014.11.12"
+      },
+      "chinese": {
+        "title": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Lezione di Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "La vera felicità",
+        "venue": "Roma",
+        "date": "2014.11.12"
+      },
+      "chinese_course": {
+        "topic": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "expected": {
+      "target_course": "0b4c5aecbd90abd8bc447952cafa83a9cc55e737438952af5c1623e68f872329",
+      "speaker": "dec8449cc39b07cc096f93a0fe453de009edaf6321ddc3486cadb2130798012c",
+      "chinese_course": "a0f6f88775218dff418788bb0b5943031035568a773095a6f675026c1e8dde31"
+    }
+  },
+  {
+    "job": {
+      "locale": "it",
+      "category": "qa",
+      "target": {
+        "title": "Domande",
+        "venue": "Università di Roma",
+        "date": "2014.11.10"
+      },
+      "chinese": {
+        "venue": "耶鲁大学",
+        "date": "2014/11/10"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Lezione di Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Università di Roma",
+        "venue": "Domande",
+        "date": "2014.11.10"
+      },
+      "chinese_course": {
+        "topic": "耶鲁大学",
+        "venue": "现场互动",
+        "date": "2014/11/10"
+      }
+    },
+    "expected": {
+      "target_course": "eac25d5c28a3b624db16f9f8dd54dc6fb67f81efe9b119091043061ce65a06c8",
+      "speaker": "dec8449cc39b07cc096f93a0fe453de009edaf6321ddc3486cadb2130798012c",
+      "chinese_course": "5ad689d24a93bbdc0d61832d5f5ceb59d8ef4fc302cde84d68db4eccda93ea95"
+    }
+  },
+  {
+    "job": {
+      "locale": "it",
+      "category": "course"
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Lezione di Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      }
+    },
+    "expected": {
+      "target_course": "e4299a6269b76b480547e19ef99a8dcbb3e02ce49e74446a69bbf09b00b7cd32",
+      "speaker": "d7d03298bcb66c1a45ff6b976b0aa5309ba41fdb7b01bb8932701d6ddb5254b6"
+    }
+  },
+  {
+    "job": {
+      "locale": "id",
+      "category": "lecture",
+      "target": {
+        "title": "Makna kebahagiaan",
+        "venue": "Jakarta",
+        "date": "2014.11.12"
+      },
+      "chinese": {
+        "title": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Ceramah oleh Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Makna kebahagiaan",
+        "venue": "Jakarta",
+        "date": "2014.11.12"
+      },
+      "chinese_course": {
+        "topic": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "expected": {
+      "target_course": "9d1919cd06f7a0ce35edf053c3a250fecc8c50e46f4fcaa4c7a11b3ec422d41a",
+      "speaker": "fd24b8fcb0b4f114320519664bd536a02880bcfcaf5f4468d77146dff55690ed",
+      "chinese_course": "a0f6f88775218dff418788bb0b5943031035568a773095a6f675026c1e8dde31"
+    }
+  },
+  {
+    "job": {
+      "locale": "id",
+      "category": "qa",
+      "target": {
+        "title": "Tanya jawab",
+        "venue": "Universitas Indonesia",
+        "date": "2014.11.10"
+      },
+      "chinese": {
+        "venue": "耶鲁大学",
+        "date": "2014/11/10"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Ceramah oleh Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Universitas Indonesia",
+        "venue": "Tanya jawab",
+        "date": "2014.11.10"
+      },
+      "chinese_course": {
+        "topic": "耶鲁大学",
+        "venue": "现场互动",
+        "date": "2014/11/10"
+      }
+    },
+    "expected": {
+      "target_course": "a155bfefcbd6029db0c24a186ca4622e79bed586575b39be319ecc26a4bb0ca3",
+      "speaker": "fd24b8fcb0b4f114320519664bd536a02880bcfcaf5f4468d77146dff55690ed",
+      "chinese_course": "5ad689d24a93bbdc0d61832d5f5ceb59d8ef4fc302cde84d68db4eccda93ea95"
+    }
+  },
+  {
+    "job": {
+      "locale": "id",
+      "category": "course"
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Ceramah oleh Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      }
+    },
+    "expected": {
+      "target_course": "a5f9e6dbbf1d35cb17d386459207b850660822b10eb4a67e8d9c84c8f600bfc1",
+      "speaker": "c14d99806bccdadc0c9a99ca53d54a8d39e602aa51b537a53aa9aab50e22a28f"
+    }
+  },
+  {
+    "job": {
+      "locale": "tr",
+      "category": "lecture",
+      "target": {
+        "title": "Gerçek mutluluk",
+        "venue": "Ankara",
+        "date": "2014.11.12"
+      },
+      "chinese": {
+        "title": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Khenpo Sodargye anlatıyor",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Gerçek mutluluk",
+        "venue": "Ankara",
+        "date": "2014.11.12"
+      },
+      "chinese_course": {
+        "topic": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "expected": {
+      "target_course": "a19182510e0005a49152b273ac861d0da51421aefd4bfb2a8b41708965d9fae6",
+      "speaker": "1cdfd737127dd0f22bde51607683781141887f928ba5b321c17956804bb41760",
+      "chinese_course": "a0f6f88775218dff418788bb0b5943031035568a773095a6f675026c1e8dde31"
+    }
+  },
+  {
+    "job": {
+      "locale": "tr",
+      "category": "qa",
+      "target": {
+        "title": "Sorular",
+        "venue": "Ankara Üniversitesi",
+        "date": "2014.11.10"
+      },
+      "chinese": {
+        "venue": "耶鲁大学",
+        "date": "2014/11/10"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Khenpo Sodargye anlatıyor",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Ankara Üniversitesi",
+        "venue": "Sorular",
+        "date": "2014.11.10"
+      },
+      "chinese_course": {
+        "topic": "耶鲁大学",
+        "venue": "现场互动",
+        "date": "2014/11/10"
+      }
+    },
+    "expected": {
+      "target_course": "3e85d9f372c036a137da3d8bbc5408d16d4f34d9fd589b0f31e73c844528cb61",
+      "speaker": "1cdfd737127dd0f22bde51607683781141887f928ba5b321c17956804bb41760",
+      "chinese_course": "5ad689d24a93bbdc0d61832d5f5ceb59d8ef4fc302cde84d68db4eccda93ea95"
+    }
+  },
+  {
+    "job": {
+      "locale": "tr",
+      "category": "course"
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Khenpo Sodargye anlatıyor",
+        "chinese_name": "索达吉堪布宣讲"
+      }
+    },
+    "expected": {
+      "target_course": "035f05515fafe4e5e7d076da1d4ad80c75db7fe99cc23adda417992a5fe99d71",
+      "speaker": "35a271ebd34c0063f62eedbaf430a14c038a800d25c1df32965fa1e75e1ee68d"
+    }
+  },
+  {
+    "job": {
+      "locale": "mg",
+      "category": "lecture",
+      "target": {
+        "title": "Ny tena fahasambarana",
+        "venue": "Tana",
+        "date": "2014.11.12"
+      },
+      "chinese": {
+        "title": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Fampianaran’i Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Ny tena fahasambarana",
+        "venue": "Tana",
+        "date": "2014.11.12"
+      },
+      "chinese_course": {
+        "topic": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "expected": {
+      "target_course": "b615203561b5f061d7ea884949b07c11c35862254e98c33bc5abbeba6cd083d7",
+      "speaker": "097ca74f1afb61b011037767cbb8da250af1e20541782fc32748c5041b854f83",
+      "chinese_course": "a0f6f88775218dff418788bb0b5943031035568a773095a6f675026c1e8dde31"
+    }
+  },
+  {
+    "job": {
+      "locale": "mg",
+      "category": "qa",
+      "target": {
+        "title": "Fanontaniana",
+        "venue": "Oniversiten’i Tana",
+        "date": "2014.11.10"
+      },
+      "chinese": {
+        "venue": "耶鲁大学",
+        "date": "2014/11/10"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Fampianaran’i Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "Oniversiten’i Tana",
+        "venue": "Fanontaniana",
+        "date": "2014.11.10"
+      },
+      "chinese_course": {
+        "topic": "耶鲁大学",
+        "venue": "现场互动",
+        "date": "2014/11/10"
+      }
+    },
+    "expected": {
+      "target_course": "2dd835b2cf0571f747f3d239c47dab89928896ffca5aee53b779522007acc7f0",
+      "speaker": "097ca74f1afb61b011037767cbb8da250af1e20541782fc32748c5041b854f83",
+      "chinese_course": "5ad689d24a93bbdc0d61832d5f5ceb59d8ef4fc302cde84d68db4eccda93ea95"
+    }
+  },
+  {
+    "job": {
+      "locale": "mg",
+      "category": "course"
+    },
+    "text": {
+      "speaker": {
+        "target_name": "Fampianaran’i Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      }
+    },
+    "expected": {
+      "target_course": "2a580da90804c4e3db418c778bb85af83302b964ae1b9d915e9ba9c9d64151f1",
+      "speaker": "22d84ce5693812ffbb8c22f8ac64c291f95fb0f8bb29ba759b30963e6c28d537"
+    }
+  },
+  {
+    "job": {
+      "locale": "he",
+      "category": "lecture",
+      "target": {
+        "title": "מהו אושר אמיתי",
+        "venue": "חיפה",
+        "date": "2014.11.12"
+      },
+      "chinese": {
+        "title": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "שיעור מפי קנפו סודרגייה",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "מהו אושר אמיתי",
+        "venue": "חיפה",
+        "date": "2014.11.12"
+      },
+      "chinese_course": {
+        "topic": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "expected": {
+      "target_course": "aa3eeb523626526f70e413cd3fc5b53b4687fa38ee0d3394361b51861cbc80dd",
+      "speaker": "ca255794e10f5225af057afeed93734db090cf76cb788aac32b3120162794a56",
+      "chinese_course": "a0f6f88775218dff418788bb0b5943031035568a773095a6f675026c1e8dde31"
+    }
+  },
+  {
+    "job": {
+      "locale": "he",
+      "category": "qa",
+      "target": {
+        "title": "שאלות",
+        "venue": "אוניברסיטת חיפה",
+        "date": "2014.11.10"
+      },
+      "chinese": {
+        "venue": "耶鲁大学",
+        "date": "2014/11/10"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "שיעור מפי קנפו סודרגייה",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "אוניברסיטת חיפה",
+        "venue": "שאלות",
+        "date": "2014.11.10"
+      },
+      "chinese_course": {
+        "topic": "耶鲁大学",
+        "venue": "现场互动",
+        "date": "2014/11/10"
+      }
+    },
+    "expected": {
+      "target_course": "eea3524f639fb64da80d2d7e3d1d9944ee684d7e427527e92b0294004e5c1227",
+      "speaker": "ca255794e10f5225af057afeed93734db090cf76cb788aac32b3120162794a56",
+      "chinese_course": "5ad689d24a93bbdc0d61832d5f5ceb59d8ef4fc302cde84d68db4eccda93ea95"
+    }
+  },
+  {
+    "job": {
+      "locale": "he",
+      "category": "course"
+    },
+    "text": {
+      "speaker": {
+        "target_name": "שיעור מפי קנפו סודרגייה",
+        "chinese_name": "索达吉堪布宣讲"
+      }
+    },
+    "expected": {
+      "target_course": "771016d55eec1d2dba85e29bd314036fa31fa40c995750351d3c7824ec0c5d51",
+      "speaker": "38074b7468beaef25ead153326bc55f45520813c4e519a49fb6ea4533e62b505"
+    }
+  },
+  {
+    "job": {
+      "locale": "ta",
+      "category": "lecture",
+      "target": {
+        "title": "உண்மையான மகிழ்ச்சி",
+        "venue": "சென்னை",
+        "date": "2014.11.12"
+      },
+      "chinese": {
+        "title": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "கென்போ சோடார்க்யேயின் போதனை",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "உண்மையான மகிழ்ச்சி",
+        "venue": "சென்னை",
+        "date": "2014.11.12"
+      },
+      "chinese_course": {
+        "topic": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "expected": {
+      "target_course": "c984549a2775e3af91e6f07c7b08682c63001972394f44f48937074a1828ec84",
+      "speaker": "412aafb81a4151f602237e237e4b3a2061f64ec522a4be3574bc8a9b5aefdffd",
+      "chinese_course": "a0f6f88775218dff418788bb0b5943031035568a773095a6f675026c1e8dde31"
+    }
+  },
+  {
+    "job": {
+      "locale": "ta",
+      "category": "qa",
+      "target": {
+        "title": "கேள்விகள்",
+        "venue": "சென்னை பல்கலைக்கழகம்",
+        "date": "2014.11.10"
+      },
+      "chinese": {
+        "venue": "耶鲁大学",
+        "date": "2014/11/10"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "கென்போ சோடார்க்யேயின் போதனை",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "சென்னை பல்கலைக்கழகம்",
+        "venue": "கேள்விகள்",
+        "date": "2014.11.10"
+      },
+      "chinese_course": {
+        "topic": "耶鲁大学",
+        "venue": "现场互动",
+        "date": "2014/11/10"
+      }
+    },
+    "expected": {
+      "target_course": "7b3307ff7a9318dd44b40af6d1bc4e24dcbac98c1f975bf199393de9f56eb471",
+      "speaker": "412aafb81a4151f602237e237e4b3a2061f64ec522a4be3574bc8a9b5aefdffd",
+      "chinese_course": "5ad689d24a93bbdc0d61832d5f5ceb59d8ef4fc302cde84d68db4eccda93ea95"
+    }
+  },
+  {
+    "job": {
+      "locale": "ta",
+      "category": "course"
+    },
+    "text": {
+      "speaker": {
+        "target_name": "கென்போ சோடார்க்யேயின் போதனை",
+        "chinese_name": "索达吉堪布宣讲"
+      }
+    },
+    "expected": {
+      "target_course": "85bd18427098e0c28c2b0ed3034368e0fe6d8203a8130ae4910e5879a2da3ebb",
+      "speaker": "67a39891717d656030ceedf36e73b30fd564cc1191eb016aeb3257db71329de3"
+    }
+  },
+  {
+    "job": {
+      "locale": "my",
+      "category": "lecture",
+      "target": {
+        "title": "ပျော်ရွှင်ခြင်း၏ အဓိပ္ပာယ်",
+        "venue": "ရန်ကုန်",
+        "date": "2014.11.12"
+      },
+      "chinese": {
+        "title": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "ခင်ပို ဆိုဒါဂျီ၏ တရားဟောကြားချက်",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "ပျော်ရွှင်ခြင်း၏ အဓိပ္ပာယ်",
+        "venue": "ရန်ကုန်",
+        "date": "2014.11.12"
+      },
+      "chinese_course": {
+        "topic": "如何理解幸福的意义",
+        "venue": "巴黎",
+        "date": "2014/11/12"
+      }
+    },
+    "expected": {
+      "target_course": "cdfa1014d8bf40de09d6cd45a6048558dd0676f51013c3bb9cb8bfb8c731e338",
+      "speaker": "35fd775d9682c3270c13a6474ab366e0175329590c8a9f4149498562f48384b5",
+      "chinese_course": "a0f6f88775218dff418788bb0b5943031035568a773095a6f675026c1e8dde31"
+    }
+  },
+  {
+    "job": {
+      "locale": "my",
+      "category": "qa",
+      "target": {
+        "title": "မေးခွန်း",
+        "venue": "ရန်ကုန်တက္ကသိုလ်",
+        "date": "2014.11.10"
+      },
+      "chinese": {
+        "venue": "耶鲁大学",
+        "date": "2014/11/10"
+      }
+    },
+    "text": {
+      "speaker": {
+        "target_name": "ခင်ပို ဆိုဒါဂျီ၏ တရားဟောကြားချက်",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "target_course": {
+        "topic": "ရန်ကုန်တက္ကသိုလ်",
+        "venue": "မေးခွန်း",
+        "date": "2014.11.10"
+      },
+      "chinese_course": {
+        "topic": "耶鲁大学",
+        "venue": "现场互动",
+        "date": "2014/11/10"
+      }
+    },
+    "expected": {
+      "target_course": "8cfa55b0fcb970dc5ac3bf891a2fdaf8d0bfe9c8ecc1cabd7d8cf14d345d08f8",
+      "speaker": "35fd775d9682c3270c13a6474ab366e0175329590c8a9f4149498562f48384b5",
+      "chinese_course": "5ad689d24a93bbdc0d61832d5f5ceb59d8ef4fc302cde84d68db4eccda93ea95"
+    }
+  },
+  {
+    "job": {
+      "locale": "my",
+      "category": "course"
+    },
+    "text": {
+      "speaker": {
+        "target_name": "ခင်ပို ဆိုဒါဂျီ၏ တရားဟောကြားချက်",
+        "chinese_name": "索达吉堪布宣讲"
+      }
+    },
+    "expected": {
+      "target_course": "692e8111a87bb75360fc3c61c510044ce8b61dc3515688cc3c49cc017dbac873",
+      "speaker": "8f022adbd3eb8f25995a13d14ef3665b8f0a5f4a536fa4dbfbbf4bef799da6c1"
+    }
+  }
+]

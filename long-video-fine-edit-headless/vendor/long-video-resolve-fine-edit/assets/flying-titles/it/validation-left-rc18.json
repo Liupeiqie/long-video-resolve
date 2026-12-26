@@ -1,0 +1,129 @@
+{
+  "policy": "native-left-rectangle-v1",
+  "version": "it-user-source-20261126-v1-left-rc18",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fps": 50,
+  "native_resolve": [
+    21,
+    2,
+    0,
+    6
+  ],
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "404a78405740416b57fee35210c4a903a2685185709f9f16e56ab045f98b7026"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "f3e5d3c7f407e7224da530d904def2bcd94a126c45db5acd83c5d947aaef7be1"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "a8cb7e57811e14d993e67efa9c0611cf983d48ed2452d35cbf71ccf459a8550c"
+    }
+  },
+  "status": "reference-layout-native-tested",
+  "reference_text_only": true,
+  "measurements": {
+    "target_course": {
+      "native_bounds": [
+        [
+          48,
+          699,
+          475,
+          743
+        ],
+        [
+          48,
+          755,
+          475,
+          779
+        ]
+      ],
+      "visible_fill_x": [
+        [
+          49,
+          474
+        ],
+        [
+          49,
+          474
+        ]
+      ],
+      "left_difference_px": 0,
+      "right_difference_px": 0,
+      "glyph_fill_threshold": 32,
+      "saved_reopened": true,
+      "preview": "it-target_course.png"
+    },
+    "speaker": {
+      "native_bounds": [
+        [
+          48,
+          749,
+          247,
+          773
+        ],
+        [
+          48,
+          783,
+          245,
+          832
+        ]
+      ],
+      "visible_fill_x": [
+        [
+          49,
+          246
+        ],
+        [
+          49,
+          244
+        ]
+      ],
+      "left_difference_px": 0,
+      "right_difference_px": 2,
+      "glyph_fill_threshold": 32,
+      "saved_reopened": true,
+      "preview": "it-speaker.png"
+    },
+    "chinese_course": {
+      "native_bounds": [
+        [
+          48,
+          713,
+          356,
+          749
+        ],
+        [
+          48,
+          761,
+          355,
+          793
+        ]
+      ],
+      "visible_fill_x": [
+        [
+          49,
+          355
+        ],
+        [
+          50,
+          353
+        ]
+      ],
+      "left_difference_px": 1,
+      "right_difference_px": 2,
+      "glyph_fill_threshold": 32,
+      "saved_reopened": true,
+      "preview": "it-chinese_course.png"
+    }
+  },
+  "corner_badges": "unchanged approved v5 or own-language source",
+  "per_course_fit_required": true,
+  "actual_course_subtitles_verified": false
+}

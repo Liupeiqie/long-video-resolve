@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "locale": "ta",
+  "version": "ta-user-copy-20261128-v3",
+  "status": "native-components-verified",
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "5252f24507fbaef81a9531c2efee3368a76cbc92488bd797084a8174f966690d"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "9014880959daa9a85339c18ac51627f9b0acff7f11e13a870f1043c1b5e99f31"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "8b0960ae38b6ed11ed76240dd1c0f25a25346d0fcb519773defd9ae48e827168"
+    }
+  },
+  "pack_sha256_at_test": "a814b8d0a688a35b0a8d196bfa5b1e868327621261add37bcebf6767eb0ae0a7",
+  "raster": [
+    1920,
+    1080
+  ],
+  "fps": 50,
+  "resolve": [
+    21,
+    2,
+    0,
+    6
+  ],
+  "rows": [
+    {
+      "locale": "ta",
+      "kind": "target_course",
+      "frames": [
+        180000,
+        180160
+      ],
+      "clip_id": "sample-a14172cb4160",
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/ta-target_course-native.comp",
+        "sha256": "9a00d7ef025c7a2ad6a70e110bebcc48913bf7a5ad8842d5a68dc741ff2afe31"
+      },
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/ta-target_course.png",
+        "sha256": "902fad178a2162ab744adb0783fd41d6032dd9aaa859bf76a2b34cdfa70d0a60"
+      },
+      "output_connected": true,
+      "macro_edit_roundtrip": true,
+      "fields_verified": true,
+      "left_native_bounds": [
+        [
+          48,
+          588,
+          632,
+          676
+        ],
+        [
+          48,
+          688,
+          403,
+          718
+        ],
+        [
+          427,
+          688,
+          632,
+          718
+        ]
+      ],
+      "pack": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/stage/long-video-resolve-fine-edit/assets/flying-titles/ta/pack.json",
+        "sha256": "a814b8d0a688a35b0a8d196bfa5b1e868327621261add37bcebf6767eb0ae0a7"
+      },
+      "left_visible_edges": {
+        "visible_fill_x": [
+          [
+            51,
+            631
+          ],
+          [
+            49,
+            630
+          ],
+          [
+            49,
+            631
+          ]
+        ],
+        "left_difference_px": 2,
+        "right_difference_px": 1,
+        "fill_threshold": 32
+      }
+    },
+    {
+      "locale": "ta",
+      "kind": "speaker",
+      "frames": [
+        180160,
+        180320
+      ],
+      "clip_id": "sample-92e640eb236f",
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/ta-speaker-native.comp",
+        "sha256": "506728216a00ed4d2a9b0ef4e71f4c8fa579df3abcb75f02f980ee98671880d0"
+      },
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/ta-speaker.png",
+        "sha256": "7ee846f1a8e87a23891759f82b46c0183d1dc57da82c54aed7d051accfaab077"
+      },
+      "output_connected": true,
+      "macro_edit_roundtrip": true,
+      "fields_verified": true,
+      "left_native_bounds": [
+        [
+          48,
+          623,
+          658,
+          659
+        ],
+        [
+          47,
+          673,
+          255,
+          704
+        ]
+      ],
+      "pack": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/stage/long-video-resolve-fine-edit/assets/flying-titles/ta/pack.json",
+        "sha256": "a814b8d0a688a35b0a8d196bfa5b1e868327621261add37bcebf6767eb0ae0a7"
+      },
+      "source_speaker_layout_preserved": true,
+      "left_rectangle": "Natural source width retained; not an equal-width acceptance"
+    },
+    {
+      "locale": "ta",
+      "kind": "chinese_course",
+      "frames": [
+        180320,
+        180480
+      ],
+      "clip_id": "sample-ffe9e9ab4a64",
+      "native_comp": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/ta-chinese_course-native.comp",
+        "sha256": "14a984404f384b068c84201eddaa90fcb73b158e28aa99887dd23b6c8d85d205"
+      },
+      "preview": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/final-native-v3/ta-chinese_course.png",
+        "sha256": "1a0bed2db6bb3d5dbf750daabb7796ec0b1df6b2c1545de6aafdf3f57de5d16f"
+      },
+      "output_connected": true,
+      "macro_edit_roundtrip": true,
+      "fields_verified": true,
+      "left_native_bounds": [
+        [
+          48,
+          617,
+          337,
+          655
+        ],
+        [
+          48,
+          680,
+          151,
+          702
+        ],
+        [
+          267,
+          683,
+          337,
+          700
+        ]
+      ],
+      "pack": {
+        "path": "<LOCAL_WORKSPACE>/RC19_三语种飞标修订_20261128/stage/long-video-resolve-fine-edit/assets/flying-titles/ta/pack.json",
+        "sha256": "a814b8d0a688a35b0a8d196bfa5b1e868327621261add37bcebf6767eb0ae0a7"
+      },
+      "left_visible_edges": {
+        "visible_fill_x": [
+          [
+            49,
+            335
+          ],
+          [
+            49,
+            336
+          ]
+        ],
+        "left_difference_px": 0,
+        "right_difference_px": 1,
+        "fill_threshold": 32
+      }
+    }
+  ],
+  "saved_reopened": true,
+  "course_project_restored_unchanged": true,
+  "automatic_apply_promoted": false,
+  "remaining": "Per-course native fit, actual subtitle visibility, and any source-natural speaker exception remain separate gates.",
+  "source_speaker_layout": "New user ZIP speaker wording and font size are preserved. Equal width to fixed Chinese Light29 would require a foreign size below the existing readable limit; no name deletion or forced shrinking."
+}

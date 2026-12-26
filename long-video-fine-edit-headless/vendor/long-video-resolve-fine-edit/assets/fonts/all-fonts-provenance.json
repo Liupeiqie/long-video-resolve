@@ -1,0 +1,95 @@
+{
+  "schema": "resolve-all-font-payload-v1",
+  "correction": "2026-12-02-15",
+  "added_files": [
+    {
+      "path": "payload/d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0.ttf",
+      "sha256": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0",
+      "size": 750984,
+      "source": "existing exact font backup",
+      "original_name": "Arial Bold.ttf"
+    },
+    {
+      "path": "payload/4d5c56c07c41315022cd5a24966ade3983ceebce8bc81524e56e4632dd3f242f.ttf",
+      "sha256": "4d5c56c07c41315022cd5a24966ade3983ceebce8bc81524e56e4632dd3f242f",
+      "size": 1613668,
+      "source": "existing exact font backup",
+      "original_name": "ResolveFine-calibrib.ttf"
+    },
+    {
+      "path": "payload/198e8dac512206f27c9bdbfeb3d5b3e55a33de9dcf58d801823ef8c5ef5a76dc.ttf",
+      "sha256": "198e8dac512206f27c9bdbfeb3d5b3e55a33de9dcf58d801823ef8c5ef5a76dc",
+      "size": 1648120,
+      "source": "existing exact font backup",
+      "original_name": "calibri.ttf"
+    },
+    {
+      "path": "payload/57e95627fd36fe2740e5ee8a91ff1ae74fb216df9580bd23e30d6772814727be.ttf",
+      "sha256": "57e95627fd36fe2740e5ee8a91ff1ae74fb216df9580bd23e30d6772814727be",
+      "size": 138488,
+      "source": "existing exact font backup",
+      "original_name": "Impact.ttf"
+    },
+    {
+      "path": "payload/2db3f3100589c5795f7917ebc25779d23b69dd19047a963190d9357a5e0dc34c.ttc",
+      "sha256": "2db3f3100589c5795f7917ebc25779d23b69dd19047a963190d9357a5e0dc34c",
+      "size": 12139380,
+      "source": "existing exact font backup",
+      "original_name": "msyhl.ttc"
+    },
+    {
+      "path": "payload/e4b3b9d058750fb80899c24f68e35beda606ca92694eff0e9f7f91eec7a846aa.ttc",
+      "sha256": "e4b3b9d058750fb80899c24f68e35beda606ca92694eff0e9f7f91eec7a846aa",
+      "size": 19647736,
+      "source": "existing exact font backup",
+      "original_name": "msyh.ttc"
+    },
+    {
+      "path": "payload/e6bf13d07c820a75b13e9d5060255d8e48ddeb3e69d46dd6ed4203b20a0d0d45.ttc",
+      "sha256": "e6bf13d07c820a75b13e9d5060255d8e48ddeb3e69d46dd6ed4203b20a0d0d45",
+      "size": 242060,
+      "source": "existing exact font backup",
+      "original_name": "Myanmar MN.ttc"
+    },
+    {
+      "path": "payload/3772190509b76977ec1c57120e1bc6c78dab0551d6a448dde95fbe25092c1504.ttc",
+      "sha256": "3772190509b76977ec1c57120e1bc6c78dab0551d6a448dde95fbe25092c1504",
+      "size": 193720,
+      "source": "existing exact font backup",
+      "original_name": "Myanmar Sangam MN.ttc"
+    },
+    {
+      "path": "payload/ad02cdfc06e144ac45f318e8e5a64cbe04c7479d4beb91d25f5a319a466b1767.ttc",
+      "sha256": "ad02cdfc06e144ac45f318e8e5a64cbe04c7479d4beb91d25f5a319a466b1767",
+      "size": 5304988,
+      "source": "existing exact font backup",
+      "original_name": "ResolveFine-Nirmala.ttc"
+    },
+    {
+      "path": "payload/5a41e3fd2fe555722aac02ef921dbc88e1c24ad86edbba5078b6c22d9a18df8b.ttc",
+      "sha256": "5a41e3fd2fe555722aac02ef921dbc88e1c24ad86edbba5078b6c22d9a18df8b",
+      "size": 232068,
+      "source": "existing exact font backup",
+      "original_name": "Phosphate.ttc"
+    },
+    {
+      "path": "payload/f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3.ttf",
+      "sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3",
+      "size": 824920,
+      "source": "existing exact font backup",
+      "original_name": "Times New Roman.ttf"
+    },
+    {
+      "path": "payload/10df71cef84ae0d7031d7ffa072b185343365be0e59bec4ac231e7c77811584b.ttf",
+      "sha256": "10df71cef84ae0d7031d7ffa072b185343365be0e59bec4ac231e7c77811584b",
+      "size": 76252,
+      "source": "existing exact font backup",
+      "original_name": "ResolveFine-TwCenMT-Regular.ttf"
+    }
+  ],
+  "font_files": 24,
+  "bundled_files": 24,
+  "bundled_bytes": 114280596,
+  "required_faces": 26,
+  "template_bytes_changed": false
+}

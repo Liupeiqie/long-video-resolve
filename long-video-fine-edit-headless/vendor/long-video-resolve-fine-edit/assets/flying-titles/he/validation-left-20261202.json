@@ -1,0 +1,736 @@
+{
+  "schema": 1,
+  "revision": "20261203-rc19-venue-natural-spacing-v1",
+  "locale": "he",
+  "status": "resolve-tested-template-module",
+  "layout": "33-compact-20261202",
+  "policy": "native-33-compact-v2",
+  "layout_constraints_sha256": "a4ac1a3e656009da658e930eb677bcd6de2dbd644c96db2dd06a33a008b17c6a",
+  "recipe_sha256": "11b0f6d45d7947c080de18426235e2f582506d4167c447968c0f2504c8ea3704",
+  "environment": {
+    "machine_fingerprint": "c339f96024244935f2f7a8befe668df48d2ed2fa245da63713415bbed4e6ad5d",
+    "system": "Darwin",
+    "release": "25.5.0",
+    "architecture": "arm64",
+    "resolve_app_version": "21.2.00006",
+    "resolve_sdk_version": "21.2.0.6",
+    "font_manifest_sha256": "c00188e818f74ba8af67bd4b87518a4fb477850f5a8bf175e88d75f943b4ec0e"
+  },
+  "technical_validation_only": true,
+  "technical_fixture_is_course_approval": false,
+  "measured_native_saved_reopened": true,
+  "baked_template_final_native_verified": true,
+  "native_saved_reopened": true,
+  "template_hashes": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "79011ea7fb80cf267b254b375ad28b6a00ebdb86e3705f60577220c173a008ac"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "d3daa6577430b2e4dda55e3fa3ed5220230671194d24a3298bef59b9935517a9"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "c99829b5621dc1fadfcb65f669978763f0c957c7a171175a513bfd57d0b2837c"
+    }
+  },
+  "components": [
+    {
+      "kind": "target_course",
+      "technical_fixture_only": false,
+      "evidence_scope": "technical-template-validation-only",
+      "sample_origin": "existing-reference-sample",
+      "sample_text": {
+        "topic": "בודהיזם טיבטי: לימוד ותרגול",
+        "venue": "אוניברסיטת אוסלו · נורווגיה",
+        "date": "30 בנובמבר 2017"
+      },
+      "course_approved": false,
+      "source_template": {
+        "path": "history/left-before-compact-20261202/01-target_course.setting",
+        "sha256": "9ac3d5ec912f2aa2fda28a881cb0dc309bee69950ee9b06da7268146eef63eca"
+      },
+      "baked_template": {
+        "path": "01-target_course.setting",
+        "sha256": "7aeebca192ada7e5e9b055f78e20074a2be6856df49c004b12d2f9d653504497"
+      },
+      "native_comp": {
+        "path": "native-left-20261202/01-target_course-technical.comp",
+        "sha256": "c6dc92560d84bdc54ebb5e9eeb95126f13f581f4bdf41bc056510fe31db2ba2a"
+      },
+      "preview": {
+        "path": "native-left-20261202/01-target_course-technical.png",
+        "sha256": "1d450556f502c1191502a79db7ce5e591c45aec07eebef0eea5092a9817ad46b"
+      },
+      "native_fit": {
+        "policy": "native-33-compact-v2",
+        "kind": "target_course",
+        "before": [
+          [
+            47,
+            708,
+            601,
+            747
+          ],
+          [
+            48,
+            773,
+            362,
+            798
+          ],
+          [
+            411,
+            774,
+            615,
+            798
+          ]
+        ],
+        "rows": [
+          [
+            50,
+            732,
+            601,
+            767
+          ],
+          [
+            50,
+            781,
+            601,
+            803
+          ]
+        ],
+        "width_px": 551,
+        "styles": {
+          "topic": {
+            "font": "Heebo",
+            "style": "Bold",
+            "size": 0.0435,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.025520833333333336,
+            "center_y": 0.3027777777777778
+          },
+          "venue": {
+            "font": "Heebo",
+            "style": "Regular",
+            "size": 0.026782608695652174,
+            "tracking": 1.0119402985074626,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.025,
+            "center_y": 0.26481481481481484
+          },
+          "date": {
+            "font": "Heebo",
+            "style": "Regular",
+            "size": 0.026782608695652174,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.20833333333333334,
+            "center_y": 0.26481481481481484
+          }
+        },
+        "wraps": {},
+        "bar": {
+          "center_x": 0.0140625,
+          "center_y": 0.28935185185185186,
+          "height": 0.07685185185185185
+        },
+        "fonts_sizes_preserved": true,
+        "metadata_alignment": {
+          "venue": [
+            50,
+            781,
+            377,
+            803
+          ],
+          "date": [
+            401,
+            781,
+            601,
+            803
+          ],
+          "gap_px": 24,
+          "glyph_bottom_difference_px": 0,
+          "same_size": true
+        },
+        "spacing_adjustments": [
+          {
+            "role": "topic",
+            "natural_width_px": 551,
+            "requested_width_px": 551,
+            "actual_width_px": 551,
+            "tracking_before": 1.0,
+            "tracking_after": 1.0,
+            "unmatched_width_px": 0
+          },
+          {
+            "role": "venue",
+            "natural_width_px": 311,
+            "requested_width_px": 327,
+            "actual_width_px": 327,
+            "tracking_before": 1.0,
+            "tracking_after": 1.0119402985074626,
+            "unmatched_width_px": 0
+          }
+        ],
+        "right_edge_difference_px": 0,
+        "left_edge_difference_px": 0,
+        "alignment_measurement": {
+          "left_edges_px": [
+            50,
+            50
+          ],
+          "right_edges_px": [
+            601,
+            601
+          ],
+          "left_difference_px": 0,
+          "right_difference_px": 0,
+          "max_edge_delta_px": 1,
+          "passed": true
+        },
+        "alignment_geometry_passed": true,
+        "alignment_passed": true,
+        "alignment_status": "aligned",
+        "scope": "native glyph geometry; final rendered pixel and subtitle collision checks required"
+      },
+      "native_left_boxes": [
+        [
+          50,
+          732,
+          601,
+          767
+        ],
+        [
+          50,
+          781,
+          377,
+          803
+        ],
+        [
+          401,
+          781,
+          601,
+          803
+        ]
+      ],
+      "pixel_edges": {
+        "visible_fill_x": [
+          [
+            50,
+            601
+          ],
+          [
+            50,
+            601
+          ]
+        ],
+        "left_difference_px": 0,
+        "right_difference_px": 0,
+        "fill_threshold": 32
+      },
+      "measurement_saved_reopened": true,
+      "rendered_alignment_passed": true,
+      "baked_template_final_readback": "pending",
+      "body_same_screen": null
+    },
+    {
+      "kind": "speaker",
+      "technical_fixture_only": true,
+      "evidence_scope": "technical-template-validation-only",
+      "sample_origin": "new-layout-technical-fixture",
+      "sample_text": {
+        "target_name": "קנפו סודרגייה",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "course_approved": false,
+      "source_template": {
+        "path": "history/left-before-compact-20261202/02-speaker.setting",
+        "sha256": "3fe895323b867e737ef392241de781648974e5ada4917652cdd88a9a2d149708"
+      },
+      "baked_template": {
+        "path": "02-speaker.setting",
+        "sha256": "d3daa6577430b2e4dda55e3fa3ed5220230671194d24a3298bef59b9935517a9"
+      },
+      "native_comp": {
+        "path": "native-left-20261202/02-speaker-technical.comp",
+        "sha256": "111daee70bb0537f7772edc0d59b305844279ee5c3da656eb394c400b4135053"
+      },
+      "preview": {
+        "path": "native-left-20261202/02-speaker-technical.png",
+        "sha256": "a72ba332839298024a7ae12aeb049608f03d00c38d0aa403bf8d688e4095e4ac"
+      },
+      "native_fit": {
+        "policy": "native-33-compact-v2",
+        "kind": "speaker",
+        "before": [
+          [
+            44,
+            712,
+            226,
+            740
+          ],
+          [
+            45,
+            774,
+            235,
+            803
+          ]
+        ],
+        "rows": [
+          [
+            50,
+            739,
+            238,
+            764
+          ],
+          [
+            50,
+            776,
+            238,
+            803
+          ]
+        ],
+        "width_px": 188,
+        "styles": {
+          "target_name": {
+            "font": "Heebo",
+            "style": "Bold",
+            "size": 0.028846153846153844,
+            "tracking": 1.0151515151515151,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.025,
+            "center_y": 0.30648148148148147
+          },
+          "chinese_name": {
+            "font": "Microsoft YaHei",
+            "style": "Light",
+            "size": 0.023344878671775184,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.026041666666666668,
+            "center_y": 0.26944444444444443
+          }
+        },
+        "wraps": {},
+        "bar": {
+          "center_x": 0.0140625,
+          "center_y": 0.2861111111111111,
+          "height": 0.07037037037037037
+        },
+        "fonts_sizes_preserved": true,
+        "metadata_alignment": null,
+        "spacing_adjustments": [
+          {
+            "role": "target_name",
+            "natural_width_px": 178,
+            "requested_width_px": 188,
+            "actual_width_px": 188,
+            "tracking_before": 1.0,
+            "tracking_after": 1.0151515151515151,
+            "unmatched_width_px": 0
+          },
+          {
+            "role": "chinese_name",
+            "natural_width_px": 188,
+            "requested_width_px": 188,
+            "actual_width_px": 188,
+            "tracking_before": 1.0,
+            "tracking_after": 1.0,
+            "unmatched_width_px": 0
+          }
+        ],
+        "right_edge_difference_px": 0,
+        "left_edge_difference_px": 0,
+        "alignment_measurement": {
+          "left_edges_px": [
+            50,
+            50
+          ],
+          "right_edges_px": [
+            238,
+            238
+          ],
+          "left_difference_px": 0,
+          "right_difference_px": 0,
+          "max_edge_delta_px": 1,
+          "passed": true
+        },
+        "alignment_geometry_passed": true,
+        "alignment_passed": true,
+        "alignment_status": "aligned",
+        "scope": "native glyph geometry; final rendered pixel and subtitle collision checks required"
+      },
+      "native_left_boxes": [
+        [
+          50,
+          739,
+          238,
+          764
+        ],
+        [
+          50,
+          776,
+          238,
+          803
+        ]
+      ],
+      "pixel_edges": {
+        "visible_fill_x": [
+          [
+            50,
+            238
+          ],
+          [
+            51,
+            238
+          ]
+        ],
+        "left_difference_px": 1,
+        "right_difference_px": 0,
+        "fill_threshold": 32
+      },
+      "measurement_saved_reopened": true,
+      "rendered_alignment_passed": true,
+      "baked_template_final_readback": "pending",
+      "body_same_screen": null
+    },
+    {
+      "kind": "chinese_course",
+      "technical_fixture_only": false,
+      "evidence_scope": "technical-template-validation-only",
+      "sample_origin": "existing-reference-sample",
+      "sample_text": {
+        "topic": "藏传佛教的学习与修行",
+        "venue": "奥斯陆大学",
+        "date": "2017/11/30"
+      },
+      "course_approved": false,
+      "source_template": {
+        "path": "history/left-before-compact-20261202/03-chinese_course.setting",
+        "sha256": "8022b399358b9126649caea4d243f90609949b1b06733c7a2a2ae971f3239a84"
+      },
+      "baked_template": {
+        "path": "03-chinese_course.setting",
+        "sha256": "076757e3ee3be67a4f6e741705dc959e5f500868d62e9e60730dd99db33f171f"
+      },
+      "native_comp": {
+        "path": "native-left-20261202/03-chinese_course-technical.comp",
+        "sha256": "a8e1d1e25efbdb1da568fec586947e2a8f5e331a8063f9de55208dfa34a1bf9b"
+      },
+      "preview": {
+        "path": "native-left-20261202/03-chinese_course-technical.png",
+        "sha256": "adfd8f54ca88b106314ac9f5091f7f06ec8537f8627c16ad2a04415c621369df"
+      },
+      "native_fit": {
+        "policy": "native-33-compact-v2",
+        "kind": "chinese_course",
+        "before": [
+          [
+            50,
+            712,
+            375,
+            747
+          ],
+          [
+            50,
+            774,
+            173,
+            800
+          ],
+          [
+            273,
+            775,
+            387,
+            800
+          ]
+        ],
+        "rows": [
+          [
+            50,
+            732,
+            373,
+            765
+          ],
+          [
+            50,
+            779,
+            373,
+            803
+          ]
+        ],
+        "width_px": 323,
+        "styles": {
+          "topic": {
+            "font": "Microsoft YaHei",
+            "style": "Regular",
+            "size": 0.027729166666666666,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.026041666666666668,
+            "center_y": 0.3074074074074074
+          },
+          "venue": {
+            "font": "Microsoft YaHei",
+            "style": "Light",
+            "size": 0.020923076923076954,
+            "tracking": 1.4125000000000003,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.026041666666666668,
+            "center_y": 0.26851851851851855
+          },
+          "date": {
+            "font": "Microsoft YaHei",
+            "style": "Light",
+            "size": 0.020923076923076954,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.13541666666666669,
+            "center_y": 0.26851851851851855
+          }
+        },
+        "wraps": {},
+        "bar": {
+          "center_x": 0.0140625,
+          "center_y": 0.28935185185185186,
+          "height": 0.07685185185185185
+        },
+        "fonts_sizes_preserved": true,
+        "metadata_alignment": {
+          "venue": [
+            50,
+            779,
+            237,
+            803
+          ],
+          "date": [
+            261,
+            780,
+            373,
+            803
+          ],
+          "gap_px": 24,
+          "glyph_bottom_difference_px": 0,
+          "same_size": true
+        },
+        "spacing_adjustments": [
+          {
+            "role": "topic",
+            "natural_width_px": 323,
+            "requested_width_px": 323,
+            "actual_width_px": 323,
+            "tracking_before": 1.0,
+            "tracking_after": 1.0,
+            "unmatched_width_px": 0
+          },
+          {
+            "role": "venue",
+            "natural_width_px": 121,
+            "requested_width_px": 187,
+            "actual_width_px": 187,
+            "tracking_before": 1.0,
+            "tracking_after": 1.4125000000000003,
+            "unmatched_width_px": 0
+          }
+        ],
+        "right_edge_difference_px": 0,
+        "left_edge_difference_px": 0,
+        "alignment_measurement": {
+          "left_edges_px": [
+            50,
+            50
+          ],
+          "right_edges_px": [
+            373,
+            373
+          ],
+          "left_difference_px": 0,
+          "right_difference_px": 0,
+          "max_edge_delta_px": 1,
+          "passed": true
+        },
+        "alignment_geometry_passed": true,
+        "alignment_passed": true,
+        "alignment_status": "aligned",
+        "scope": "native glyph geometry; final rendered pixel and subtitle collision checks required"
+      },
+      "native_left_boxes": [
+        [
+          50,
+          732,
+          373,
+          765
+        ],
+        [
+          50,
+          779,
+          237,
+          803
+        ],
+        [
+          261,
+          780,
+          373,
+          803
+        ]
+      ],
+      "pixel_edges": {
+        "visible_fill_x": [
+          [
+            50,
+            373
+          ],
+          [
+            51,
+            373
+          ]
+        ],
+        "left_difference_px": 1,
+        "right_difference_px": 0,
+        "fill_threshold": 32
+      },
+      "measurement_saved_reopened": true,
+      "rendered_alignment_passed": true,
+      "baked_template_final_readback": "pending",
+      "body_same_screen": null
+    }
+  ],
+  "rejected_course_samples": [
+    {
+      "locale": "he",
+      "kind": "speaker",
+      "sample_text": {
+        "target_name": "שיעור מפי קנפו סודרגייה",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "reason": "speaker 原生字形两端未对齐：外语讲者 [50, 373], 中文讲者 [50, 360]；左右缘差=[0, 13]px，允许≤1px。有限字距无法配齐时须提交相应审定短稿；保留原文、字体和字号，不自动截词、改名、缩字或拉伸。",
+      "course_approved": false
+    }
+  ],
+  "rejected_attempt_count": 1,
+  "rejected_unique_role_count": 1,
+  "global_rejected_attempt_count": 20,
+  "global_rejected_unique_role_count": 19,
+  "actual_course_timeline_5_1_2_verified": false,
+  "fixed_badges_unchanged": true,
+  "scope": "33 technical samples measured in this machine, saved and reopened. Baked neutral bytes require final native readback. Real course text and 5/1/2 scheduling are independently verified.",
+  "final_baked_native_readback": [
+    {
+      "locale": "he",
+      "kind": "target_course",
+      "template_sha256": "7aeebca192ada7e5e9b055f78e20074a2be6856df49c004b12d2f9d653504497",
+      "glyph_boxes": [
+        [
+          50,
+          732,
+          601,
+          767
+        ],
+        [
+          50,
+          781,
+          377,
+          803
+        ],
+        [
+          401,
+          781,
+          601,
+          803
+        ]
+      ],
+      "frames": [
+        6000,
+        6150
+      ],
+      "clip_id": "sample-8814a30e537b",
+      "native_composition_role_checked": true,
+      "native_output_checked": true,
+      "actual_comp_sha256": "c6dc92560d84bdc54ebb5e9eeb95126f13f581f4bdf41bc056510fe31db2ba2a",
+      "native_comp": {
+        "path": "native-left-20261202/target_course-final.comp",
+        "sha256": "c6dc92560d84bdc54ebb5e9eeb95126f13f581f4bdf41bc056510fe31db2ba2a"
+      },
+      "saved_reopened": true
+    },
+    {
+      "locale": "he",
+      "kind": "speaker",
+      "template_sha256": "d3daa6577430b2e4dda55e3fa3ed5220230671194d24a3298bef59b9935517a9",
+      "glyph_boxes": [
+        [
+          50,
+          739,
+          238,
+          764
+        ],
+        [
+          50,
+          776,
+          238,
+          803
+        ]
+      ],
+      "frames": [
+        6200,
+        6350
+      ],
+      "clip_id": "sample-6835734dd426",
+      "native_composition_role_checked": true,
+      "native_output_checked": true,
+      "actual_comp_sha256": "111daee70bb0537f7772edc0d59b305844279ee5c3da656eb394c400b4135053",
+      "native_comp": {
+        "path": "native-left-20261202/speaker-final.comp",
+        "sha256": "111daee70bb0537f7772edc0d59b305844279ee5c3da656eb394c400b4135053"
+      },
+      "saved_reopened": true
+    },
+    {
+      "locale": "he",
+      "kind": "chinese_course",
+      "template_sha256": "076757e3ee3be67a4f6e741705dc959e5f500868d62e9e60730dd99db33f171f",
+      "glyph_boxes": [
+        [
+          50,
+          732,
+          373,
+          765
+        ],
+        [
+          50,
+          779,
+          237,
+          803
+        ],
+        [
+          261,
+          780,
+          373,
+          803
+        ]
+      ],
+      "frames": [
+        6400,
+        6550
+      ],
+      "clip_id": "sample-8f56fe8296d9",
+      "native_composition_role_checked": true,
+      "native_output_checked": true,
+      "actual_comp_sha256": "a8e1d1e25efbdb1da568fec586947e2a8f5e331a8063f9de55208dfa34a1bf9b",
+      "native_comp": {
+        "path": "native-left-20261202/chinese_course-final.comp",
+        "sha256": "a8e1d1e25efbdb1da568fec586947e2a8f5e331a8063f9de55208dfa34a1bf9b"
+      },
+      "saved_reopened": true
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "locale": "ta",
+  "language": "泰米尔语",
+  "version": "20261203-rc19-venue-natural-spacing-v1-ta",
+  "raster": [
+    1920,
+    1080
+  ],
+  "text_direction": "ltr",
+  "status": "resolve-tested",
+  "evidence": "validation-left-20261202.json",
+  "templates": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "4738e75be36167f5d3b1ed6fa3a5f4d5dd90d99720872581fd883058cbc282d0"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "b8e3135adbed620f7eec39da992b65a0f632e80e2bcfe624a3d8e14180eceb6f"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "68ceeae60b4a4a2aaf12d55afa06e4f52e8957422ee91d3a5defa103e6c905ea"
+    }
+  },
+  "styles": {
+    "target_course": {
+      "topic": {
+        "font": "Nirmala UI",
+        "style": "Bold",
+        "size": 0.02625,
+        "tracking": 1.030357142857143,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.025,
+        "center_y": 0.30740740740740746
+      },
+      "venue": {
+        "font": "Nirmala UI",
+        "style": "Regular",
+        "size": 0.01711111111111111,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.025520833333333336,
+        "center_y": 0.2675925925925926
+      },
+      "date": {
+        "font": "Nirmala UI",
+        "style": "Regular",
+        "size": 0.01711111111111111,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.1796875,
+        "center_y": 0.2675925925925926
+      }
+    },
+    "speaker": {
+      "target_name": {
+        "font": "Nirmala UI",
+        "style": "Bold",
+        "size": 0.019261587771203157,
+        "tracking": 1.175,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.025520833333333336,
+        "center_y": 0.3055555555555556
+      },
+      "chinese_name": {
+        "font": "Microsoft YaHei",
+        "style": "Light",
+        "size": 0.023344878671775184,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.026041666666666668,
+        "center_y": 0.26944444444444443
+      }
+    },
+    "chinese_course": {
+      "topic": {
+        "font": "Microsoft YaHei",
+        "style": "Regular",
+        "size": 0.02852142857142857,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.026041666666666668,
+        "center_y": 0.3074074074074074
+      },
+      "venue": {
+        "font": "Microsoft YaHei",
+        "style": "Light",
+        "size": 0.020923076923076954,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.026041666666666668,
+        "center_y": 0.26851851851851855
+      },
+      "date": {
+        "font": "Microsoft YaHei",
+        "style": "Light",
+        "size": 0.020923076923076954,
+        "tracking": 1.0,
+        "word_spacing": 1.0,
+        "h_justify": 0.0,
+        "center_x": 0.10833333333333336,
+        "center_y": 0.26851851851851855
+      }
+    }
+  },
+  "layout": {
+    "reference": "33-compact-20261202",
+    "title_max_lines": 1,
+    "automatic_shrink": false,
+    "preserve_translation_linebreaks": true,
+    "left_block_required": true,
+    "fixed_chinese": false,
+    "speaker_target_lines": 1,
+    "speaker_width_policy": "left-aligned-within-640",
+    "max_right_px": 640,
+    "subtitle_region_px": [
+      240,
+      840,
+      1535,
+      1072
+    ],
+    "left_bar": {
+      "target_course": {
+        "center_x": 0.0140625,
+        "center_y": 0.28935185185185186,
+        "height": 0.07685185185185185
+      },
+      "speaker": {
+        "center_x": 0.0140625,
+        "center_y": 0.2861111111111111,
+        "height": 0.07037037037037037
+      },
+      "chinese_course": {
+        "center_x": 0.0140625,
+        "center_y": 0.28935185185185186,
+        "height": 0.07685185185185185
+      }
+    },
+    "combined_metadata": {},
+    "metadata_baseline_required": true,
+    "font_size_changes_authorized": {
+      "date": "same as venue; no automatic shrink"
+    },
+    "metadata_equal_size": true,
+    "max_bottom_px": 803,
+    "algorithm_version": "native-33-compact-v2",
+    "topic_lines": 1,
+    "metadata_max_gap_px": 480,
+    "layout_constraints_sha256": "a4ac1a3e656009da658e930eb677bcd6de2dbd644c96db2dd06a33a008b17c6a",
+    "metadata_venue_keep_natural_tracking": true
+  },
+  "left_block_policy": "native-33-compact-v2",
+  "corner_badges": {
+    "chinese": {
+      "spec": "chinese-corner-badge.json",
+      "spec_sha256": "fb499dd8558920f4f6f0291a0f8c840133a4a4defdef3b2ba16076d40034c6ed",
+      "template": "05-chinese-corner-badge.setting",
+      "template_sha256": "a1c013c1ace757741f92dd0a622b67e91d102cd64826c7db7914bbaf1cfe8963",
+      "macro": "CornerBadgeTAZH",
+      "embedded_in": [
+        "chinese_course"
+      ]
+    },
+    "target": {
+      "spec": "corner-badge.json",
+      "spec_sha256": "a1eaf01f20dedd092c169f7a10c35fe1fa72f4f65e25cf473da440cbc1810545",
+      "template": "04-corner-badge.setting",
+      "template_sha256": "0a3920885570838af5857fbe1fcb436c7807b6c99175c358d5d8ca9166c66bd2",
+      "macro": "CornerBadgeTA",
+      "embedded_in": [
+        "target_course",
+        "speaker"
+      ]
+    }
+  },
+  "source_selection": {
+    "filename": "飞标模板-泰米尔-达芬奇_副本.zip",
+    "selected_at": "2026-11-28",
+    "same_bytes_as_prior_source": false
+  },
+  "missing_fonts": [],
+  "left_block_evidence": "validation-left-20261202.json",
+  "local_update": "20261202-rc19-layout-contract-cadence-v1",
+  "native_component_status": "final-baked-template-import-export-glyph-save-reopen-verified; per-course-fit-required",
+  "layout_adoption": {
+    "status": "adopted-template-module",
+    "date": "2026-12-02",
+    "source": "approved visual design",
+    "per_course_native_fit_required": true,
+    "actual_course_subtitles_verified": false,
+    "native_saved_reopened": true
+  },
+  "corner_badge_evidence": "validation-badges-33-20261201.json",
+  "parent_version": "20261201-rc19-33-layout-body-font-shadow-v1-ta",
+  "previous_left_native_evidence": "validation-33-20261201.json"
+}

@@ -1,0 +1,1192 @@
+{
+  "schema": "resolve-fine-static-overlays-v1",
+  "revision": "rc19-dev17-uk-ref-badges",
+  "raster": [
+    1920,
+    1080
+  ],
+  "mode": "RGBA",
+  "languages": {
+    "mn": {
+      "language": "蒙语",
+      "base_pack_sha256": "85c0fb9479a93a66b65fa90c4eb9f77266f2b490b9585cd0502718810a522ab5",
+      "default_speaker": {
+        "target_name": "Хэнпо Содаргье ном айлдав",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "overlays": {
+        "speaker_target_badge": {
+          "path": "mn/overlays/speaker-target-badge.png",
+          "sha256": "2c9153bf1b9c553c68f4f1ff9308ca4b9ecb0700ac63db082ef8aad5f5391555",
+          "size": 32863,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            734,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 7985,
+          "source_template": "mn/02-speaker.setting",
+          "source_template_sha256": "1792afa77b0f2cc84e370057f2dc494722608a05a64ecf49222bc99eda9e5a60"
+        },
+        "course_corner_only": {
+          "path": "mn/overlays/course-corner-only.png",
+          "sha256": "97151f05aca120d8c9d11bf283f9d60853d5a99f425038136c42b64bcaa6d992",
+          "size": 22431,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1654,
+            983,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 4083,
+          "source_template": "mn/course/01-corner-only.setting",
+          "source_template_sha256": "ac49ba6f6df00f902fcd19e766857f1a28c2a1dc5433d1d25ecc801868dcbf25"
+        },
+        "course_speaker_chinese_badge": {
+          "path": "mn/overlays/course-speaker-chinese-badge.png",
+          "sha256": "01970f0c3fde9f357aec2be0140ae4899f2926db0f319574f6b579553e77d452",
+          "size": 30497,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            734,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 7761,
+          "source_template": "mn/course/02-speaker-chinese-badge.setting",
+          "source_template_sha256": "d4e7ede2ff3e161cfa465210028b648d5dfd5dbe901b2f77f3f9d0579532c1e9"
+        },
+        "corner_target": {
+          "path": "mn/overlays/corner-target.png",
+          "sha256": "97151f05aca120d8c9d11bf283f9d60853d5a99f425038136c42b64bcaa6d992",
+          "size": 22431,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1654,
+            983,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 4083,
+          "source_template": "mn/04-corner-badge.setting",
+          "source_template_sha256": "99ce99ce3a2980496730d4f9dc502ad536d4ac3e6b7dd83ccfff61c4b921cba2"
+        },
+        "corner_chinese": {
+          "path": "mn/overlays/corner-chinese.png",
+          "sha256": "e868061f01e58a0b6be52da928ff9e83ec474c4807b520ac87a3980a0c9082dd",
+          "size": 19220,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1682,
+            999,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 3859,
+          "source_template": "mn/05-chinese-corner-badge.setting",
+          "source_template_sha256": "0893027f263b28505f4198e66c2662c4ef301cf703c1361a6643b37832a82e5b"
+        }
+      }
+    },
+    "my": {
+      "language": "缅甸语",
+      "base_pack_sha256": "35bd54aa31f77d310b3b139a014ab8e46b81ea92de6417a9d2e7a546c9ef21cb",
+      "default_speaker": {
+        "target_name": "ခင်ပို ဆိုဒါဂျီ၏ တရားဟောကြားချက်",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "overlays": {
+        "speaker_target_badge": {
+          "path": "my/overlays/speaker-target-badge.png",
+          "sha256": "383f6917f0e7f480c9e6f5ecbd54eb41a75e9d89f482cca5f4c04c09ee150145",
+          "size": 55590,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            730,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 9929,
+          "source_template": "my/02-speaker.setting",
+          "source_template_sha256": "31124a8b90696a49b95535bbe1a3000134f5779700df9728f636a087087f9c52"
+        },
+        "course_corner_only": {
+          "path": "my/overlays/course-corner-only.png",
+          "sha256": "655516adbb6b7b1195c424a1f39646193b97cf2e6800e7b5ef7298baa67d5fd6",
+          "size": 37490,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1676,
+            946,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 5677,
+          "source_template": "my/course/01-corner-only.setting",
+          "source_template_sha256": "cabb3f165e20544e5592dec99e7279cb5e6ea07cac17e40f06a486f855665da6"
+        },
+        "course_speaker_chinese_badge": {
+          "path": "my/overlays/course-speaker-chinese-badge.png",
+          "sha256": "12f2912099905d2652ca1716599ae97ee31fad963430d1b691885e628d61dc24",
+          "size": 32516,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            730,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 8111,
+          "source_template": "my/course/02-speaker-chinese-badge.setting",
+          "source_template_sha256": "1e74fe9bbb4346936572f6d2a0b60ed91b7cf94b159183556a488f48ff426a5d"
+        },
+        "corner_target": {
+          "path": "my/overlays/corner-target.png",
+          "sha256": "655516adbb6b7b1195c424a1f39646193b97cf2e6800e7b5ef7298baa67d5fd6",
+          "size": 37490,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1676,
+            946,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 5677,
+          "source_template": "my/04-corner-badge.setting",
+          "source_template_sha256": "9b2cce4b2b4019407b127d3eb7db0a1c592d8f76aeeda227b55202babce506ca"
+        },
+        "corner_chinese": {
+          "path": "my/overlays/corner-chinese.png",
+          "sha256": "e868061f01e58a0b6be52da928ff9e83ec474c4807b520ac87a3980a0c9082dd",
+          "size": 19220,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1682,
+            999,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 3859,
+          "source_template": "my/05-chinese-corner-badge.setting",
+          "source_template_sha256": "a69ccd5f8c363b5f8b6bf785b3709cf5f6c4cb1ede16a3c91c7892c243e39c54"
+        }
+      }
+    },
+    "de": {
+      "language": "德语",
+      "base_pack_sha256": "c37dad3e7e909018da948cd9c01cc20c37d29c6437dac630f7d542a86fbad8a8",
+      "default_speaker": {
+        "target_name": "Vortrag von Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "overlays": {
+        "speaker_target_badge": {
+          "path": "de/overlays/speaker-target-badge.png",
+          "sha256": "77c9b68a9eb78bdad689bd1a8655edb52b9dc920b74a8d1244b0f970c07eaed4",
+          "size": 51525,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 8351,
+          "source_template": "de/02-speaker.setting",
+          "source_template_sha256": "7947324f8337630d2849c3ed9dc1fe36d4372196fd97cc783514029d87fb0d8a"
+        },
+        "course_corner_only": {
+          "path": "de/overlays/course-corner-only.png",
+          "sha256": "55896211e598be1ca143f1dc78520d3ce9f1687f3f580672fdd199fb11006e5c",
+          "size": 35018,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1721,
+            988,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 4615,
+          "source_template": "de/course/01-corner-only.setting",
+          "source_template_sha256": "e2d041dbe8d374c260908d8a22856611a0970dcff0dc31f04b68ea6e80cb432d"
+        },
+        "course_speaker_chinese_badge": {
+          "path": "de/overlays/course-speaker-chinese-badge.png",
+          "sha256": "24e244556263147c39c7417db6202411024df6ccae92a34ef7f5ef57f60ed861",
+          "size": 31162,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 7595,
+          "source_template": "de/course/02-speaker-chinese-badge.setting",
+          "source_template_sha256": "73d90d9c192d6217a7e2244a2128d1a9a103a4d9a34100f08cf37589f5520b51"
+        },
+        "corner_target": {
+          "path": "de/overlays/corner-target.png",
+          "sha256": "55896211e598be1ca143f1dc78520d3ce9f1687f3f580672fdd199fb11006e5c",
+          "size": 35018,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1721,
+            988,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 4615,
+          "source_template": "de/04-corner-badge.setting",
+          "source_template_sha256": "6f21ebdbd1ae114ba741e6006b1e0a9503ff63414675b85ba09129ebf077a9f7"
+        },
+        "corner_chinese": {
+          "path": "de/overlays/corner-chinese.png",
+          "sha256": "e868061f01e58a0b6be52da928ff9e83ec474c4807b520ac87a3980a0c9082dd",
+          "size": 19220,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1682,
+            999,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 3859,
+          "source_template": "de/05-chinese-corner-badge.setting",
+          "source_template_sha256": "8efe45b945b2025d833a595f99b5698cb95c2597a0327f9b9512ddc662d72e2d"
+        }
+      }
+    },
+    "ta": {
+      "language": "泰米尔语",
+      "base_pack_sha256": "efc39685dfa1cdfe5da7cad632d7baca0a6c9ab534cc9022753eb637782eecc7",
+      "default_speaker": {
+        "target_name": "கென்போ சோடார்க்யேயின் போதனை",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "overlays": {
+        "speaker_target_badge": {
+          "path": "ta/overlays/speaker-target-badge.png",
+          "sha256": "20c2b8644b7ec9a51154707a4debcfd21ba433100701ee3ab2b7367f06a134b1",
+          "size": 33831,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 8606,
+          "source_template": "ta/02-speaker.setting",
+          "source_template_sha256": "b8e3135adbed620f7eec39da992b65a0f632e80e2bcfe624a3d8e14180eceb6f"
+        },
+        "course_corner_only": {
+          "path": "ta/overlays/course-corner-only.png",
+          "sha256": "ed89247981326e785bece19ab6b7c7109b5557a77b45cef108e1e6708a609cb6",
+          "size": 21534,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1652,
+            980,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 4190,
+          "source_template": "ta/course/01-corner-only.setting",
+          "source_template_sha256": "91c6383ef5d68cfb943f358af0a6b7e5cc2a13f69ca5f73b0427c820f831c43d"
+        },
+        "course_speaker_chinese_badge": {
+          "path": "ta/overlays/course-speaker-chinese-badge.png",
+          "sha256": "c8201bc2a019f51906d1d1f0e8db6c0e1f1ea73ea0f0b207cd9fe366dd8a39e9",
+          "size": 31761,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 8275,
+          "source_template": "ta/course/02-speaker-chinese-badge.setting",
+          "source_template_sha256": "515f5e2d4f4a61f96c9fb95a668c3b6b277cb5650b2dab1a34f99bb2f3422e40"
+        },
+        "corner_target": {
+          "path": "ta/overlays/corner-target.png",
+          "sha256": "ed89247981326e785bece19ab6b7c7109b5557a77b45cef108e1e6708a609cb6",
+          "size": 21534,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1652,
+            980,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 4190,
+          "source_template": "ta/04-corner-badge.setting",
+          "source_template_sha256": "0a3920885570838af5857fbe1fcb436c7807b6c99175c358d5d8ca9166c66bd2"
+        },
+        "corner_chinese": {
+          "path": "ta/overlays/corner-chinese.png",
+          "sha256": "e868061f01e58a0b6be52da928ff9e83ec474c4807b520ac87a3980a0c9082dd",
+          "size": 19220,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1682,
+            999,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 3859,
+          "source_template": "ta/05-chinese-corner-badge.setting",
+          "source_template_sha256": "a1c013c1ace757741f92dd0a622b67e91d102cd64826c7db7914bbaf1cfe8963"
+        }
+      }
+    },
+    "tr": {
+      "language": "土耳其语",
+      "base_pack_sha256": "ece5503e396417a736fedd99466b300bf1ee501fafc8fadaab08c4c460fa636d",
+      "default_speaker": {
+        "target_name": "Khenpo Sodargye anlatıyor",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "overlays": {
+        "speaker_target_badge": {
+          "path": "tr/overlays/speaker-target-badge.png",
+          "sha256": "3acaffe36edd2f444f655b783545830cd43c9e58dab00b67fb416b464201dec3",
+          "size": 54337,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 8754,
+          "source_template": "tr/02-speaker.setting",
+          "source_template_sha256": "22d69401415f00652676d5accd8a3dadd987a473afb29bd051b77162cf4dca2c"
+        },
+        "course_corner_only": {
+          "path": "tr/overlays/course-corner-only.png",
+          "sha256": "cd1bb0bb293dca411651c34f59027bb41fc167d0bc0c77d66b81b69cccedaf43",
+          "size": 38621,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1721,
+            988,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 5173,
+          "source_template": "tr/course/01-corner-only.setting",
+          "source_template_sha256": "e19788ab7221376ab7b19628d307319bbd8464e12b7088e9202c4032f93e2e03"
+        },
+        "course_speaker_chinese_badge": {
+          "path": "tr/overlays/course-speaker-chinese-badge.png",
+          "sha256": "5fae89744fd2e025883200dfa2af176955699b78cc2ac76f355ae398f2e0c83c",
+          "size": 30528,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 7440,
+          "source_template": "tr/course/02-speaker-chinese-badge.setting",
+          "source_template_sha256": "c5ffee42c6b16c10bf0790e00b21ba89224804d991a12670aa3489f7cf797286"
+        },
+        "corner_target": {
+          "path": "tr/overlays/corner-target.png",
+          "sha256": "cd1bb0bb293dca411651c34f59027bb41fc167d0bc0c77d66b81b69cccedaf43",
+          "size": 38621,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1721,
+            988,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 5173,
+          "source_template": "tr/04-corner-badge.setting",
+          "source_template_sha256": "0cd9299856bb7eb8bfa214afc0261d03aba1f66185e7af914ccfbfdbd552b7c2"
+        },
+        "corner_chinese": {
+          "path": "tr/overlays/corner-chinese.png",
+          "sha256": "e868061f01e58a0b6be52da928ff9e83ec474c4807b520ac87a3980a0c9082dd",
+          "size": 19220,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1682,
+            999,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 3859,
+          "source_template": "tr/05-chinese-corner-badge.setting",
+          "source_template_sha256": "4945cfeaba0adbb4674629cf6585da8d82998dbed1713ed06c89e1fcb415f6ff"
+        }
+      }
+    },
+    "uk": {
+      "language": "乌克兰语",
+      "base_pack_sha256": "8ee4b725b476322c789f28901399e8d4fb7542f7bca5f087a6732b20c32257d3",
+      "default_speaker": {
+        "target_name": "Навчає Кхенпо Содарг'є",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "overlays": {
+        "speaker_target_badge": {
+          "path": "uk/overlays/speaker-target-badge.png",
+          "sha256": "1269a55f6c129af9dd08dfd7803a0a8f9ab487a5282e97bf04a8f50c43142068",
+          "size": 28579,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 6307,
+          "source_template": "uk/02-speaker.setting",
+          "source_template_sha256": "943579ed2fe6ecd8d5e6f98784e7d8274c465127a8a5d495ba8ae422ce8a5c6a"
+        },
+        "course_corner_only": {
+          "path": "uk/overlays/course-corner-only.png",
+          "sha256": "5adc9e83f0cdb6c9391ee113c5eebe6c2f539ffc5ad63a1180a3dba75495f73f",
+          "size": 18420,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1721,
+            983,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 2972,
+          "source_template": "uk/course/01-corner-only.setting",
+          "source_template_sha256": "26df5e81b18e731603a07812739b0cb8f13315a4dc097f78741a716e197a209e"
+        },
+        "course_speaker_chinese_badge": {
+          "path": "uk/overlays/course-speaker-chinese-badge.png",
+          "sha256": "14e32f7231b623e9c45079dc8e468bf386c887fc85b6c75c0c8e614ba9b2744b",
+          "size": 29402,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 7194,
+          "source_template": "uk/course/02-speaker-chinese-badge.setting",
+          "source_template_sha256": "9553ceaea1fbc0032b7814817e8de8df05557fe4c3cf32a97c463aabe37a711e"
+        },
+        "corner_target": {
+          "path": "uk/overlays/corner-target.png",
+          "sha256": "5adc9e83f0cdb6c9391ee113c5eebe6c2f539ffc5ad63a1180a3dba75495f73f",
+          "size": 18420,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1721,
+            983,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 2972,
+          "source_template": "uk/04-corner-badge.setting",
+          "source_template_sha256": "27008a278711c2fc993498eac3ea481ce470beeb135209ab48b982149b2ddbc2"
+        },
+        "corner_chinese": {
+          "path": "uk/overlays/corner-chinese.png",
+          "sha256": "e868061f01e58a0b6be52da928ff9e83ec474c4807b520ac87a3980a0c9082dd",
+          "size": 19220,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1682,
+            999,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 3859,
+          "source_template": "uk/05-chinese-corner-badge.setting",
+          "source_template_sha256": "9371a024a84fd7189309534988f27c01242b55406db2e4ab442e379c1aa12fd2"
+        }
+      }
+    },
+    "it": {
+      "language": "意大利语",
+      "base_pack_sha256": "73a827b86e08f8bce3e6130292e1ae13b427c7fce41ccb7115f03126719511ea",
+      "default_speaker": {
+        "target_name": "Lezione di Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "overlays": {
+        "speaker_target_badge": {
+          "path": "it/overlays/speaker-target-badge.png",
+          "sha256": "2c42662f4a378695c079d3c1ec3cbba86e65edb76505757363a4ab9acd214cd2",
+          "size": 52015,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 8416,
+          "source_template": "it/02-speaker.setting",
+          "source_template_sha256": "6bf5e81a4238130828a6e08add92dfbe8f50f9bcf7ab1cf3c26bfc85364c4b6e"
+        },
+        "course_corner_only": {
+          "path": "it/overlays/course-corner-only.png",
+          "sha256": "4f267cf008070453b25c38ed184de8de9fbb57b8dfc1a4de4200b9a57e623acc",
+          "size": 36626,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1721,
+            988,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 4771,
+          "source_template": "it/course/01-corner-only.setting",
+          "source_template_sha256": "08541dfe7ab5e94814f0ee4d3c69602cd1375b8d962c020bf366f887543815af"
+        },
+        "course_speaker_chinese_badge": {
+          "path": "it/overlays/course-speaker-chinese-badge.png",
+          "sha256": "a22e9700867ed07b38e7b758f4bd48e299f1b0f44c44dbdcc71cd78bfe1e9c5f",
+          "size": 30414,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 7504,
+          "source_template": "it/course/02-speaker-chinese-badge.setting",
+          "source_template_sha256": "760130cd81008269b67430e63ca671ddbd10fea9547e94858822e63f3c5f1e95"
+        },
+        "corner_target": {
+          "path": "it/overlays/corner-target.png",
+          "sha256": "4f267cf008070453b25c38ed184de8de9fbb57b8dfc1a4de4200b9a57e623acc",
+          "size": 36626,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1721,
+            988,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 4771,
+          "source_template": "it/04-corner-badge.setting",
+          "source_template_sha256": "339ffc9ec2455c22fe3da7f4f45582f7b5fd979fbfa851a99c614f084ff2b639"
+        },
+        "corner_chinese": {
+          "path": "it/overlays/corner-chinese.png",
+          "sha256": "e868061f01e58a0b6be52da928ff9e83ec474c4807b520ac87a3980a0c9082dd",
+          "size": 19220,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1682,
+            999,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 3859,
+          "source_template": "it/05-chinese-corner-badge.setting",
+          "source_template_sha256": "dcd15887247bc2a086b66d66e080dabf29104cddff451fb6775dfac2b689b2ab"
+        }
+      }
+    },
+    "id": {
+      "language": "印尼语",
+      "base_pack_sha256": "39f7e90f60bb439c8d9f6edc9bb80ecd80ff46f322898f29db34fef0f559ed52",
+      "default_speaker": {
+        "target_name": "Ceramah oleh Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "overlays": {
+        "speaker_target_badge": {
+          "path": "id/overlays/speaker-target-badge.png",
+          "sha256": "2704f21ce134b806ee9b9013017ccca56df14fdeefe3a38281013fa4959fe016",
+          "size": 29255,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 6418,
+          "source_template": "id/02-speaker.setting",
+          "source_template_sha256": "5dbf13cbee2b311aaf21c45d02a6bc9ddf5185353dcf08020e53fa151e338174"
+        },
+        "course_corner_only": {
+          "path": "id/overlays/course-corner-only.png",
+          "sha256": "eb22a1e6ec77d717f52621277e9280999653378ed654bfbde182c7a1b0692abf",
+          "size": 18197,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1726,
+            983,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 2758,
+          "source_template": "id/course/01-corner-only.setting",
+          "source_template_sha256": "15350e1457b2998b73d2950d885538b5aa9aba5f61c799db04e9ab1a2d426e3b"
+        },
+        "course_speaker_chinese_badge": {
+          "path": "id/overlays/course-speaker-chinese-badge.png",
+          "sha256": "91fdb8f821b86a262c4d4395011fece360498d7ff4435d6dee3c0ab786bd04c5",
+          "size": 30616,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 7519,
+          "source_template": "id/course/02-speaker-chinese-badge.setting",
+          "source_template_sha256": "e6956e2ccba84cc72ff9342469a6aa09f2f48579618b74e1ad1eba7746f27802"
+        },
+        "corner_target": {
+          "path": "id/overlays/corner-target.png",
+          "sha256": "eb22a1e6ec77d717f52621277e9280999653378ed654bfbde182c7a1b0692abf",
+          "size": 18197,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1726,
+            983,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 2758,
+          "source_template": "id/04-corner-badge.setting",
+          "source_template_sha256": "16bc0cf41a02a70ef1dcdef064fa1376d9de2d5eba4a7541d818261efd307b6f"
+        },
+        "corner_chinese": {
+          "path": "id/overlays/corner-chinese.png",
+          "sha256": "e868061f01e58a0b6be52da928ff9e83ec474c4807b520ac87a3980a0c9082dd",
+          "size": 19220,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1682,
+            999,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 3859,
+          "source_template": "id/05-chinese-corner-badge.setting",
+          "source_template_sha256": "0defb60d541b72d174d49ba8654d726f2350863d036e8bf8ca2afb6aadf66ad9"
+        }
+      }
+    },
+    "he": {
+      "language": "希伯来语",
+      "base_pack_sha256": "246d64a4226acde1fd531727aaf197f93effc5e10cb7c6151deac12db62f68d8",
+      "default_speaker": {
+        "target_name": "שיעור מפי קנפו סודרגייה",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "overlays": {
+        "speaker_target_badge": {
+          "path": "he/overlays/speaker-target-badge.png",
+          "sha256": "6f2d4f2f925b901377ec2d9f12bab6723539020b6f80a7ca0f64cd5e16d0d72c",
+          "size": 52182,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1917,
+            1075
+          ],
+          "semi_alpha_pixels": 17094,
+          "source_template": "he/02-speaker.setting",
+          "source_template_sha256": "d3daa6577430b2e4dda55e3fa3ed5220230671194d24a3298bef59b9935517a9"
+        },
+        "course_corner_only": {
+          "path": "he/overlays/course-corner-only.png",
+          "sha256": "72a8aecb48febd51048a3908447775a0d4bc7063635dce33e356ff459e2f234f",
+          "size": 38387,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1716,
+            987,
+            1917,
+            1075
+          ],
+          "semi_alpha_pixels": 13306,
+          "source_template": "he/course/01-corner-only.setting",
+          "source_template_sha256": "880c9e9680a165ff64688ea23492bd0b92bbb2cc295d0f22ee792ad0f7cc27c0"
+        },
+        "course_speaker_chinese_badge": {
+          "path": "he/overlays/course-speaker-chinese-badge.png",
+          "sha256": "40ecc422ca5cd5a967cd7dbbd3c2fc35229156aa7b6ae3d50ab8c9c6be44cf61",
+          "size": 30576,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 7647,
+          "source_template": "he/course/02-speaker-chinese-badge.setting",
+          "source_template_sha256": "5d7a8fdc5ee90f8e7850aa6021f43152dee747d2a314111fc10fbff552c8fd9c"
+        },
+        "corner_target": {
+          "path": "he/overlays/corner-target.png",
+          "sha256": "72a8aecb48febd51048a3908447775a0d4bc7063635dce33e356ff459e2f234f",
+          "size": 38387,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1716,
+            987,
+            1917,
+            1075
+          ],
+          "semi_alpha_pixels": 13306,
+          "source_template": "he/04-corner-badge.setting",
+          "source_template_sha256": "02b167937fb909c054426278cdd2c2f6572c5f069e361a1be9fe93737c75955c"
+        },
+        "corner_chinese": {
+          "path": "he/overlays/corner-chinese.png",
+          "sha256": "e868061f01e58a0b6be52da928ff9e83ec474c4807b520ac87a3980a0c9082dd",
+          "size": 19220,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1682,
+            999,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 3859,
+          "source_template": "he/05-chinese-corner-badge.setting",
+          "source_template_sha256": "2b44d28eb0aab11c74332ca85b4e57fcf7aa4e10315644ec8fbbf5969377f4e1"
+        }
+      }
+    },
+    "fr": {
+      "language": "法语",
+      "base_pack_sha256": "72ea4d3c51d3c82458dcb4b1a249575afb5ea9a8ffb54889d0dfc3af6b4c9299",
+      "default_speaker": {
+        "target_name": "Enseigné par Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "overlays": {
+        "speaker_target_badge": {
+          "path": "fr/overlays/speaker-target-badge.png",
+          "sha256": "2746aa31758bb759db31eb8a519f4893cef830cc3b5d078c5931ff22389484fb",
+          "size": 49039,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 7992,
+          "source_template": "fr/02-speaker.setting",
+          "source_template_sha256": "2413424317ba0312468da3149657f33dd820cd505ed4ef2e347b61906a7ca82e"
+        },
+        "course_corner_only": {
+          "path": "fr/overlays/course-corner-only.png",
+          "sha256": "c136e29e0e2960b2970850afd9941437ac35cce3285cf3cbf4ed09861d66c0a1",
+          "size": 32439,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1749,
+            988,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 4119,
+          "source_template": "fr/course/01-corner-only.setting",
+          "source_template_sha256": "6bea9cd80c726fb96b21976e9a20d83f8b1f6a4c1a2f8d3abca2708c47cad8e6"
+        },
+        "course_speaker_chinese_badge": {
+          "path": "fr/overlays/course-speaker-chinese-badge.png",
+          "sha256": "71d3bba28359933ef49d466632332c7446e0b327baaf697e7479056eef4afba1",
+          "size": 31213,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 7732,
+          "source_template": "fr/course/02-speaker-chinese-badge.setting",
+          "source_template_sha256": "0749bf280bed770fd577f24953e011f8ff155caec0203869026d4ab8bafb31c3"
+        },
+        "corner_target": {
+          "path": "fr/overlays/corner-target.png",
+          "sha256": "c136e29e0e2960b2970850afd9941437ac35cce3285cf3cbf4ed09861d66c0a1",
+          "size": 32439,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1749,
+            988,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 4119,
+          "source_template": "fr/04-corner-badge.setting",
+          "source_template_sha256": "a96a80416c4e7d804e36da35bf9951940f1a63afd8a0b9b91ca55dc4d53d5b15"
+        },
+        "corner_chinese": {
+          "path": "fr/overlays/corner-chinese.png",
+          "sha256": "e868061f01e58a0b6be52da928ff9e83ec474c4807b520ac87a3980a0c9082dd",
+          "size": 19220,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1682,
+            999,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 3859,
+          "source_template": "fr/05-chinese-corner-badge.setting",
+          "source_template_sha256": "8abd29040948ddf8e1f419507f6b906d38246863b51f443c22a46b4d73cbbd43"
+        }
+      }
+    },
+    "mg": {
+      "language": "马达加斯加语",
+      "base_pack_sha256": "bbb0c32e94b33934e2945758d792b6ac16d9a9cee9452416375ec5c014bd8513",
+      "default_speaker": {
+        "target_name": "Fampianaran’i Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "overlays": {
+        "speaker_target_badge": {
+          "path": "mg/overlays/speaker-target-badge.png",
+          "sha256": "0c22b6488d1e84c2c7f0aa0a98d9a0d3731f0fcb6ea6affcccc8f6e640b41069",
+          "size": 31937,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 7247,
+          "source_template": "mg/02-speaker.setting",
+          "source_template_sha256": "7a62e872b93ac30d5d8597c50c5ad58f20e1e52e1c618b6d06ae103613cd56f0"
+        },
+        "course_corner_only": {
+          "path": "mg/overlays/course-corner-only.png",
+          "sha256": "90bd67afb53644164caea39b6fb131cb496dca81e30b186af9e3abe5e47b4be5",
+          "size": 20834,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1695,
+            983,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 3284,
+          "source_template": "mg/course/01-corner-only.setting",
+          "source_template_sha256": "13e08459a6cc311a415c337016d19051e08ad434f43b2e8cde57b93cf15662b5"
+        },
+        "course_speaker_chinese_badge": {
+          "path": "mg/overlays/course-speaker-chinese-badge.png",
+          "sha256": "009d1c6028209c0a5ea09ec1f2c77edd4abd5eb23589aa08653c0c722b356475",
+          "size": 31271,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            21,
+            733,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 7822,
+          "source_template": "mg/course/02-speaker-chinese-badge.setting",
+          "source_template_sha256": "97423f02e4a9dcdf4e78dee67a4dbd617383c96e293de34911b781eba906dd42"
+        },
+        "corner_target": {
+          "path": "mg/overlays/corner-target.png",
+          "sha256": "90bd67afb53644164caea39b6fb131cb496dca81e30b186af9e3abe5e47b4be5",
+          "size": 20834,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1695,
+            983,
+            1904,
+            1067
+          ],
+          "semi_alpha_pixels": 3284,
+          "source_template": "mg/04-corner-badge.setting",
+          "source_template_sha256": "41c5523e1dd1bc5a89e692fb33540350e7fa7a82e940d1022c968a196c65a13b"
+        },
+        "corner_chinese": {
+          "path": "mg/overlays/corner-chinese.png",
+          "sha256": "e868061f01e58a0b6be52da928ff9e83ec474c4807b520ac87a3980a0c9082dd",
+          "size": 19220,
+          "raster": [
+            1920,
+            1080
+          ],
+          "mode": "RGBA",
+          "bbox": [
+            1682,
+            999,
+            1899,
+            1064
+          ],
+          "semi_alpha_pixels": 3859,
+          "source_template": "mg/05-chinese-corner-badge.setting",
+          "source_template_sha256": "f2d12d788e8fd436f5f536e29787abd032146509a40baec8e1c8ce1136915ebd"
+        }
+      }
+    }
+  },
+  "speaker_chinese_line": {
+    "text": "索达吉堪布宣讲",
+    "source": "ta/overlays/speaker-target-badge.png",
+    "tracking": 1,
+    "rgba_sha256": "79aab54b4c736230c8b9d1a45f71b298540affebeb8791b556db8a6a70b77d3d",
+    "box": [
+      43,
+      774,
+      640,
+      806
+    ],
+    "visible_width_px": 187
+  },
+  "tamil_speaker_line": {
+    "text": "கென்போ சோடார்க்யேயின் போதனை",
+    "rgba_sha256": "43a6ac56112c3855d9d43a0c7d5a54080fbd4dd57b8449cdb3dbaf8c6aa0553d",
+    "box": [
+      43,
+      700,
+      640,
+      774
+    ],
+    "visible_width_px": 522,
+    "word_gap_px": 11,
+    "cluster_gap_reduction_px": 4
+  }
+}

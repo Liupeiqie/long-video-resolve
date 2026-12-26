@@ -1,0 +1,747 @@
+{
+  "schema": 1,
+  "revision": "20261203-rc19-venue-natural-spacing-v1",
+  "locale": "tr",
+  "status": "resolve-tested-template-module",
+  "layout": "33-compact-20261202",
+  "policy": "native-33-compact-v2",
+  "layout_constraints_sha256": "a4ac1a3e656009da658e930eb677bcd6de2dbd644c96db2dd06a33a008b17c6a",
+  "recipe_sha256": "11b0f6d45d7947c080de18426235e2f582506d4167c447968c0f2504c8ea3704",
+  "environment": {
+    "machine_fingerprint": "c339f96024244935f2f7a8befe668df48d2ed2fa245da63713415bbed4e6ad5d",
+    "system": "Darwin",
+    "release": "25.5.0",
+    "architecture": "arm64",
+    "resolve_app_version": "21.2.00006",
+    "resolve_sdk_version": "21.2.0.6",
+    "font_manifest_sha256": "c00188e818f74ba8af67bd4b87518a4fb477850f5a8bf175e88d75f943b4ec0e"
+  },
+  "technical_validation_only": true,
+  "technical_fixture_is_course_approval": false,
+  "measured_native_saved_reopened": true,
+  "baked_template_final_native_verified": true,
+  "native_saved_reopened": true,
+  "template_hashes": {
+    "target_course": {
+      "path": "01-target_course.setting",
+      "sha256": "763b40cbed187328bc8cb0d96bbb0c9e017fa8ed1d2ef051a3eac70d34d7d0d8"
+    },
+    "speaker": {
+      "path": "02-speaker.setting",
+      "sha256": "22d69401415f00652676d5accd8a3dadd987a473afb29bd051b77162cf4dca2c"
+    },
+    "chinese_course": {
+      "path": "03-chinese_course.setting",
+      "sha256": "f4f40d788a2eb188adcd5b581c525f7f70dc16cb5141aba0559dd20e4ed006ee"
+    }
+  },
+  "components": [
+    {
+      "kind": "target_course",
+      "technical_fixture_only": false,
+      "evidence_scope": "technical-template-validation-only",
+      "sample_origin": "existing-reference-sample",
+      "sample_text": {
+        "topic": "Neyle meşgulsünüz?",
+        "venue": "BSA · New York, ABD",
+        "date": "19 Kasım 2017"
+      },
+      "course_approved": false,
+      "source_template": {
+        "path": "history/left-before-compact-20261202/01-target_course.setting",
+        "sha256": "93b7c6bb8f28685172d65b2b9416e9aec13aa9ca01e5f6cdd20bdd6896415469"
+      },
+      "baked_template": {
+        "path": "01-target_course.setting",
+        "sha256": "763b40cbed187328bc8cb0d96bbb0c9e017fa8ed1d2ef051a3eac70d34d7d0d8"
+      },
+      "native_comp": {
+        "path": "native-left-20261202/01-target_course-technical.comp",
+        "sha256": "792ad3fb427f441a895694733cf7b932f6297199969dcf16b8a3cb2f3570582c"
+      },
+      "preview": {
+        "path": "native-left-20261202/01-target_course-technical.png",
+        "sha256": "23a8eb906e5925e0fc1a440b1cbeb9329072a19cb734cf7d271923f46b1bffe1"
+      },
+      "native_fit": {
+        "policy": "native-33-compact-v2",
+        "kind": "target_course",
+        "before": [
+          [
+            48,
+            709,
+            412,
+            747
+          ],
+          [
+            49,
+            774,
+            289,
+            799
+          ],
+          [
+            412,
+            774,
+            579,
+            796
+          ]
+        ],
+        "rows": [
+          [
+            50,
+            730,
+            477,
+            766
+          ],
+          [
+            50,
+            780,
+            477,
+            803
+          ]
+        ],
+        "width_px": 427,
+        "styles": {
+          "topic": {
+            "font": "Arial",
+            "style": "Bold",
+            "size": 0.02673234864121087,
+            "tracking": 1.0738636363636365,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.025000000000000005,
+            "center_y": 0.312037037037037
+          },
+          "venue": {
+            "font": "Arial",
+            "style": "Regular",
+            "size": 0.018155157715260016,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.025520833333333336,
+            "center_y": 0.26944444444444443
+          },
+          "date": {
+            "font": "Arial",
+            "style": "Regular",
+            "size": 0.018155157715260016,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.16145833333333331,
+            "center_y": 0.26666666666666666
+          }
+        },
+        "wraps": {},
+        "bar": {
+          "center_x": 0.0140625,
+          "center_y": 0.29027777777777775,
+          "height": 0.0787037037037037
+        },
+        "fonts_sizes_preserved": true,
+        "metadata_alignment": {
+          "venue": [
+            50,
+            780,
+            288,
+            803
+          ],
+          "date": [
+            312,
+            783,
+            477,
+            803
+          ],
+          "gap_px": 24,
+          "glyph_bottom_difference_px": 0,
+          "same_size": true
+        },
+        "spacing_adjustments": [
+          {
+            "role": "topic",
+            "natural_width_px": 362,
+            "requested_width_px": 427,
+            "actual_width_px": 427,
+            "tracking_before": 1.0,
+            "tracking_after": 1.0738636363636365,
+            "unmatched_width_px": 0
+          },
+          {
+            "role": "venue",
+            "natural_width_px": 238,
+            "requested_width_px": 238,
+            "actual_width_px": 238,
+            "tracking_before": 1.0,
+            "tracking_after": 1.0,
+            "unmatched_width_px": 0
+          }
+        ],
+        "right_edge_difference_px": 0,
+        "left_edge_difference_px": 0,
+        "alignment_measurement": {
+          "left_edges_px": [
+            50,
+            50
+          ],
+          "right_edges_px": [
+            477,
+            477
+          ],
+          "left_difference_px": 0,
+          "right_difference_px": 0,
+          "max_edge_delta_px": 1,
+          "passed": true
+        },
+        "alignment_geometry_passed": true,
+        "alignment_passed": true,
+        "alignment_status": "aligned",
+        "scope": "native glyph geometry; final rendered pixel and subtitle collision checks required"
+      },
+      "native_left_boxes": [
+        [
+          50,
+          730,
+          477,
+          766
+        ],
+        [
+          50,
+          780,
+          288,
+          803
+        ],
+        [
+          312,
+          783,
+          477,
+          803
+        ]
+      ],
+      "pixel_edges": {
+        "visible_fill_x": [
+          [
+            50,
+            477
+          ],
+          [
+            50,
+            477
+          ]
+        ],
+        "left_difference_px": 0,
+        "right_difference_px": 0,
+        "fill_threshold": 32
+      },
+      "measurement_saved_reopened": true,
+      "rendered_alignment_passed": true,
+      "baked_template_final_readback": "pending",
+      "body_same_screen": null
+    },
+    {
+      "kind": "speaker",
+      "technical_fixture_only": true,
+      "evidence_scope": "technical-template-validation-only",
+      "sample_origin": "new-layout-technical-fixture",
+      "sample_text": {
+        "target_name": "Khenpo Sodargye",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "course_approved": false,
+      "source_template": {
+        "path": "history/left-before-compact-20261202/02-speaker.setting",
+        "sha256": "06cb86c80b9035b63c2f27ff4595f260ff0f09d57d334e869bcac5ec8297794d"
+      },
+      "baked_template": {
+        "path": "02-speaker.setting",
+        "sha256": "22d69401415f00652676d5accd8a3dadd987a473afb29bd051b77162cf4dca2c"
+      },
+      "native_comp": {
+        "path": "native-left-20261202/02-speaker-technical.comp",
+        "sha256": "ccd24ab881821f0608dbf1ab6588da0d314163436a3e965e7f5f9c868466db98"
+      },
+      "preview": {
+        "path": "native-left-20261202/02-speaker-technical.png",
+        "sha256": "864092dc4a53e69962249454d7d31d9059292e4947ef067b62ed96880b89ebf4"
+      },
+      "native_fit": {
+        "policy": "native-33-compact-v2",
+        "kind": "speaker",
+        "before": [
+          [
+            45,
+            712,
+            272,
+            739
+          ],
+          [
+            45,
+            774,
+            235,
+            803
+          ]
+        ],
+        "rows": [
+          [
+            50,
+            739,
+            275,
+            764
+          ],
+          [
+            50,
+            776,
+            274,
+            803
+          ]
+        ],
+        "width_px": 225,
+        "styles": {
+          "target_name": {
+            "font": "Arial",
+            "style": "Bold",
+            "size": 0.019230769230769232,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.025520833333333336,
+            "center_y": 0.3074074074074074
+          },
+          "chinese_name": {
+            "font": "Microsoft YaHei",
+            "style": "Light",
+            "size": 0.023344878671775184,
+            "tracking": 1.1321428571428573,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.026041666666666668,
+            "center_y": 0.26944444444444443
+          }
+        },
+        "wraps": {},
+        "bar": {
+          "center_x": 0.0140625,
+          "center_y": 0.2861111111111111,
+          "height": 0.07037037037037037
+        },
+        "fonts_sizes_preserved": true,
+        "metadata_alignment": null,
+        "spacing_adjustments": [
+          {
+            "role": "target_name",
+            "natural_width_px": 225,
+            "requested_width_px": 225,
+            "actual_width_px": 225,
+            "tracking_before": 1.0,
+            "tracking_after": 1.0,
+            "unmatched_width_px": 0
+          },
+          {
+            "role": "chinese_name",
+            "natural_width_px": 188,
+            "requested_width_px": 225,
+            "actual_width_px": 224,
+            "tracking_before": 1.0,
+            "tracking_after": 1.1321428571428573,
+            "unmatched_width_px": 1.0
+          }
+        ],
+        "right_edge_difference_px": 1,
+        "left_edge_difference_px": 0,
+        "alignment_measurement": {
+          "left_edges_px": [
+            50,
+            50
+          ],
+          "right_edges_px": [
+            275,
+            274
+          ],
+          "left_difference_px": 0,
+          "right_difference_px": 1,
+          "max_edge_delta_px": 1,
+          "passed": true
+        },
+        "alignment_geometry_passed": true,
+        "alignment_passed": true,
+        "alignment_status": "aligned",
+        "scope": "native glyph geometry; final rendered pixel and subtitle collision checks required"
+      },
+      "native_left_boxes": [
+        [
+          50,
+          739,
+          275,
+          764
+        ],
+        [
+          50,
+          776,
+          274,
+          803
+        ]
+      ],
+      "pixel_edges": {
+        "visible_fill_x": [
+          [
+            51,
+            275
+          ],
+          [
+            51,
+            274
+          ]
+        ],
+        "left_difference_px": 0,
+        "right_difference_px": 1,
+        "fill_threshold": 32
+      },
+      "measurement_saved_reopened": true,
+      "rendered_alignment_passed": true,
+      "baked_template_final_readback": "pending",
+      "body_same_screen": null
+    },
+    {
+      "kind": "chinese_course",
+      "technical_fixture_only": true,
+      "evidence_scope": "technical-template-validation-only",
+      "sample_origin": "new-layout-technical-fixture",
+      "sample_text": {
+        "topic": "现代社会的专注与禅修",
+        "venue": "耶鲁大学",
+        "date": "2014/11/12"
+      },
+      "course_approved": false,
+      "source_template": {
+        "path": "history/left-before-compact-20261202/03-chinese_course.setting",
+        "sha256": "b433544df27facba2b0b789002d428958974b6046a8d985cf60078d333008e36"
+      },
+      "baked_template": {
+        "path": "03-chinese_course.setting",
+        "sha256": "366b2b11283fd24bd374e6d4d11928394120531d38d810be4d90adb2c3a604bb"
+      },
+      "native_comp": {
+        "path": "native-left-20261202/03-chinese_course-technical.comp",
+        "sha256": "0e4dc78505fee0481551e9f6ed339366419ed21aabc6c648ff8366014050204f"
+      },
+      "preview": {
+        "path": "native-left-20261202/03-chinese_course-technical.png",
+        "sha256": "456bf6fab591f436e02c6b7178e2b49f7c76ad08721d4f9ff412ea35aa01d3ae"
+      },
+      "native_fit": {
+        "policy": "native-33-compact-v2",
+        "kind": "chinese_course",
+        "before": [
+          [
+            50,
+            712,
+            384,
+            747
+          ],
+          [
+            50,
+            774,
+            148,
+            800
+          ],
+          [
+            273,
+            775,
+            383,
+            800
+          ]
+        ],
+        "rows": [
+          [
+            50,
+            732,
+            382,
+            765
+          ],
+          [
+            50,
+            779,
+            381,
+            803
+          ]
+        ],
+        "width_px": 332,
+        "styles": {
+          "topic": {
+            "font": "Microsoft YaHei",
+            "style": "Regular",
+            "size": 0.02852142857142857,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.026041666666666668,
+            "center_y": 0.3074074074074074
+          },
+          "venue": {
+            "font": "Microsoft YaHei",
+            "style": "Light",
+            "size": 0.020923076923076954,
+            "tracking": 1.5200000000000002,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.026041666666666668,
+            "center_y": 0.26851851851851855
+          },
+          "date": {
+            "font": "Microsoft YaHei",
+            "style": "Light",
+            "size": 0.020923076923076954,
+            "tracking": 1.0,
+            "word_spacing": 1.0,
+            "h_justify": 0.0,
+            "center_x": 0.1416666666666667,
+            "center_y": 0.26851851851851855
+          }
+        },
+        "wraps": {},
+        "bar": {
+          "center_x": 0.0140625,
+          "center_y": 0.28935185185185186,
+          "height": 0.07685185185185185
+        },
+        "fonts_sizes_preserved": true,
+        "metadata_alignment": {
+          "venue": [
+            50,
+            779,
+            209,
+            803
+          ],
+          "date": [
+            273,
+            780,
+            381,
+            803
+          ],
+          "gap_px": 64,
+          "glyph_bottom_difference_px": 0,
+          "same_size": true
+        },
+        "spacing_adjustments": [
+          {
+            "role": "topic",
+            "natural_width_px": 332,
+            "requested_width_px": 332,
+            "actual_width_px": 332,
+            "tracking_before": 1.0,
+            "tracking_after": 1.0,
+            "unmatched_width_px": 0
+          },
+          {
+            "role": "venue",
+            "natural_width_px": 96,
+            "requested_width_px": 200,
+            "actual_width_px": 159,
+            "tracking_before": 1.0,
+            "tracking_after": 1.5200000000000002,
+            "unmatched_width_px": 41.0
+          }
+        ],
+        "right_edge_difference_px": 1,
+        "left_edge_difference_px": 0,
+        "alignment_measurement": {
+          "left_edges_px": [
+            50,
+            50
+          ],
+          "right_edges_px": [
+            382,
+            381
+          ],
+          "left_difference_px": 0,
+          "right_difference_px": 1,
+          "max_edge_delta_px": 1,
+          "passed": true
+        },
+        "alignment_geometry_passed": true,
+        "alignment_passed": true,
+        "alignment_status": "aligned",
+        "scope": "native glyph geometry; final rendered pixel and subtitle collision checks required"
+      },
+      "native_left_boxes": [
+        [
+          50,
+          732,
+          382,
+          765
+        ],
+        [
+          50,
+          779,
+          209,
+          803
+        ],
+        [
+          273,
+          780,
+          381,
+          803
+        ]
+      ],
+      "pixel_edges": {
+        "visible_fill_x": [
+          [
+            50,
+            382
+          ],
+          [
+            50,
+            381
+          ]
+        ],
+        "left_difference_px": 0,
+        "right_difference_px": 1,
+        "fill_threshold": 32
+      },
+      "measurement_saved_reopened": true,
+      "rendered_alignment_passed": true,
+      "baked_template_final_readback": "pending",
+      "body_same_screen": null
+    }
+  ],
+  "rejected_course_samples": [
+    {
+      "locale": "tr",
+      "kind": "speaker",
+      "sample_text": {
+        "target_name": "Khenpo Sodargye anlatıyor",
+        "chinese_name": "索达吉堪布宣讲"
+      },
+      "reason": "speaker 原生字形两端未对齐：外语讲者 [50, 394], 中文讲者 [50, 360]；左右缘差=[0, 34]px，允许≤1px。有限字距无法配齐时须提交相应审定短稿；保留原文、字体和字号，不自动截词、改名、缩字或拉伸。",
+      "course_approved": false
+    },
+    {
+      "locale": "tr",
+      "kind": "chinese_course",
+      "sample_text": {
+        "topic": "你在忙什么",
+        "venue": "美国纽约 BSA",
+        "date": "2017/11/19"
+      },
+      "reason": "chinese_course 原生字形两端未对齐：课程主题 [50, 323], 地点＋日期联合行 [50, 329]；左右缘差=[0, 6]px，允许≤1px。有限字距无法配齐时须提交相应审定短稿；保留原文、字体和字号，不自动截词、改名、缩字或拉伸。",
+      "course_approved": false
+    }
+  ],
+  "rejected_attempt_count": 2,
+  "rejected_unique_role_count": 2,
+  "global_rejected_attempt_count": 20,
+  "global_rejected_unique_role_count": 19,
+  "actual_course_timeline_5_1_2_verified": false,
+  "fixed_badges_unchanged": true,
+  "scope": "33 technical samples measured in this machine, saved and reopened. Baked neutral bytes require final native readback. Real course text and 5/1/2 scheduling are independently verified.",
+  "final_baked_native_readback": [
+    {
+      "locale": "tr",
+      "kind": "target_course",
+      "template_sha256": "763b40cbed187328bc8cb0d96bbb0c9e017fa8ed1d2ef051a3eac70d34d7d0d8",
+      "glyph_boxes": [
+        [
+          50,
+          730,
+          477,
+          766
+        ],
+        [
+          50,
+          780,
+          288,
+          803
+        ],
+        [
+          312,
+          783,
+          477,
+          803
+        ]
+      ],
+      "frames": [
+        2400,
+        2550
+      ],
+      "clip_id": "sample-d319555e5a14",
+      "native_composition_role_checked": true,
+      "native_output_checked": true,
+      "actual_comp_sha256": "792ad3fb427f441a895694733cf7b932f6297199969dcf16b8a3cb2f3570582c",
+      "native_comp": {
+        "path": "native-left-20261202/target_course-final.comp",
+        "sha256": "792ad3fb427f441a895694733cf7b932f6297199969dcf16b8a3cb2f3570582c"
+      },
+      "saved_reopened": true
+    },
+    {
+      "locale": "tr",
+      "kind": "speaker",
+      "template_sha256": "22d69401415f00652676d5accd8a3dadd987a473afb29bd051b77162cf4dca2c",
+      "glyph_boxes": [
+        [
+          50,
+          739,
+          275,
+          764
+        ],
+        [
+          50,
+          776,
+          274,
+          803
+        ]
+      ],
+      "frames": [
+        2600,
+        2750
+      ],
+      "clip_id": "sample-f4c439428839",
+      "native_composition_role_checked": true,
+      "native_output_checked": true,
+      "actual_comp_sha256": "ccd24ab881821f0608dbf1ab6588da0d314163436a3e965e7f5f9c868466db98",
+      "native_comp": {
+        "path": "native-left-20261202/speaker-final.comp",
+        "sha256": "ccd24ab881821f0608dbf1ab6588da0d314163436a3e965e7f5f9c868466db98"
+      },
+      "saved_reopened": true
+    },
+    {
+      "locale": "tr",
+      "kind": "chinese_course",
+      "template_sha256": "366b2b11283fd24bd374e6d4d11928394120531d38d810be4d90adb2c3a604bb",
+      "glyph_boxes": [
+        [
+          50,
+          732,
+          382,
+          765
+        ],
+        [
+          50,
+          779,
+          209,
+          803
+        ],
+        [
+          273,
+          780,
+          381,
+          803
+        ]
+      ],
+      "frames": [
+        2800,
+        2950
+      ],
+      "clip_id": "sample-e4a792546cbb",
+      "native_composition_role_checked": true,
+      "native_output_checked": true,
+      "actual_comp_sha256": "0e4dc78505fee0481551e9f6ed339366419ed21aabc6c648ff8366014050204f",
+      "native_comp": {
+        "path": "native-left-20261202/chinese_course-final.comp",
+        "sha256": "0e4dc78505fee0481551e9f6ed339366419ed21aabc6c648ff8366014050204f"
+      },
+      "saved_reopened": true
+    }
+  ]
+}

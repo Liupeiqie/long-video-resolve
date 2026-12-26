@@ -1,0 +1,11 @@
+Phosphate.ttc
+Original embedded font notices. Original product license applies.
+Bundled at user request 2026-12-02-15; this bundle does not grant additional font rights.
+SHA256: 5a41e3fd2fe555722aac02ef921dbc88e1c24ad86edbba5078b6c22d9a18df8b
+
+Face 0 / Phosphate-Inline
+Copyright © 2010 by International TypeFounders, Inc. All rights reserved.
+
+Face 1 / Phosphate-Solid
+Copyright © 2010 by International TypeFounders, Inc. All rights reserved.
+
