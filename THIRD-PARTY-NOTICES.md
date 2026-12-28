@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-This repository (`v1.0.0`) bundles or references the following third-party components.
+This repository (`v1.0.1`) bundles or references the following third-party components.
 
 ## 1. `@ffmpeg/core` (WebAssembly FFmpeg Core)
 

@@ -1,7 +1,7 @@
 {
   "name": "long-video-fine-edit-headless",
   "display_name": "headless精剪工程化",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "release_status": "stable-manual-delivery",
   "fine_edit_base_commit": "c9caa8b1ff6660fd87207038d22f1498db041b81",
   "observability_base_commit": "72b2a22fdb1479e33d709f848b9b7b12a8146b7e",
@@ -43,7 +43,7 @@
   "files": {
     ".gitattributes": "abbf2852f8934b1675fd13c2834bdd1b79bc8e55e1620c198576d941852fd34d",
     ".gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
-    "SKILL.md": "039e35b8e7fbdfef98da3a2ab700e95301a20296a058e186728e7ae590dc06a0",
+    "SKILL.md": "1e793955feefb904ccf021ec73a12be378efbb4f13667e362345bd0cd8b8de6a",
     "VENDOR_SYNC.json": "cddb063d0250c5c05d98cc4692ecfe43a27dcd1bd8cde128dc0972686bcffd34",
     "agents/openai.yaml": "98f5a76dcb520871fe6e85932224ea252b84375ba5f38f05fc591a80bdbaf648",
     "assets/core/ffmpeg-core.js": "b266ab5b952555881dd6310663986994a182acb2b7ff25cf10a25f7a37ac2b21",
@@ -118,7 +118,7 @@
     "scripts/benchmark.py": "70f565926e7096b221375802b0bb74762d74bd80817aa249cb453af8d9f09730",
     "scripts/build_packages.py": "6a915d45fa0d822d19ad544771cf677a12ec9c430e5cb2b54f4446c2b847ebed",
     "scripts/codex_trace.py": "8c4cef2ababae9d08ccb4da6bd9ee32147854493747b04f3fdc6576cb7372d48",
-    "scripts/environment_check.py": "42940c5b998792ebe494a76c8c88b5726a96d45b8951ed68605543c4cf8c86bf",
+    "scripts/environment_check.py": "6cfbd1c8b136f55e91f7862d02edd239638f8391b297a6397617ec34ddf49177",
     "scripts/export_editroom.py": "ba155381867892514bfeae8ef188a2c549fdb0b19b1830b8f543c4f0fb38fd98",
     "scripts/export_kdenlive.py": "fed3e256a25f8e789a1aadfb72b496ad1b001a8184b7321a89d69eea9b6bad2a",
     "scripts/fine_a1_balance.py": "c4eafc4b59ee50c7bd2a2ee45a425dab5f1b000c49f46395d6396a759c6d8b01",
@@ -134,7 +134,7 @@
     "scripts/fine_audience_handoff.py": "5ab3eaa2ee555698abbb2b96ec197a1017553e85d2036ae185ad9e4726a379a7",
     "scripts/fine_batch.py": "09c3995f7743b46bb84583090b25f316b036e57f846aa71a8509cb505d4e68c9",
     "scripts/fine_benchmark.py": "4b7bc726f1f1af86419c057adcfd74257540e42392d9d175a5a2ef5baf133e02",
-    "scripts/fine_body_headless.py": "92260d9836f8196e2cb16dc4f760e0d145fe12ab2b5d3a47324ee54b73fd62a5",
+    "scripts/fine_body_headless.py": "781ea520fc89d86e4737ca2c4c0d1f1b779f64d9fcad3012ef8cecd1dd1b5f28",
     "scripts/fine_caption_layout.py": "354e8a782630b5ccb7598061e9968997665e500906fa906ba4668fd05aa40977",
     "scripts/fine_cut_evidence.py": "d6de28df1d2ba0ffa6c0eeb0cc85ac5653426a7a45aff5a5ce51a75bb6967833",
     "scripts/fine_dedication_outro.py": "75f59a606fb999acbf80cb9e52cbfcbde8027474cd7443aedb3785e8f1b7c311",
@@ -150,7 +150,7 @@
     "scripts/fine_merged_groups.py": "02103efc7bdfeba96cf504e7463d44ae6a8dd45c75f3b8d3625c6afd65d0d7b4",
     "scripts/fine_native_a1.py": "42e4e21066959c4fe3376035bdcdfd277e95b751c1222a0939a8ab179bc37ce6",
     "scripts/fine_overlay.py": "7ee0b4b5fec38e46dc13d4ab519a0c04d238d0d568924c778919d1b85ed70197",
-    "scripts/fine_portable_titles.py": "30ed9455b8f48eff4952a921b2df8ae5fb63bc2ce33e5cdcffabd0058047a7bf",
+    "scripts/fine_portable_titles.py": "67631b13b703d9a52c2c7d183bf7068066e345911bc811efb5b544b570c20013",
     "scripts/fine_probe.py": "b8c82b16d01adf6107943ea532208990b6c4de75eb1b3c8e7a9e1d7d9e8a8739",
     "scripts/fine_probe_evidence.py": "8824dd46677cdd72e0bd217dad4bd07f4fddf6258b0116fc7f5871d6aa1cd91a",
     "scripts/fine_resolve_a1_curves.py": "97ff405cfab75983a75764e235e2ae24904cad5d8a54109c77ac1333a766b51e",
@@ -198,7 +198,7 @@
     "scripts/test_title_layout_dev17.py": "dbe3c934b1bd47c540e7b7b7fb4d6059dc0d5410cb805a45b35c49b415a497d1",
     "scripts/test_vendor_sync_and_handoff_notes.py": "11d5f68c8b2e31f9988eac6b5a219795ae888ca11866d688434f2f16de42d006",
     "scripts/test_video_fades.py": "17818ad96e0b9ddb4c7157158520942773c1a55889de10d6ac6572c804570837",
-    "vendor/long-video-resolve-fine-edit/PACKAGE.json": "156117576c750ad33650c257f36ba3d87c86547aa4ce77535a5ce6abbea700a6",
+    "vendor/long-video-resolve-fine-edit/PACKAGE.json": "d0715a8f85a7144d7819af61ba217e212a8087ae69b56fb5ab8cad2ced60a9ec",
     "vendor/long-video-resolve-fine-edit/SKILL.md": "1a46eb7fe33691e2c9e1a2506eb9b0d0f98cab578701b6aec97797af250699cf",
     "vendor/long-video-resolve-fine-edit/assets/category-template-index.json": "1104660784bada4be70cccb3f42d7e2d0d13cece112d48de57b072b207217f85",
     "vendor/long-video-resolve-fine-edit/assets/content-categories.json": "b7da3406b3cbcc67365ead5a2ff8e72cd5da4e1390a668a047b9a5a1fd26019b",
@@ -483,7 +483,7 @@
     "vendor/long-video-resolve-fine-edit/scripts/fine_title_effects.py": "75ab3fa89c9f4308fe62342d7fa988119cec29e059db020c67e959c084f646e7",
     "vendor/long-video-resolve-fine-edit/scripts/fine_title_import.py": "3a4e38db646667cd21db241d56d1e488a3a3a8ad7c2c731f64fa557c17a64bbf",
     "vendor/long-video-resolve-fine-edit/scripts/fine_title_layout.py": "70405daa600dce831bfdc690012bf782fcc12ddbe1b694ae93a96e94b528c7d0",
-    "vendor/long-video-resolve-fine-edit/scripts/fine_title_pack.py": "c3c75e8f28364c3ac4270ef8c47b10962697ca1d173e8184fb51e6bece9b4b30",
+    "vendor/long-video-resolve-fine-edit/scripts/fine_title_pack.py": "888d5c18431ff5a0a4de9220b9fad0e151c5bde251f85f642211f84ff59e4fc3",
     "vendor/long-video-resolve-fine-edit/scripts/fine_title_source.py": "2d3211a00a34cbbdc944fc281c73aa0ffe44d21332264a2d11d1945b8fcc6344",
     "vendor/long-video-resolve-fine-edit/scripts/fine_title_width.py": "973ad7a315ca076779b05507fdb3e5d12ee4bf2816fb9a3178a7a0637ca106f2",
     "vendor/long-video-resolve-fine-edit/scripts/fine_work_media.py": "b49488b0ff7e917db568399a0305d2c453c3bda9ee125c65d3133e36513956f3",
@@ -618,5 +618,5 @@
     "fine_parent": "58a1cf0459c15bd172e9c1efcfb9926b884cf470",
     "layout_source_commit": "84cf04acb48285e792b47b82c7a0dba0ec8208f7"
   },
-  "public_build": "v1.0.0-public-test"
+  "public_build": "v1.0.1-public-test"
 }

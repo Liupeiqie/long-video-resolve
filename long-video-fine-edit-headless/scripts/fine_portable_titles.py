@@ -2,6 +2,7 @@
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -98,14 +99,37 @@ class Raster:
                 raise ValueError('飞标画幅不符')
             return visible_box(im)
 
+def locale_dependencies(locale):
+    """Resolve only the selected language. Never search system fonts by name."""
+    registry = ROOT/'vendor/long-video-resolve-fine-edit/assets/flying-titles/community.json'
+    if not locale:
+        return []
+    files = json.loads((ROOT/'PACKAGE.json').read_bytes())['files']
+    expected = files.get(registry.relative_to(ROOT).as_posix())
+    if not expected and not registry.exists():
+        return []
+    if not registry.is_file() or sha(registry) != expected:
+        raise ValueError('飞标语种登记文件校验失败')
+    deps = json.loads(registry.read_bytes()).get(locale, {}).get('font_dependencies', [])
+    for item in deps:
+        digest = item['sha256']
+        if not re.fullmatch('[a-z]{2,3}',locale) or not re.fullmatch('[0-9a-f]{64}',digest):
+            raise ValueError('飞标字体标识无效')
+        file = ROOT/'assets/title-fonts'/locale/(digest+'.ttf')
+        if not file.is_file() or sha(file) != digest:
+            raise ValueError(f"{locale} 飞标字体缺失或版本不符 {item['family']} {item['style']}，请用 --title-fonts 重新安装")
+    return deps
+
+
 @contextmanager
-def active_titles():
+def active_titles(locale=None):
     # Scope the approved geometry and WASM renderer to the RC19 overlay pass.
     # Batch workers run in separate processes. Serialize same-process calls.
     import fine_title_headless as title
     import fine_overlay as overlay
     import fine_body_headless as fonts
     from fine_title_geometry import fixed_geometry
+    dependencies = locale_dependencies(locale)
     raster = Raster(preflight())
     old_fit, old_matte = title.render_matte, overlay.render_matte
     old_fonts = fonts.prepare_render_faces
@@ -113,7 +137,8 @@ def active_titles():
     def bind(required,supplied,directory,runtime,text,scope):
         if scope!='Title':
             return old_fonts(required,supplied,directory,runtime,text,scope)
-        refs,proof=old_fonts(required,{},directory,runtime,text,scope)
+        kwargs = {'title_locale':locale} if dependencies else {}
+        refs,proof=old_fonts(required,{},directory,runtime,text,scope,**kwargs)
         if any(row['match_kind']!='exact-sha256' for row in proof.values()):
             raise ValueError('飞标字体与随包版本不符')
         return refs,proof
@@ -140,7 +165,7 @@ def portable_titles(build):
         with LOCK:
             if not profile.get('layout', {}).get('headless_rc19_layout'):
                 return build(*args, **kwargs)
-            with active_titles() as raster:
+            with active_titles((profile.get('locale_pack') or {}).get('locale')) as raster:
                 result = build(*args, **kwargs)
                 if result.get('title_font_bindings') and not raster.count:
                     raise ValueError('动态飞标未使用固定渲染器')

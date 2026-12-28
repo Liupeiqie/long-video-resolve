@@ -87,7 +87,7 @@ def normalize_myanmar_date_metrics(font, family):
             metrics.usWinDescent = -metrics.sTypoDescender
 
 
-def prepare_render_faces(required, supplied, directory, runtime, text, scope):
+def prepare_render_faces(required, supplied, directory, runtime, text, scope, *, title_locale=None):
     """Bind native sources and give libass an unambiguous static face for each run."""
     from fine_fonts import _is_system_font_path
     root = PACKAGE/'vendor/long-video-resolve-fine-edit/assets/fonts'
@@ -95,6 +95,16 @@ def prepare_render_faces(required, supplied, directory, runtime, text, scope):
     include_medium_faces(manifest, [(face['font'], face['style']) for face in required])
     files = {item['id']:item for item in manifest['files']}
     faces = {(item['family'],item['style']):item for item in manifest['faces']}
+    if title_locale:
+        from fine_portable_titles import locale_dependencies
+        require(scope == 'Title' and not supplied, '独立字体只用于本语种飞标')
+        for item in locale_dependencies(title_locale):
+            pair = item['family'],item['style']
+            require(pair not in faces, '不能覆盖基础字体')
+            digest = item['sha256']
+            origin = PACKAGE/'assets/title-fonts'/title_locale/(digest+'.ttf')
+            faces[pair] = dict(item, file_id=digest)
+            files[digest] = dict(path=str(origin), sha256=digest)
     refs, receipts = {}, {}
     directory.mkdir(parents=True, exist_ok=True)
     for face in required:
@@ -118,11 +128,19 @@ def prepare_render_faces(required, supplied, directory, runtime, text, scope):
         source = bound_file(provided)
         index, axes = select_face(source, expected)
         # Alias is stable and unique even when an installed font shares the native family.
+        if 'face_index' in expected and title_locale:
+            require(index==expected['face_index'], '飞标字形索引不符')
         alias = f"RC19{scope}{provided['sha256'][:12]}F{index}{face['style'].replace(' ','')}"
         characters = ''.join(sorted(set(text)))
         glyph_key = sha256(characters.encode('utf8')).hexdigest()[:12]
         derived = directory/(alias+'-'+glyph_key+'.ttf')
         with TTFont(source,fontNumber=index,recalcTimestamp=False) as font:
+            if title_locale and scope == 'Title':
+                needed = {ch for row in required if row['font']+'|'+row['style']==key
+                          for ch in row.get('text','') if not ch.isspace() and ch not in '\u200c\u200d'}
+                cmap = font.getBestCmap() or {}
+                missing = sorted(ch for ch in needed if ord(ch) not in cmap)
+                require(not missing, f"{title_locale} {key} 缺字 " + ''.join(missing))
             if scope == 'Title':
                 normalize_myanmar_date_metrics(font, face['font'])
             # Subset before instancing large CJK variable fonts while retaining shaping.

@@ -27,11 +27,25 @@
 | badge / gap | 已确认的三行 AI 说明和样式，两行之间的像素间隔 |
 | examples | short、medium、long 三组可公开的测试文字。title 为演讲题目，venue 为地点，date 为当地日期，qa 为当地“现场互动”用语 |
 
-每种样式写 font、style、px、spacing、space。font 与 style 精确匹配精剪 fonts/manifest.json 的 family、style。px 为 1080p 渲染字号，spacing 和 space 分别为额外字距和词距，单位 px。Fusion 归一化字号与 Premiere 数值不能直接当像素。只有已确认同一字体、基准和渲染器时才按参数换算，再用原片中可见字形边界复核。示例文案仅用于检查。每堂课的动态文案仍从该课审定资料读取。
+每种样式写 font、style、px、spacing、space。font 与 style 精确匹配基础清单或本语种原字体的 family、style。px 为 1080p 渲染字号，spacing 和 space 分别为额外字距和词距，单位 px。Fusion 归一化字号与 Premiere 数值不能直接当像素。只有已确认同一字体、基准和渲染器时才按参数换算，再用原片中可见字形边界复核。示例文案仅用于检查。每堂课的动态文案仍从该课审定资料读取。
 
-### C　生成、比对和确认
+#### 本语种使用额外字体时
 
-从仓库根目录运行。以下 es 换成本语种代号，临时输出放在仓库外的全新路径。
+基础清单已覆盖全部字体和字重时，直接进入 C。其余情况无需等待维护者改公共清单。先更新到 v1.0.1 或更新版本的配套安装包，并同步最新 main 的工具。保留已有设计和文案。把原设计采用的授权 TTF、OTF、TTC 解压到仓库外的独立目录，不要运行压缩包中的程序。先将实际字体名称和字重填入样式，再执行以下命令。以下以瑞典语代号 sv 示范，替换为本语种代号。
+
+```sh
+"<PY>" -B -X utf8 tools/titles.py fonts flying-title-templates/sv/template.json --title-fonts "<原字体目录>"
+"<PY>" -B -X utf8 tools/titles.py preview flying-title-templates/sv/template.json --skill "<已安装的精剪目录>" --title-fonts "<原字体目录>" --out "<新的预览目录>"
+"<PY>" -B -X utf8 tools/titles.py check flying-title-templates/sv/template.json --skill "<已安装的精剪目录>" --title-fonts "<原字体目录>" --out "<新的复核目录>"
+```
+
+`fonts` 只向本语种模板写入 `font_dependencies`，记录字体家族、字重、PostScript 名称、head 版本号、文件 SHA256、字形索引和可变字体轴。每份模板最多六个实际使用的额外字形，不可覆盖基础字形。目录中同名字重有多个版本时先确认采用的版本。更换字体或字重后重新登记并重做预览。不要手填校验值。
+
+本机的额外字体仅供该语种飞标使用。预览与复核使用临时副本。安装已收录的模板时，安装器将匹配的字体复制到本机精剪目录 `assets/title-fonts/<语种>/`。不安装到系统，不改正文。公开 PR 仍只有两个 JSON，不含字体、ZIP、下载地址或路径。维护者需要自行取得获授权的同版原字体，才能独立复核。
+
+## C　生成、比对和确认
+
+从仓库根目录运行。以下 es 换成本语种代号，临时输出放在仓库外的全新路径。使用额外字体时用上面的带参数命令，无需重复执行。两种情况都要查看预览、复核和确认。
 
 ```sh
 "<PY>" -B -X utf8 tools/titles.py preview flying-title-templates/es/template.json --skill "<已安装的精剪目录>" --out "<新的预览目录>"

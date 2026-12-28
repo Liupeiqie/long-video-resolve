@@ -5,6 +5,8 @@ description: 以已核验的 HeyGen 多语种回片和 handoff.json 进行 RC19 
 
 # Headless 精剪
 
+变更记录 · v1.0.1 新语种飞标支持单独登记授权字体。运行 `scripts/environment_check.py` 查看 `title_languages`。缺字体时只暂停受影响语种，使用根目录安装器的 `--title-fonts` 参数补齐。基础字体、正文和剪辑规则不变。
+
 变更记录 · v1.0.0 公开测试版。首次安装和语种模板贡献请先读公开仓库根目录 AGENTS.md。字体包、原始工程、私人素材、账号及本机路径禁止提交。飞标贡献只允许编辑本语种模板，不能调整正文、其他语种或公共策略。
 
 

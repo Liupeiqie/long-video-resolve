@@ -16,6 +16,8 @@ python3.12 -m venv "<环境目录>"
 
 首次安装请准备匹配的 `long-video-fine-edit-headless-fonts-71914390a67a4908.zip`，用配套的 SHA256SUMS.txt 校验后再解压。勿在公开渠道寻找或上传。已有完整匹配的精剪安装可省略字体参数。安装器自动下载并校验官方 @ffmpeg/core 0.12.10，离线可追加 `--engine "<core-0.12.10.tgz>"`。渲染器解压后与原版的 JS 和 Wasm 分别核验。缺字或版本不合就报告，不用系统近似字体替换。
 
+已收录的新语种如需额外字体，在安装命令后加 `--title-fonts "<本机已解压的额外字体目录>"`，多个目录可重复传。额外字体独立于原有 24 份基础字体，不替代 `--font-resources`。升级自动复用上次安装的同语种同版本字体。查看安装和精剪自检的 `title_languages`，逐项告知哪些已通过 24 张复核，哪些缺少字体。仅缺某个新语种的额外字体时，该语种暂不可用，其他已通过的语种照常使用。补齐后按原步骤重装。
+
 4. 分项验收。以下命令从同一解压目录运行，WORK 先创建，smoke 与 titles 子目录必须是新的。某项阻塞时继续其他独立检查。首次缺模型，确认可下载后运行 `"<PY>" "<ROOT>/long-video-headless/scripts/setup_env.py" install` 再重查。详见[粗剪命令卡](long-video-headless/references/headless-commands.md)。
 
 ```sh
@@ -29,7 +31,7 @@ python3.12 -m venv "<环境目录>"
 
 ## 仅一次的模板接入
 
-先读 [CONTRIBUTING.md](CONTRIBUTING.md)。本地读已有设计，生成可运行的单语种模板，实测后向用户展示预览。严禁修改已采用语种、公共代码、中文行、正文字幕、粗剪及音频。新语种只交本语种 template.json 和机器生成的 proof.json。以用户明确同意公开提交为准。
+先读 [CONTRIBUTING.md](CONTRIBUTING.md)。本地读已有设计，生成可运行的单语种模板，实测后向用户展示预览。严禁修改已采用语种、公共代码、中文行、正文字幕、粗剪及音频。新语种的字体若不在基础清单，先用 `tools/titles.py fonts` 在本机登记，再给 preview 和 check 传入同一个 `--title-fonts` 目录。不得改公共清单、借用近似字体或把字体文件加入 Git。新语种只交本语种 template.json 和机器生成的 proof.json。以用户明确同意公开提交为准。
 
 ## 日常制作
 

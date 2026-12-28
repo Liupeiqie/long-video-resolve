@@ -27,22 +27,63 @@ def text(v):
 def num(x,lo,hi):
     require(type(x) in (float,int) and lo<=x<=hi,f'数值应在 {lo} 到 {hi} 之间')
 
+def core_faces():
+    path=ROOT/'long-video-fine-edit-headless/vendor/long-video-resolve-fine-edit/assets/fonts/manifest.json'
+    return {(x['family'],x['style']) for x in json.loads(path.read_bytes())['faces']}
+
+def style_rows(d):
+    return [d['topic'],d['metadata'],d['speaker'],*d['badge']]
+
+def font_dependencies(d):
+    if 'font_dependencies' not in d:
+        return set()
+    rows=d['font_dependencies']
+    require(type(rows)==list and 1<=len(rows)<=6,'每个模板只能声明实际使用的 1–6 个额外字形')
+    core=core_faces()
+    reserved={(f.casefold(),s.casefold()) for f,s in core|{('Noto Sans SC','Medium'),('PingFang SC','Medium')}}
+    used={(r['font'],r['style']) for r in style_rows(d)}
+    extra=set()
+    for item in rows:
+        keys(item,'family style postscript version sha256 face_index variation_values')
+        for field in ('family','style','postscript'):
+            value=item[field]
+            text(value)
+            require(re.fullmatch(r'[\w .()+-]{1,96}',value) and '..' not in value,'字体名称不可含路径或控制字符')
+        require(re.fullmatch(r'[A-Za-z0-9_.+-]{1,96}',item['postscript']),'PostScript 名称无效')
+        pair=item['family'],item['style']
+        key=tuple(x.casefold() for x in pair)
+        require(key not in reserved and pair in used,'不能覆盖基础字体、重复声明或添加未使用的字形')
+        reserved.add(key)
+        extra.add(pair)
+        require(re.fullmatch('[a-f0-9]{64}',item['sha256']),'字体需要完整 SHA256')
+        require(re.fullmatch(r'[0-9]{1,5}\.[0-9]{1,6}',item['version']),'需要字体 head 版本号')
+        require(type(item['face_index']) is int and 0<=item['face_index']<1024,'字形索引无效')
+        axes=item['variation_values']
+        require(type(axes)==dict and len(axes)<=32,'可变字体轴无效')
+        for tag,value in axes.items():
+            require(re.fullmatch('[0-9]{1,10}',tag) and 0<int(tag)<2**32,'轴标识无效')
+            num(value,-32768,32768)
+    return extra
+
 def validate(p):
     d=read(p)
-    keys(d,'schema locale language direction topic metadata speaker badge gap examples')
+    return validate_data(d,p.parent.name)
+
+def validate_data(d,folder):
+    keys(d,'schema locale language direction topic metadata speaker badge gap examples'+
+         (' font_dependencies' if 'font_dependencies' in d else ''))
     code=d['locale']
-    require(d['schema']=='title-v1' and re.fullmatch('[a-z]{2,3}',code) and p.parent.name==code and code not in BUILTIN and code not in ('aux','con','nul','prn','cn','zho','chi'),'语种目录或代号无效，内置语言需维护者单独复核')
+    require(d['schema']=='title-v1' and re.fullmatch('[a-z]{2,3}',code) and folder==code and code not in BUILTIN and code not in ('aux','con','nul','prn','cn','zho','chi'),'语种目录或代号无效，内置语言需维护者单独复核')
     text(d['language'])
     require(re.fullmatch(r'[\w \-·（）()]{1,38}',d['language']), '语言名称只写语种名')
     require(d['direction'] in ('ltr','rtl'),'文字方向必须填写 ltr 或 rtl')
     require(isinstance(d['badge'],list) and len(d['badge'])==3,'角标必须三行')
     num(d['gap'],3,22)
-    faces=json.loads((ROOT/'long-video-fine-edit-headless/vendor/long-video-resolve-fine-edit/assets/fonts/manifest.json').read_bytes())
-    allowed={(x['family'],x['style']) for x in faces['faces']}
-    for i,row in enumerate([d['topic'],d['metadata'],d['speaker'],*d['badge']]):
+    allowed=core_faces()|font_dependencies(d)
+    for i,row in enumerate(style_rows(d)):
         keys(row,'font style px spacing space'+(' text' if i>=2 else ''))
         if i>=2:text(row['text'])
-        require((row['font'],row['style']) in allowed,'字体或字重未登记。保留原设计，反馈维护者。')
+        require((row['font'],row['style']) in allowed,'未登记字形，请用 tools/titles.py fonts 和原字体目录生成依赖清单。')
         num(row['px'],10,65)
         num(row['spacing'],-1,12)
         num(row['space'],0,55)

@@ -43,6 +43,22 @@ def _check_font_payload():
     return info
 
 
+def title_languages():
+    """Missing supplemental fonts never invalidate the base editor."""
+    from fine_portable_titles import locale_dependencies
+    status = _PACKAGE_ROOT/'assets/title-status.json'
+    if not status.is_file():
+        return {}
+    result = json.loads(status.read_bytes())
+    for code,row in result.items():
+        if row.get('status') == 'verified':
+            try:
+                locale_dependencies(code)
+            except (OSError, ValueError) as exc:
+                result[code] = dict(status='missing-fonts', reason=str(exc))
+    return result
+
+
 def check():
     modules={name:importlib.util.find_spec(name) is not None for name in ('numpy','PIL','fontTools','scenedetect','cv2','faster_whisper','onnxruntime','zstandard')}
     binaries={}
@@ -84,7 +100,7 @@ def check():
     recommended_env = {dylib_env_var: os.pathsep.join(dylib_fallback_dirs)} if (dylib_env_var and dylib_fallback_dirs) else {}
     core_ready = (all(modules.values()) and all(binaries.values()) and bool(encoders)
                   and all(encoders.values()) and all(filters.values()) and titles['ready'])
-    return {'flying_titles':titles,'font_payload':font_payload,'python':sys.version.split()[0],
+    return {'title_languages':title_languages(),'flying_titles':titles,'font_payload':font_payload,'python':sys.version.split()[0],
             'modules':modules,'binaries':binaries,'encoders':encoders,'filters':filters,
             'dylib_fallback_dirs':dylib_fallback_dirs,'dylib_env_var':dylib_env_var,
             'healed_by_dylib_fallback':healed,'recommended_env':recommended_env,

@@ -5,6 +5,7 @@ from pathlib import Path
 from PIL import Image
 from template_schema import BASE,ROOT,require,validate,proof
 from verify import DEFAULT,render,sheet
+from title_fonts import MissingFonts, register, stage
 
 def load(p):return json.loads(p.read_bytes())
 def save(p,obj):
@@ -18,8 +19,11 @@ def line_images(d,work):
     from fine_runtime import Runtime
     from fine_title_headless import Line
     specs=[d['speaker'],*d['badge']]
+    kwargs={}
+    if d.get('font_dependencies'):
+        kwargs['title_locale']=d['locale']
     faces,receipts=fonts.prepare_render_faces(specs,{},work/'fonts',Runtime(work,{}),
-                                    ' '.join(v['text'] for v in specs),'Title')
+                                    ' '.join(v['text'] for v in specs),'Title',**kwargs)
     require(all(x['match_kind']=='exact-sha256' for x in receipts.values()),'字体不匹配')
     raster=Raster(preflight())
     try:
@@ -76,7 +80,13 @@ def build(skill,d,work):
     names={v.casefold() for k,n in packs.LOCALES.items() for v in (k,*n)}
     require(d['language'].casefold() not in names|{'中文','chinese','zh','id-id'} and code not in names,'名称或代号和内置模板冲突')
     registry_data[code]=dict(language=d['language'],topic_px=d['topic']['px'],metadata_px=d['metadata']['px'])
+    if d.get('font_dependencies'):
+        registry_data[code]['font_dependencies']=d['font_dependencies']
     save(registry,registry_data)
+    # Keep the local registry pinned even during the first plate render.
+    pkg=load(skill/'PACKAGE.json')
+    pkg['files'][registry.relative_to(skill).as_posix()]=digest(registry)
+    save(skill/'PACKAGE.json',pkg)
     packs.LOCALES[code]=(d['language'],)
     geo.SIZES[code]=(d['topic']['px'],d['metadata']['px'],1)
     title.SHARED_METADATA_BASELINE=title.SHARED_METADATA_BASELINE.union({code})
@@ -167,9 +177,13 @@ def sample(d,s,cat):
             chinese_course=dict(topic=zh['venue'] if qa else zh['title'],venue='现场互动' if qa else zh['venue'],date=zh['date']))
     return dict(job=job,text=text)
 
-def process(skill,p,out,write):
+def process(skill,p,out,write,folders=(),previous=None):
     d=validate(p)
     if not write:expected=proof(p)
+    if d.get('font_dependencies'):
+        import fine_portable_titles
+        require(hasattr(fine_portable_titles,'locale_dependencies'),'请先安装支持独立字体的 v1.0.1 或更新版精剪')
+        stage(d,skill,folders,previous)
     with tempfile.TemporaryDirectory() as tmp:
         build(skill,d,Path(tmp))
     rows=[];images={}
@@ -190,11 +204,17 @@ def process(skill,p,out,write):
 
 def main():
     ap=argparse.ArgumentParser()
-    ap.add_argument('command',choices=['preview','check','integrate'])
+    ap.add_argument('command',choices=['fonts','preview','check','integrate'])
     ap.add_argument('template',nargs='?',type=Path)
     ap.add_argument('--skill',type=Path,default=DEFAULT)
     ap.add_argument('--out',type=Path)
+    ap.add_argument('--title-fonts',action='append',type=Path,default=[],help='已解压的本机飞标原字体目录，可重复')
+    ap.add_argument('--previous-skill',type=Path,help=argparse.SUPPRESS)
     a=ap.parse_args()
+    if a.command=='fonts':
+        require(a.template and a.template.name=='template.json','需要本语种 template.json')
+        register(a.template,a.title_fonts)
+        return
     original=a.skill.resolve()
     with tempfile.TemporaryDirectory() as tmp:
         if a.command=='integrate':
@@ -204,10 +224,22 @@ def main():
         else:
             require(a.template and a.out and not a.out.exists(),'需要模板路径与全新的 --out 目录')
             validate(a.template)
-            skill=Path(tmp)/original.name
+            skill=Path(tmp).resolve()/original.name
             shutil.copytree(original,skill,ignore=shutil.ignore_patterns('__pycache__','*.pyc'))
             jobs=[a.template]
         sys.path.insert(0,str(skill/'scripts'))
+        status={}
         for p in jobs:
-            process(skill,p,a.out or Path(tmp)/p.parent.name,a.command=='preview')
+            code=p.parent.name
+            try:
+                process(skill,p,a.out or Path(tmp)/code,a.command=='preview',a.title_fonts,a.previous_skill)
+            except MissingFonts as exc:
+                if a.command!='integrate':
+                    raise
+                status[code]=dict(status='missing-fonts',language=load(p)['language'],reason=str(exc))
+                print(str(exc),file=sys.stderr)
+                continue
+            status[code]=dict(status='verified',images=24)
+        if a.command=='integrate':
+            save(skill/'assets/title-status.json',status)
 if __name__=='__main__':main()

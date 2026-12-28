@@ -1,8 +1,8 @@
-# 长视频粗剪与精剪  ·  v1.0.0 公开测试版
+# 长视频粗剪与精剪  ·  v1.0.1 公开测试版
 
 把这个页面的链接和下面一句话发给你电脑上的 Agent。它需要能读文件、运行程序。把【】里的内容换成你的实际情况即可。
 
-[下载安装包](https://github.com/pantoneray/long-video-resolve/releases/download/v1.0.0/long-video-resolve-v1.0.0.zip)　[版本说明](https://github.com/pantoneray/long-video-resolve/releases/tag/v1.0.0)　[Agent 从这里开始](AGENTS.md)
+[下载安装包](https://github.com/pantoneray/long-video-resolve/releases/download/v1.0.1/long-video-resolve-v1.0.1.zip)　[版本说明](https://github.com/pantoneray/long-video-resolve/releases/tag/v1.0.1)　[Agent 从这里开始](AGENTS.md)
 
 ### 1　第一次使用，先安装再试跑
 
@@ -12,7 +12,9 @@
 
 ### 2　只做一次，把你一直用的飞标接进来
 
-> 我负责【语种】。请阅读 https://github.com/pantoneray/long-video-resolve 的 AGENTS.md 和 CONTRIBUTING.md。在本机从【我原来的工程或模板位置】提取现有设计，按仓库规范制成能换文案的飞标模板。只改我的语种，保留公共规则和中文，别碰正文字幕。给我看原设计与长短文案的对照。等我说“通过，可以提交 PR”再提交，给我审核链接。
+> 我负责【语种】。请阅读 https://github.com/pantoneray/long-video-resolve 的 AGENTS.md 和 CONTRIBUTING.md。在本机从【我原来的工程或模板位置】提取现有设计，按仓库规范制成能换文案的飞标模板。只改我的语种，保留公共规则和中文，别碰正文字幕。遇到未登记的字体，请从【本机原字体目录】提取版本和校验值，按贡献指南验证。字体文件留在本机。给我看原设计与长短文案的对照。等我说“通过，可以提交 PR”再提交，给我审核链接。
+
+如已准备好原设计的字体 ZIP，请让 Agent 解压到仓库外。只用基础字体可省略原字体目录。新语种可以[独立登记飞标字体](CONTRIBUTING.md#本语种使用额外字体时)。
 
 **飞标**是画面左侧的主题、地点、日期、讲者，以及右下角的 AI 说明。随声音逐句变化的正文字幕单独处理。PR 就是把你的模板交给维护者审核，一次只交一个语种。
 

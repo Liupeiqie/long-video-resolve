@@ -30,6 +30,11 @@ def canonical_locale(value):
     if value=='id-id':return 'id'
     for code,names in LOCALES.items():
         if value==code or value in {x.casefold() for x in names}:return code
+    status = f.ASSETS.parents[3]/'assets/title-status.json'
+    if status.is_file():
+        for code,row in json.loads(status.read_bytes()).items():
+            if row['status']=='missing-fonts' and value in (code,row['language'].casefold()):
+                raise ValueError(row['reason'])
     raise ValueError('未登记的精确语种：'+value+'；不回退其它语种')
 
 

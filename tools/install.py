@@ -73,7 +73,10 @@ def assemble(a, scratch):
     verify('environment_check.py')
     if list((ROOT/'flying-title-templates').glob('*/template.json')):
         (scratch/".staged-pair").touch()
-        subprocess.run([sys.executable,'-B',str(ROOT/'tools/titles.py'),'integrate','--skill',str(staged/F)],check=True)
+        subprocess.run([sys.executable,'-B',str(ROOT/'tools/titles.py'),'integrate',
+                        '--skill',str(staged/F),'--previous-skill',str(a.skill_root/F),
+                        *[arg for path in a.title_fonts for arg in ('--title-fonts',str(path.resolve()))]],
+                       stdout=sys.stderr,check=True)
         verify('sync_vendor.py','--check')
         verify('environment_check.py')
     return staged
@@ -81,6 +84,7 @@ def assemble(a, scratch):
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--font-resources',type=Path)
+    ap.add_argument('--title-fonts',action='append',type=Path,default=[],help='已解压的额外飞标字体目录，可重复')
     ap.add_argument('--engine',type=Path,help='offline core-0.12.10.tgz')
     ap.add_argument('--skill-root',type=Path,default=Path.home()/'.codex/skills')
     a=ap.parse_args()
@@ -95,6 +99,8 @@ def main():
     with file_lock(root/'.long-video-pair.lock'), tempfile.TemporaryDirectory(dir=root.parent,prefix='lvr-') as tmp:
         staged=assemble(a,Path(tmp))
         backup=root.parent/'long-video-backups'/(time.strftime('%Y%m%d-%H%M%S')+'-'+uuid4().hex[:6])
+        report=staged/F/'assets/title-status.json'
+        status=json.loads(report.read_bytes()) if report.exists() else {}
         old=[]; new=[]
         try:
             for k in (F,R):
@@ -113,7 +119,7 @@ def main():
             for k in old:
                 (backup/k).rename(root/k)
             raise
-        print(json.dumps(dict(installed=[str(root/k) for k in new],backup=str(backup) if old else None,
+        print(json.dumps(dict(title_languages=status,installed=[str(root/k) for k in new],backup=str(backup) if old else None,
                          next='执行粗剪环境检查、精剪 smoke 和 tools/verify.py'),ensure_ascii=False))
 
 if __name__=='__main__':

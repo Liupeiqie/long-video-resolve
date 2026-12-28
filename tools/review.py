@@ -11,6 +11,7 @@ def main():
     ap.add_argument('number',type=int)
     ap.add_argument('--out',type=Path,required=True)
     ap.add_argument('--skill',type=Path,required=True)
+    ap.add_argument('--title-fonts',action='append',type=Path,default=[])
     a=ap.parse_args()
     if a.number<1:raise ValueError('PR number')
     for i in range(3):
@@ -36,7 +37,8 @@ def main():
             file.parent.mkdir(parents=True,exist_ok=True)
             file.write_bytes(subprocess.check_output(['git','-C',str(ROOT),'show',head+':'+path],timeout=25))
         subprocess.run([sys.executable,'-B',str(ROOT/'tools/titles.py'),'check',
-                        str(file.parent/'template.json'),'--skill',str(a.skill),'--out',str(a.out)],check=True)
+                        str(file.parent/'template.json'),'--skill',str(a.skill),'--out',str(a.out),
+                        *[arg for path in a.title_fonts for arg in ('--title-fonts',str(path))]],check=True)
     print('人工审阅',a.out/'overview.png','核对提交',head)
 
 if __name__=='__main__':main()
