@@ -2,6 +2,7 @@
 import argparse, hashlib, io, json, os, shutil, subprocess, sys, tarfile, time, tempfile, urllib.request
 from pathlib import Path
 from uuid import uuid4
+from font_resources import base_kit
 
 ROOT = Path(__file__).resolve().parents[1]
 F, R = 'long-video-fine-edit-headless', 'long-video-headless'
@@ -45,6 +46,8 @@ def assemble(a, scratch):
                 raise ValueError('文件校验失败 '+k)
             (dest/k).parent.mkdir(parents=True,exist_ok=True)
             (dest/k).write_bytes(data)
+    old=a.skill_root/F/'vendor/long-video-resolve-fine-edit/assets/fonts/payload'
+    kit=base_kit(json.loads((inputs/F/'PACKAGE.json').read_bytes()),a.font_resources,old,scratch)
     with tarfile.open(fileobj=io.BytesIO(engine(a.engine)), mode='r:gz') as z:
         for name in ['ffmpeg-core.js','ffmpeg-core.wasm']:
             (inputs/F/'assets/core'/name).write_bytes(z.extractfile('package/dist/umd/'+name).read())
@@ -52,17 +55,7 @@ def assemble(a, scratch):
     staged.mkdir()
     shutil.move(inputs/R,staged/R)
     args=[sys.executable,'-B',str(inputs/F/'scripts/install.py'),'--skill-root',str(staged),'--backup-root',str(scratch/'backup')]
-    if a.font_resources:
-        args+=['--font-resources',str(a.font_resources.resolve())]
-    else:
-        # Reuse only the previously installed exact font payload.
-        old=a.skill_root/F/'vendor/long-video-resolve-fine-edit/assets/fonts/payload'
-        kit=scratch/'kit/fonts-by-sha'
-        kit.mkdir(parents=True)
-        for item in old.glob('*'):
-            if item.is_file() and not item.is_symlink() and item.suffix.lower() in {'.ttc','.ttf','.otf'}:
-                shutil.copyfile(item,kit/hashlib.sha256(item.read_bytes()).hexdigest())
-        args+=['--font-resources',str(kit.parent)]
+    args+=['--font-resources',str(kit)]
     subprocess.run(args,check=True,stdout=subprocess.DEVNULL)
     def verify(script,*options):
         cmd=[sys.executable,'-B',str(staged/F/'scripts'/script),*options]
@@ -83,8 +76,8 @@ def assemble(a, scratch):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('--font-resources',type=Path)
-    ap.add_argument('--title-fonts',action='append',type=Path,default=[],help='已解压的额外飞标字体目录，可重复')
+    ap.add_argument('--font-resources',type=Path,help='授权基础字体 ZIP 或目录，省略时核验并复用旧版字体')
+    ap.add_argument('--title-fonts',action='append',type=Path,default=[],help='额外飞标字体 ZIP 或目录，可重复')
     ap.add_argument('--engine',type=Path,help='offline core-0.12.10.tgz')
     ap.add_argument('--skill-root',type=Path,default=Path.home()/'.codex/skills')
     a=ap.parse_args()
@@ -97,7 +90,10 @@ def main():
     sys.path.insert(0,str(ROOT/F/'vendor/long-video-resolve-fine-edit/scripts'))
     from fine_platform import file_lock
     with file_lock(root/'.long-video-pair.lock'), tempfile.TemporaryDirectory(dir=root.parent,prefix='lvr-') as tmp:
-        staged=assemble(a,Path(tmp))
+        try:
+            staged=assemble(a,Path(tmp))
+        except ValueError as exc:
+            raise SystemExit(str(exc)) from exc
         backup=root.parent/'long-video-backups'/(time.strftime('%Y%m%d-%H%M%S')+'-'+uuid4().hex[:6])
         report=staged/F/'assets/title-status.json'
         status=json.loads(report.read_bytes()) if report.exists() else {}

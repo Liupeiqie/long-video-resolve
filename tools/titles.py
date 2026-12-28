@@ -5,6 +5,7 @@ from pathlib import Path
 from PIL import Image
 from template_schema import BASE,ROOT,require,validate,proof
 from verify import DEFAULT,render,sheet
+from font_resources import font_folder
 from title_fonts import MissingFonts, register, stage
 
 def load(p):return json.loads(p.read_bytes())
@@ -208,9 +209,14 @@ def main():
     ap.add_argument('template',nargs='?',type=Path)
     ap.add_argument('--skill',type=Path,default=DEFAULT)
     ap.add_argument('--out',type=Path)
-    ap.add_argument('--title-fonts',action='append',type=Path,default=[],help='已解压的本机飞标原字体目录，可重复')
+    ap.add_argument('--title-fonts',action='append',type=Path,default=[],help='本机飞标原字体 ZIP 或目录，可重复')
     ap.add_argument('--previous-skill',type=Path,help=argparse.SUPPRESS)
     a=ap.parse_args()
+    with tempfile.TemporaryDirectory() as tmp:
+        a.title_fonts=[font_folder(p,Path(tmp)/str(i)) for i,p in enumerate(a.title_fonts)]
+        execute(a)
+
+def execute(a):
     if a.command=='fonts':
         require(a.template and a.template.name=='template.json','需要本语种 template.json')
         register(a.template,a.title_fonts)

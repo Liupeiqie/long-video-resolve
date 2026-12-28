@@ -1,7 +1,7 @@
 {
   "name": "long-video-fine-edit-headless",
   "display_name": "headless精剪工程化",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "release_status": "stable-manual-delivery",
   "fine_edit_base_commit": "c9caa8b1ff6660fd87207038d22f1498db041b81",
   "observability_base_commit": "72b2a22fdb1479e33d709f848b9b7b12a8146b7e",
@@ -43,7 +43,7 @@
   "files": {
     ".gitattributes": "abbf2852f8934b1675fd13c2834bdd1b79bc8e55e1620c198576d941852fd34d",
     ".gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
-    "SKILL.md": "1e793955feefb904ccf021ec73a12be378efbb4f13667e362345bd0cd8b8de6a",
+    "SKILL.md": "b2a0bbe5507a1e365edf3eff10592587f9ac5eda4b02c3f2b6490f2a56588c71",
     "VENDOR_SYNC.json": "cddb063d0250c5c05d98cc4692ecfe43a27dcd1bd8cde128dc0972686bcffd34",
     "agents/openai.yaml": "98f5a76dcb520871fe6e85932224ea252b84375ba5f38f05fc591a80bdbaf648",
     "assets/core/ffmpeg-core.js": "b266ab5b952555881dd6310663986994a182acb2b7ff25cf10a25f7a37ac2b21",
@@ -618,5 +618,5 @@
     "fine_parent": "58a1cf0459c15bd172e9c1efcfb9926b884cf470",
     "layout_source_commit": "84cf04acb48285e792b47b82c7a0dba0ec8208f7"
   },
-  "public_build": "v1.0.1-public-test"
+  "public_build": "v1.0.2-public-test"
 }

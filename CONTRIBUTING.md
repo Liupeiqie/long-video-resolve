@@ -31,12 +31,12 @@
 
 #### 本语种使用额外字体时
 
-基础清单已覆盖全部字体和字重时，直接进入 C。其余情况无需等待维护者改公共清单。先更新到 v1.0.1 或更新版本的配套安装包，并同步最新 main 的工具。保留已有设计和文案。把原设计采用的授权 TTF、OTF、TTC 解压到仓库外的独立目录，不要运行压缩包中的程序。先将实际字体名称和字重填入样式，再执行以下命令。以下以瑞典语代号 sv 示范，替换为本语种代号。
+基础清单已覆盖全部字体和字重时，直接进入 C。其余情况无需等待维护者改公共清单。先更新到 v1.0.2 或更新版本的配套安装包，并同步最新 main 的工具。保留已有设计和文案。在仓库外保留原设计采用的授权 TTF、OTF、TTC 文件或包含它们的 ZIP。直接传入 ZIP 或目录即可，无需解压或提供校验文本。工具从字体本身读取字形、版本和校验值。先将实际字体名称和字重填入样式，再执行以下命令。以下以瑞典语代号 sv 示范，替换为本语种代号。
 
 ```sh
-"<PY>" -B -X utf8 tools/titles.py fonts flying-title-templates/sv/template.json --title-fonts "<原字体目录>"
-"<PY>" -B -X utf8 tools/titles.py preview flying-title-templates/sv/template.json --skill "<已安装的精剪目录>" --title-fonts "<原字体目录>" --out "<新的预览目录>"
-"<PY>" -B -X utf8 tools/titles.py check flying-title-templates/sv/template.json --skill "<已安装的精剪目录>" --title-fonts "<原字体目录>" --out "<新的复核目录>"
+"<PY>" -B -X utf8 tools/titles.py fonts flying-title-templates/sv/template.json --title-fonts "<原字体 ZIP 或目录>"
+"<PY>" -B -X utf8 tools/titles.py preview flying-title-templates/sv/template.json --skill "<已安装的精剪目录>" --title-fonts "<原字体 ZIP 或目录>" --out "<新的预览目录>"
+"<PY>" -B -X utf8 tools/titles.py check flying-title-templates/sv/template.json --skill "<已安装的精剪目录>" --title-fonts "<原字体 ZIP 或目录>" --out "<新的复核目录>"
 ```
 
 `fonts` 只向本语种模板写入 `font_dependencies`，记录字体家族、字重、PostScript 名称、head 版本号、文件 SHA256、字形索引和可变字体轴。每份模板最多六个实际使用的额外字形，不可覆盖基础字形。目录中同名字重有多个版本时先确认采用的版本。更换字体或字重后重新登记并重做预览。不要手填校验值。

@@ -5,10 +5,10 @@ import shutil
 import sys
 from pathlib import Path
 
+from font_resources import SUFFIXES
 from template_schema import ROOT, core_faces, read, require, style_rows, validate_data
 
 PRIVATE = Path('assets/title-fonts')
-SUFFIXES = {'.ttf', '.otf', '.ttc'}
 
 
 class MissingFonts(ValueError):
@@ -42,7 +42,7 @@ def describe(path):
 
 
 def register(template, folders):
-    require(folders, '请用 --title-fonts 指定本机已解压的授权字体目录')
+    require(folders, '请用 --title-fonts 指定本机授权字体 ZIP 或目录')
     data = read(template)
     used = {(r['font'],r['style']) for r in style_rows(data)}
     wanted = used - core_faces()
@@ -56,7 +56,7 @@ def register(template, folders):
             require(key not in matched or matched[key] == item,
                     f'{key} 存在多个版本。请只提供原设计采用的版本')
             matched[key] = item
-    require(wanted == matched.keys(), f'目录中缺少原字形 {sorted(wanted-matched.keys())}')
+    require(wanted == matched.keys(), f'字体资源中缺少原字形 {sorted(wanted-matched.keys())}')
     data['font_dependencies'] = [matched[k] for k in sorted(matched)]
     validate_data(data, template.parent.name)
     raw = (json.dumps(data, ensure_ascii=False, indent=2)+'\n').encode()
@@ -85,7 +85,7 @@ def stage(data, skill, folders, previous=None):
             break
     missing = [f"{x['family']} {x['style']} ({x['sha256'][:12]})" for x in deps if x['sha256'] not in found]
     if missing:
-        raise MissingFonts(f"{code} 缺少匹配版本的飞标字体 {', '.join(missing)}。请用 --title-fonts 指定授权目录")
+        raise MissingFonts(f"{code} 缺少匹配版本的飞标字体 {', '.join(missing)}。请用 --title-fonts 指定授权字体 ZIP 或目录")
     for digest,path in found.items():
         actual = list(describe(path))
         require(all(x in actual for x in deps if x['sha256']==digest),

@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-This repository (`v1.0.1`) bundles or references the following third-party components.
+This repository (`v1.0.2`) bundles or references the following third-party components.
 
 ## 1. `@ffmpeg/core` (WebAssembly FFmpeg Core)
 
@@ -22,7 +22,7 @@ This repository (`v1.0.1`) bundles or references the following third-party compo
   - Only their SHA-256 checksums are pinned in `long-video-fine-edit-headless/PACKAGE.json`.
   - Users install the matching font resource pack separately from an authorized distribution using:
     ```bash
-    python3 -X utf8 tools/install.py --font-resources <extracted-fonts-dir>
+    python3 -X utf8 tools/install.py --font-resources "path/to/authorized-fonts.zip"
     ```
 
 ## 3. Runtime Python & CLI Dependencies

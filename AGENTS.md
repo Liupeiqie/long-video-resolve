@@ -4,19 +4,19 @@
 
 ## 首次安装与更新
 
-1. 使用 `pantoneray/long-video-resolve` 的正式测试 Release。取配套 ZIP 和 SHA256SUMS，核对后解压到全新的短路径，Windows 避开过深路径。保留原版本和环境。不要直接运行开发分支的旧安装命令。检查磁盘、Python 3.12、Node ≥18、FFmpeg/FFprobe 7–9（ass、libx264、ffv1、aac）和可用的达芬奇。macOS 可用 ffmpeg-full。原始媒体只读。
+1. 使用 `pantoneray/long-video-resolve` 的正式测试 Release。由 Agent 自行从同一 Release 下载 `long-video-resolve-<版本>.zip` 与 `SHA256SUMS`（例如 v1.0.2 对应 long-video-resolve-v1.0.2.zip），按文件名和 SHA-256 校验安装包，匹配后解压到全新的短路径，Windows 避开过深路径。下载或核对失败时重新获取同版发布附件，仍失败则报告具体原因。不要向用户索要校验文件。保留原版本和环境。不要直接运行开发分支的旧安装命令。检查磁盘、Python 3.12、Node ≥18、FFmpeg/FFprobe 7–9（ass、libx264、ffv1、aac）和可用的达芬奇。macOS 可用 ffmpeg-full。原始媒体只读。
 2. 在源码和 Skill 目录外建立独立环境与工作目录。下文 `PY` 指新环境的解释器完整路径，`ROOT` 指目标 skills 父目录，Codex 默认 ~/.codex/skills，其他宿主采用其实际目录。`WORK` 是可写的本次测试目录。路径用引号。命令写成占位符供 Agent 代入，不要求人照抄。
 3. 在解压根目录执行下列命令。macOS 用 python3.12，Windows 可用 py -3.12 建环境。安装器先组装两套 Skill，核对清单及共享文件，成功后备份已有安装再替换。记录实际解释器、安装目录和备份位置。运行期继续使用这个解释器。
 
 ```sh
 python3.12 -m venv "<环境目录>"
 "<PY>" -m pip install -r requirements.txt
-"<PY>" -B -X utf8 tools/install.py --skill-root "<ROOT>" --font-resources "<含 fonts-by-sha 的授权字体目录>"
+"<PY>" -B -X utf8 tools/install.py --skill-root "<ROOT>" --font-resources "<本机授权基础字体 ZIP 或目录>"
 ```
 
-首次安装请准备匹配的 `long-video-fine-edit-headless-fonts-71914390a67a4908.zip`，用配套的 SHA256SUMS.txt 校验后再解压。勿在公开渠道寻找或上传。已有完整匹配的精剪安装可省略字体参数。安装器自动下载并校验官方 @ffmpeg/core 0.12.10，离线可追加 `--engine "<core-0.12.10.tgz>"`。渲染器解压后与原版的 JS 和 Wasm 分别核验。缺字或版本不合就报告，不用系统近似字体替换。
+升级时先省略整个 `--font-resources` 参数，复用旧安装中匹配的字体。首次安装或旧字体不全时，只需要用户提供本机授权基础字体包路径，配套文件为 `long-video-fine-edit-headless-fonts-71914390a67a4908.zip`。直接把 ZIP 路径交给安装器，已解压的目录也可用。安装器在临时目录中按精剪 PACKAGE.json 逐一核验 24 个字体，全部匹配才替换。无需手动解压或另找 SHA256SUMS.txt。Release 的 SHA256SUMS 只用于公开安装包。不要上传字体或从公开渠道寻找授权字体包。安装器自动下载并校验官方 @ffmpeg/core 0.12.10，离线可追加 `--engine "<core-0.12.10.tgz>"`。渲染器解压后与原版的 JS 和 Wasm 分别核验。缺字或版本不合就报告，不用系统近似字体替换。
 
-已收录的新语种如需额外字体，在安装命令后加 `--title-fonts "<本机已解压的额外字体目录>"`，多个目录可重复传。额外字体独立于原有 24 份基础字体，不替代 `--font-resources`。升级自动复用上次安装的同语种同版本字体。查看安装和精剪自检的 `title_languages`，逐项告知哪些已通过 24 张复核，哪些缺少字体。仅缺某个新语种的额外字体时，该语种暂不可用，其他已通过的语种照常使用。补齐后按原步骤重装。
+已收录的新语种如需额外字体，在安装命令后加 `--title-fonts "<本机额外字体 ZIP 或目录>"`，多个来源可重复传。额外字体独立于原有 24 份基础字体，不替代 `--font-resources`。升级自动复用上次安装的同语种同版本字体。查看安装和精剪自检的 `title_languages`，逐项告知哪些已通过 24 张复核，哪些缺少字体。仅缺某个新语种的额外字体时，该语种暂不可用，其他已通过的语种照常使用。补齐后按原步骤重装。
 
 4. 分项验收。以下命令从同一解压目录运行，WORK 先创建，smoke 与 titles 子目录必须是新的。某项阻塞时继续其他独立检查。首次缺模型，确认可下载后运行 `"<PY>" "<ROOT>/long-video-headless/scripts/setup_env.py" install` 再重查。详见[粗剪命令卡](long-video-headless/references/headless-commands.md)。
 
@@ -31,7 +31,7 @@ python3.12 -m venv "<环境目录>"
 
 ## 仅一次的模板接入
 
-先读 [CONTRIBUTING.md](CONTRIBUTING.md)。本地读已有设计，生成可运行的单语种模板，实测后向用户展示预览。严禁修改已采用语种、公共代码、中文行、正文字幕、粗剪及音频。新语种的字体若不在基础清单，先用 `tools/titles.py fonts` 在本机登记，再给 preview 和 check 传入同一个 `--title-fonts` 目录。不得改公共清单、借用近似字体或把字体文件加入 Git。新语种只交本语种 template.json 和机器生成的 proof.json。以用户明确同意公开提交为准。
+先读 [CONTRIBUTING.md](CONTRIBUTING.md)。本地读已有设计，生成可运行的单语种模板，实测后向用户展示预览。严禁修改已采用语种、公共代码、中文行、正文字幕、粗剪及音频。新语种的字体若不在基础清单，先用 `tools/titles.py fonts` 在本机登记，再给 preview 和 check 传入同一个 `--title-fonts` ZIP 或目录。不得改公共清单、借用近似字体或把字体文件加入 Git。新语种只交本语种 template.json 和机器生成的 proof.json。以用户明确同意公开提交为准。
 
 ## 日常制作
 

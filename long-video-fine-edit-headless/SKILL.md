@@ -5,12 +5,14 @@ description: 以已核验的 HeyGen 多语种回片和 handoff.json 进行 RC19 
 
 # Headless 精剪
 
+变更记录 · v1.0.2 公开版使用仓库根目录 tools/install.py。基础字体用 `--font-resources`，额外飞标字体用 `--title-fonts`，均可传入授权 ZIP 或目录。安装器自动核对字体，无需用户提供校验文本。升级先复用本机匹配的字体。
+
 变更记录 · v1.0.1 新语种飞标支持单独登记授权字体。运行 `scripts/environment_check.py` 查看 `title_languages`。缺字体时只暂停受影响语种，使用根目录安装器的 `--title-fonts` 参数补齐。基础字体、正文和剪辑规则不变。
 
 变更记录 · v1.0.0 公开测试版。首次安装和语种模板贡献请先读公开仓库根目录 AGENTS.md。字体包、原始工程、私人素材、账号及本机路径禁止提交。飞标贡献只允许编辑本语种模板，不能调整正文、其他语种或公共策略。
 
 
-变更记录 **v1.0.0（稳定发布）** ① 汇总 `.29-dev.22` 全部业务规则（内置飞标 v1.1.0、达芬奇规范媒体池分层、泰米尔语豁免、`Sky` 标与闪帧 `Pink` 硬拦截、`headless-rough-cue-audio-v8` 静音保护、达芬奇对照轴人工审阅与 `pre-render-ready` 人工出片）；② 恢复 `fine_handoff_notes.py` 在 5.5/5.10/渲染前索引的粗剪超速与现场声保护提示读取；③ 完整同步最新粗剪共享脚本（含标准 NTSC CFR 帧率与达芬奇小数帧率工程校验）及 macOS 健康 FFmpeg 自动定位与 dylib 自愈；④ 公开仓库采用 Core 版分发（不含 24 个系统字体载荷），首次安装请使用独立字体包执行 `python3 -X utf8 scripts/install.py --font-resources <解压后的字体资源目录>`。
+变更记录 **v1.0.0（稳定发布）** ① 汇总 `.29-dev.22` 全部业务规则（内置飞标 v1.1.0、达芬奇规范媒体池分层、泰米尔语豁免、`Sky` 标与闪帧 `Pink` 硬拦截、`headless-rough-cue-audio-v8` 静音保护、达芬奇对照轴人工审阅与 `pre-render-ready` 人工出片）；② 恢复 `fine_handoff_notes.py` 在 5.5/5.10/渲染前索引的粗剪超速与现场声保护提示读取；③ 完整同步最新粗剪共享脚本（含标准 NTSC CFR 帧率与达芬奇小数帧率工程校验）及 macOS 健康 FFmpeg 自动定位与 dylib 自愈；④ 公开仓库采用 Core 版分发（不含 24 个系统字体载荷），现行安装步骤见公开仓库根目录 AGENTS.md。
 
 变更记录 2026-12-26 · .29-dev.22 5.8_cuts 新增超短跨机位闪帧代码级硬拦截：`fine_cut_evidence.py` 为全部 `short-shot` 候选自动计算时长与入/出切灰度 MAE，凡时长 `<= 0.30s`、未与绿标保护区重叠且 `in_mae >= 25.0`、`out_mae >= 25.0` 强制置 `flash_frame_alert: true`；`apply_cut_review()` 与 `cut_stage()` 对触发告警的候选硬拦截 `keep`/`yellow`/`sky`，必须标为 `pink`。
 
