@@ -58,7 +58,7 @@ python scripts/resolve_revision.py capture --output current.sdk.json
 
 ## 4 锚点及反馈
 
-- `anchors` 每项记录 `event_id/purpose/evidence_ref/baseline_frame/frame/marker`；`frame` 必须等于最终删区映射。用途与定位按[独立锚点阶段](resolve-workflow.md#分支锚点与验收)执行；保留实际音画依据，同事件去重。
+- `anchors` 每项记录 `event_id/purpose/evidence_ref/baseline_frame/frame/marker`；`frame` 必须等于最终删区映射。用途与定位按[独立锚点阶段](resolve-workflow.md#分支锚点与验收)执行；保留实际音画依据，同一事件去重。
 - 白色用户标记默认受保护；其他指定标记列入 `preserve_marker_ids`。其原文、颜色、时长及来源映射须保持。固定事件列 `fixed_events` 的 `baseline_frame/final_frame`。删区穿过固定事件或保留区时阻止执行，先解决冲突并登记具体例外来源，不以通用覆盖开关放行。
 - 原反馈 ID 列入 `feedback_marker_ids`，每项反馈含 `marker_frame/status/evidence_ref` 并闭环。反馈清单属于原标注轴，新增最终锚点属于修订轴，二者数量无需相同。`archive_feedback_marker_ids` 只允许归档已登记反馈；原反馈轴和快照保留。其他标记的修改范围用 `allowed_marker_ids` 显式授权，不能借此改白标或其他指定保护标记。
 - `anchor_review.py` 支持用 `feedback_snapshot/feedback_snapshot_sha256/feedback_timeline_id` 独立绑定原反馈快照；最终锚点仍逐项绑定当前修订轴，不能以44条反馈要求最终打44个锚点。

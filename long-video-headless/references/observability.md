@@ -39,7 +39,7 @@ python scripts/observability.py install-hooks --project "D:\Projects\long-video-
 
 脚本只合并该项目的 `.codex/hooks.json`，已有配置保留并备份；不写全局 `config.toml` 或全局 Hooks。需要重新打开本地 Codex 会话，在 `/hooks` 中查看并信任这些新定义（不得绕过信任）。Windows 命令引用安装时的 Python 完整路径；移动 Skill 或 Python 后重新安装 Hook 并检查旧定义。Hook 实际版本支持情况需在本机核实。官方文档：https://learn.chatgpt.com/docs/hooks 。
 
-使用 `PreModelRequest`/`PostModelRequest`、`PreToolUse`/`PostToolUse`、`Stop`/`Interrupt`/`SessionEnd`。批次用实际 `CODEX_THREAD_ID`（如可用），或 `agent-begin --session-id` 的真实会话 ID；还可由 `PostToolUse` 观察该命令的唯一随机返回标识关联。只记录已关联且仍在运行的批次。结束/中断后停止归因，下一批次重新登记。默认 registry 位于 `$CODEX_HOME/long-video-headless-observability`（未设置时 `~/.codex/...`），只保存本机路径与 ID；`LV_OBSERVABILITY_REGISTRY` 可指定其他本地目录。日志不保存 Prompt、原始工具参数、原始工具输出或完整聊天历史，不上传。少数报告原因仍可能包含课程内部内容，报告应按私有项目文件处理。
+使用 `PreModelRequest`/`PostModelRequest`、`PreToolUse`/`PostToolUse`、`Stop`/`Interrupt`/`SessionEnd`。批次用实际 `CODEX_THREAD_ID`（如可用），或 `agent-begin --session-id` 的真实会话 ID；还可由 `PostToolUse` 观察该命令的唯一随机返回标识关联。只记录已关联且仍在运行的批次。结束/中断后停止归因，下一批次重新登记。默认 registry 位于 `$CODEX_HOME/long-video-headless-observability`（未设置时 `~/.codex/...`），只保存本机路径与 ID；`LV_OBSERVABILITY_REGISTRY` 可指定其他本地目录。日志不保存 Prompt、原始工具参数、原始工具输出或完整聊天历史，不上传。少数报告原因仍可能包含未公开的课程内容，报告应按私有项目文件处理。
 
 模型与工具耗时通过真实 Hook 事件配对估计（包含 hook/工具边界开销，并非服务器内部纯推理耗时）；无法配对就保留未知。Token 仅采用实际 `PostModelRequest.token_usage` 中的数值。观测完整性只针对捕获的请求，不能证明所有模型请求都被平台支持并记录。禁止把缺失当零，禁止估算费用。工具状态仅在真实事件提供时记录。较旧 Codex 可能只支持部分 Hooks 或不提供 token_usage；无需停剪辑流程，报告会显示未知。如果已有单一批次的 `codex exec --json` 文件，可显式 `import-codex-jsonl --run ... --batch ... --file ...` 导入真实 turn usage；不会启动 CLI，不扫描个人聊天目录，不与 Hook 数据重复计数。
 

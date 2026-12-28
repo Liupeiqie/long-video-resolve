@@ -109,7 +109,7 @@
 <python> scripts/course_relocate.py export-portable --course-dir <课程目录>
 <python> scripts/course_relocate.py rebind --course-dir <新课程目录> --source-video <新原片> [--source-srt <新字幕>]
 
-# 构建纯净运行时团队发行包（排除全部 test_*.py）
+# 构建纯净运行时发行包（排除全部 test_*.py）
 <python> scripts/build_dist.py --out-dir <dist目录> [--zip <dist.zip>]
 ```
 

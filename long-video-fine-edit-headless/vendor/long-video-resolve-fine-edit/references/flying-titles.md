@@ -13,11 +13,11 @@
 - **演讲 / 问答（`lecture` / `qa`）＋默认讲者**：1 分钟 `speaker` 段直铺静态 PNG（`speaker-target-badge.png`）；`target_course` / `chinese_course` 段分别以 `corner-target.png` / `corner-chinese.png` 为 V4 载体，Fusion 仅创建 `MediaIn1` ＋ 左侧 `Text1..3` ＋ `BarMask` ＋ `OverlayMerge`（不再包含右下角 `Text4..6` 节点），只重绘左侧主题/地点/日期与白条。
 - **非默认讲者或非 1920×1080 画幅**：脚本自动回退到全量可编辑 Fusion 渲染路径（不跳过 `speaker`）；所有角标声明与文案仍由脚本与模板哈希锁定，不能从译表随机 AI 说明列替换。
 
-> **严禁绕过脚本**：如果 `fine_title_layout.py` 或 `fine_flying_titles.py` 因字体、宽度或文件校报错拦截，**禁止 Agent 自行新建 Text+、手工拼装节点或退回基本字幕轨替代飞标**。须按报错排查或安装随包字体并重启达芬奇。
+> **严禁绕过脚本**：如果 `fine_title_layout.py` 或 `fine_flying_titles.py` 因字体、宽度或文件校报错拦截，**禁止 Agent 自行新建 Text+、手工拼装节点或退回基本字幕轨替代飞标**。须按报错排查或安装匹配的授权字体并重启达芬奇。
 
 ## 新的本机命令
 
-[语言包入口](title-language-packs.md)列出list/check/style、逐课fit、capture/plan/apply。沿用现有fine_title_source.py从团队已审定Excel行取topic/venue/date/target_name/chinese_name，提供来源与同课文字依据。计划绑定当前工程/过程轴/源字幕边界、当前pack和模板哈希；写入前备份，按已有本次授权执行，断点续跑核对已登记片段，不重铺。
+[语言包入口](title-language-packs.md)列出list/check/style、逐课fit、capture/plan/apply。沿用现有fine_title_source.py从已审定的 Excel 行提取 topic/venue/date/target_name/chinese_name，提供来源与同课文字依据。计划绑定当前工程/过程轴/源字幕边界、当前pack和模板哈希；写入前备份，按已有本次授权执行，断点续跑核对已登记片段，不重铺。
 
 ## 固定右下角角标
 

@@ -1,6 +1,6 @@
 # HeyGen 初次使用（OAuth 登录）、Track/Speaker 停点与 Excel 单次下载指南
 
-> 面向首次下载本 Skill 的制作同事：无需手敲复杂命令，由 Agent 引导按以下 4 步完成上传与多语种校对。
+> 首次使用时，Agent 会引导你分 4 步完成上传与多语种校对，无需手动输入复杂命令。
 
 ---
 
@@ -10,9 +10,9 @@
 
 1. **通道 A：HeyGen OAuth 登录（用于上传视频、建校对项目、查状态、下回片）**
    - 首次使用时，在客户端/终端中点击触发 **HeyGen OAuth 授权登录**；
-   - 在弹出的浏览器页面登录团队对应的 HeyGen 账号，**仔细确认选中正确的 Workspace（工作区）** 后点击授权；
+   - 在弹出的浏览器页面登录你有权使用的 HeyGen 账号，**仔细确认选中正确的 Workspace（工作区）** 后点击授权；
    - 授权完成后，向 Agent 确认当前回显的 `account`（账户名）与 `workspace`（工作区名）无误。
-   - *说明*：若工作区管理员另行提供了专用 `HEYGEN_API_KEY`，仅可按本机环境变量或 `~/.config/long-video-headless/heygen.key`（`0600` 权限）保存，严禁写入 Git 仓库或聊天明文。
+   - *说明*：若已获得专用 `HEYGEN_API_KEY`，仅可按本机环境变量或 `~/.config/long-video-headless/heygen.key`（`0600` 权限）保存，严禁写入 Git 仓库或聊天明文。
 2. **通道 B：已登录的 HeyGen 官方网页（`ego-browser` / 浏览器，用于 Excel 校对页）**
    - 由于 HeyGen 官方 OAuth 接口目前不开放校对页 Excel 读写，**人工选 Track/Speaker、单次下载基准 Excel、导入各语种 Excel 并保存**统一在已登录的官方网页校对页完成。
 

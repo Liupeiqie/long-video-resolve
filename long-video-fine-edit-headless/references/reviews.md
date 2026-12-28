@@ -101,7 +101,7 @@ Agent 审查文件默认位于 `headless-rc19/reviews/`。组装前使用 [RC19 
 
 | 文件 | 输入节点/证据 | 需要核对的字段 |
 |---|---|---|
-| `titles.json` | 5.10 剪后调音时间线；课程飞标审定翻译文件、语言包和片尾实际画面 | `text_evidence`、`text` 三组 target_course(topic,venue,date)、speaker(target_name,chinese_name)、chinese_course(topic,venue,date)；`caption_timing_verified:true`、可选 `resolve_subtitle_line_limit`（已核对的项目每行上限）、`ending:{status:applause/no-applause,frame?,evidence}`、`fonts` 按 `字体家族|字重` 绑定 `{path,sha256}`；可选团队原样式的 `subtitle_style:{font,style,size,bottom,line_spacing}`。核实同版译稿，可带原 RC17 `translation_source` 记录 |
+| `titles.json` | 5.10 剪后调音时间线；课程飞标审定翻译文件、语言包和片尾实际画面 | `text_evidence`、`text` 三组 target_course(topic,venue,date)、speaker(target_name,chinese_name)、chinese_course(topic,venue,date)；`caption_timing_verified:true`、可选 `resolve_subtitle_line_limit`（已核对的项目每行上限）、`ending:{status:applause/no-applause,frame?,evidence}`、`fonts` 按 `字体家族|字重` 绑定 `{path,sha256}`；可按原样式选填 `subtitle_style:{font,style,size,bottom,line_spacing}`。核实同版译稿，可带原 RC17 `translation_source` 记录 |
 
 语言包按回片语种精确匹配。讲者段的双语文案与右下角取自对应语种和类别的预制 PNG。项目审查中的讲者字段用于同版来源核验。默认使用 libass 按本课文字适配左侧飞标，保留中文固定字号与语言包角标。 `titles.json` 中的 `headless_left_fit` 记录各行可见边界、字体及透明样张，`title_stills` 记录飞标与最终字幕的正片同屏静帧。`caption_reflow` 记录因实际字形超宽而按词换行的条目，保留 SRT 正文和时码。可用 `--stop-after overlays` 生成这些材料，已有同版原生结果时也可以用 `--profile <json>` 采用。
 

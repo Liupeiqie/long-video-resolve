@@ -65,7 +65,7 @@ Runner 的每片回执包含 `status`、运行目录和状态文件。未交付�
 | `reviews/picture.json`（需要补充原生短镜保留依据时填写） | 按[二号短画面的删除与保留](edit-finishing.md#二号短画面的删除与保留)补充原生短镜依据，绑定 `anchored.sdk.json`。 | 复用实际二号镜头元数据核对原画；未核局部写 `short-picture-pending.json` 返回 Agent，最终回读不接受未处理状态；不进行画面写入。只读确认 `picture-final.sdk.json` 的两轨镜头、原音、字幕和锚点，并列保留的时码。 |
 | `reviews/finish.json` | 按[最终交付门槛](edit-finishing.md#最终交付门槛)覆盖接头，绑定 `picture-final.sdk.json`。 | 核对实际写入后的短镜头复扫、首尾、结构、锚点、逐条字幕和现场指纹。短镜头须有核准的原生或局部保留依据；未处理残片、接头、源映射、保护和内容门槛不通过时均返回 Agent 处理。保存二号并写回执后，从原一号提取三号，中插沿用原规则，观众只取场检镜头与已核定口译范围的交集。 |
 
-逐条字幕避开无字幕互动区。粗剪不等译文。正式合并使用[团队交付的同版目标语定稿](translation-review.md)。
+逐条字幕避开无字幕互动区。粗剪不等译文。正式合并使用[同版目标语定稿](translation-review.md)。
 
 ## 复用、错误恢复与交付
 

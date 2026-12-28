@@ -26,9 +26,9 @@
 
 两套入口均读取已在 Deliver 界面确认的 JSON。字段为 `preset`、`format: "mov"`、`codec`（实际 SDK H.265 标识）、`encoder`、`video_kbps`、`multipass`、实际 `profile`、`audio_codec`、`audio_kbps`、`audio_channels` 和实际确认的 `evidence`。授权绑定该文件的 `path` 和 `sha256`。SDK 可读的活动格式及队列参数逐项比对，未暴露字段列入回执。当前 SDK 的多次编码写入字段只注明 H.264，H.265 从核定预设继承；缺预设或发现差异即停。
 
-## 团队字幕定稿及交接文件
+## 字幕定稿及交接文件
 
-字幕按[团队定稿接收与正式合并顺序](translation-review.md)准备。`heygen_xlsx.py` 按同项目实际模板生成表格，读取真实表头，保留 Speaker、编号顺序和时码，notes 只有表头，所有数据行留空。表格与同段底板、字幕配对交接。
+字幕按[定稿接收与正式合并顺序](translation-review.md)准备。`heygen_xlsx.py` 按同项目实际模板生成表格，读取真实表头，保留 Speaker、编号顺序和时码，notes 只有表头，所有数据行留空。表格与同段底板、字幕配对交接。
 
 首语种在 HeyGen 核对完后，将同一视频段下载到 `课程/临时/合并字幕/<演讲或问答标识>/<语种>/<视频段号>/已校对.xlsx`。视频段号是上传的 01、02 等，不是字幕组。每个其他语种同名主目录内使用 `字幕底表.xlsx`、`待上传.xlsx`、`上传表检查.json`；`heygen_xlsx.py --course ... --plan ... --print-paths` 给出唯一预期路径。脚本生成和检查输出目录、文件名，不另猜路径。首次下载时按查出的路径保存；用只读核对确认它存在且来自同段。
 

@@ -1,6 +1,6 @@
-# 接收团队字幕定稿、合并与调时
+# 接收字幕定稿、合并与调时
 
-逐条正译、盲回译和二校由团队在本 Skill 之外完成。RC.15 可读本轮用户指定的团队定稿 ZIP，也保留只读共享目录与人工审定 SRT 接入口。正式在线翻译库未接通：不猜接口、不自行翻译、不用未审稿顶替。字幕包是项目输入，不是 Skill 的安装文件；不把真实字幕、个人路径或账号写进仓库。
+逐条正译、盲回译和二校在本 Skill 之外完成。RC.15 可读本轮用户指定的定稿 ZIP，也保留只读共享目录与人工审定 SRT 接入口。正式在线翻译库未接通：不猜接口、不自行翻译、不用未审稿顶替。字幕包是项目输入，不是 Skill 的安装文件；不把真实字幕、个人路径或账号写进仓库。
 
 以二号轴交付回执绑定的同版逐条中文 SRT 为基准。核对课程、演讲或问答及内容编号、目标语、粗剪和字幕来源版本、逐条编号或已确认的对应关系、顺序、覆盖和非空正文；记录采用版本。接口未提供、不可用、缺稿或版本不匹配时，粗剪照常交付，只暂停该片该语种的字幕合并和后续出包，说明缺项。
 
@@ -14,7 +14,7 @@ Supervisor先用蒙古语（`mn`）打样，得到已核语义分组、原cue覆
 
 各语种优先参考蒙古语的合法原cue分组，尽量保持条数一致；不复制其正文或时码。完整句、固定锚点、实际说话人、玩笑/讲法、不配音区及中插边界优先，分组时长是已确认的语言参数。确需不同分组时，记录该语种的具体句尾或边界原因，不为凑条数拆句。已确认语种在`assets/language-rates.json`可单独登记`check_duration_ms`覆盖默认值；未取得制作人员确认时维持当前90秒，不自填60/120秒或其他语速。
 
-Supervisor用现有`delivery_plan.py`派单入口维护本片运行目录的清单，文件锁防止同组重复领取；脚本不伪造Agent执行，实际Subagent由宿主的委派工具创建。`merge-jobs-init --review <输入清单>`逐语种绑定同版团队manifest、原cue映射、审查输入和语言参数；`merge-jobs-claim --group ... --worker <实际Agent标识>`返回该组输入、参数及参考；Subagent生成新审查时保留claim所给`merge_job`绑定，调用原`merge`入口；`merge-jobs-record --claim-id ... --language-code ... --merge <实际回执> --result <结果声明>`客观复核原文/译文、cue覆盖、参数、锚点及实际SRT，不以“done”自报完成。无须新增一套合并过碎检查，沿用现有检查。
+Supervisor用现有`delivery_plan.py`派单入口维护本片运行目录的清单，文件锁防止同组重复领取；脚本不伪造Agent执行，实际Subagent由宿主的委派工具创建。`merge-jobs-init --review <输入清单>`逐语种绑定同版定稿清单、原cue映射、审查输入和语言参数；`merge-jobs-claim --group ... --worker <实际Agent标识>`返回该组输入、参数及参考；Subagent生成新审查时保留claim所给`merge_job`绑定，调用原`merge`入口；`merge-jobs-record --claim-id ... --language-code ... --merge <实际回执> --result <结果声明>`客观复核原文/译文、cue覆盖、参数、锚点及实际SRT，不以“done”自报完成。无须新增一套合并过碎检查，沿用现有检查。
 
 `merge-jobs-status`核对全量指定语种，丢失、输入变化或失败只使对应语种回到待处理；Supervisor在本轮补派并推进。Subagent异常时先核实其已停止，将尚未返回的语言按当前领取标识登记具体失败再补派，已通过部分不重做，也不同时重复领取同一组。蒙古语单独完成、只有候选分组、只测出缺口均不能报全项完成。全部指定语种在同一底板版本上通过现有检查后才能进入共同分段。
 
@@ -43,7 +43,7 @@ Supervisor用现有`delivery_plan.py`派单入口维护本片运行目录的清�
 
 同批字幕完成合并及调时后，按[分段配对](delivery.md#无字幕底板与分段配对)确定共同切点。先生成继承时窗稿，再生成目标语速稿，保留正常空档。已确认语种参数唯一保存在 `assets/language-rates.json`，由 `merge_policy.language_policy` 读取；各语种按该表的最低有效字符/分钟独立执行，计数沿用 Unicode 字母和十进制数字，不计空白、标点和对应中文。连续讲解按已确认的该语种分组时长寻找经核准的完整句边界，未单独确认时约90秒；120秒不是默认值。锚点、特殊单句、实际说话人及玩笑/正式讲法边界优先；完整长句例外仍须原有具体依据，不机械拆半句。
 
-既有项目参数与已确认表冲突时，只报告该语种并要求核对其旧配置，不能静默沿用旧语速或改用词数口径。表外语种仍仅使用团队或项目明确确认的参数；缺失、含糊、冲突或数值变动时一次向 JING 确认该语种，确认前继续其他语种。目标语字幕中需要念出的阿拉伯数字按上下文写成自然读法，原数值、中文原稿、逐条 SRT 的序号和时间码保持原样。
+既有项目参数与已确认表冲突时，只报告该语种并要求核对其旧配置，不能静默沿用旧语速或改用词数口径。表外语种仍仅使用用户或项目已明确确认的参数；缺失、含糊、冲突或数值变动时一次向用户确认该语种，确认前继续其他语种。目标语字幕中需要念出的阿拉伯数字按上下文写成自然读法，原数值、中文原稿、逐条 SRT 的序号和时间码保持原样。
 
 ### 失败组的局部恢复与语速下限
 
@@ -61,13 +61,13 @@ Supervisor用现有`delivery_plan.py`派单入口维护本片运行目录的清�
 
 借时只调拥挤语种的合并字幕时间块：只在同一说话人的已核准安全时窗内向前借时，不借观众、播放素材、PPT 或人物可见但未开口的画面，不移动锚点、不跨说话人或保护区。不改二号轴、音画、共用段界或其他语种，不另导语言专用底板。堪布发言的字幕在不破坏上述约束时尽量从堪布画面起，避不开观众画面就记录供校对，不硬挪。核对实际时窗、间距和共同段界；无安全时窗时，终端结果和交付汇报都须明确通知用户该语种、起止时码与原因，不得仅留日志。其他语种照常，没有通过的语种不得作为可上传定稿。不设跨语种统一阈值。
 
-用 `subtitles.py merge` 生成合并字幕，`check_merge_constraints.py` 核对锚点、区间、时窗与语速，`check_merged_chinese.py` 对比独立原中文。双语和目标语版本按交接需要保留。经核定的句内拆分或重排应提供可还原的逐 cue 映射。逐课记录采用的团队译稿版本、分组理由与哈希。
+用 `subtitles.py merge` 生成合并字幕，`check_merge_constraints.py` 核对锚点、区间、时窗与语速，`check_merged_chinese.py` 对比独立原中文。双语和目标语版本按交接需要保留。经核定的句内拆分或重排应提供可还原的逐 cue 映射。逐课记录采用的译稿版本、分组理由与哈希。
 
-## 暂用团队定稿字幕包
+## 暂用定稿字幕包
 
-每位同事在本轮指定自己能读到的定稿 ZIP；可下载到本机，也可从团队共享位置读取。换发新版时，仅在该轮指向新版 ZIP，并保留旧项目/旧版本以便追溯，不用改 Skill 或重新发版。课名和语种只用于选文件，不证明它属于当前粗剪。
+请指定本次使用的定稿 ZIP。可以下载到本机，也可以从有读取权限的共享目录打开。换发新版时，仅在该轮指向新版 ZIP，并保留旧项目/旧版本以便追溯，不用改 Skill 或重新发版。课名和语种只用于选文件，不证明它属于当前粗剪。
 
-本批约定为双语 SRT：目标语在前、中文在后。采用前须逐条核对二号轴交付时的中文顺序、字幕内容和版本绑定；仅有同名、同条数或相近时间码不够。沿用二号轴的时间码，绝不把包内时间直接套到重剪后的视频。若中文、顺序或分条对不上，报告第一个差异、该课程和语种，由团队提供同版字幕或经确认的对应表；其他语种不受影响。ZIP 里的飞标 Excel 不进入正文字幕合并。
+本批约定为双语 SRT：目标语在前、中文在后。采用前须逐条核对二号轴交付时的中文顺序、字幕内容和版本绑定；仅有同名、同条数或相近时间码不够。沿用二号轴的时间码，绝不把包内时间直接套到重剪后的视频。若中文、顺序或分条对不上，报告第一个差异、该课程和语种，请用户提供同版字幕或经确认的对应表；其他语种不受影响。ZIP 里的飞标 Excel 不进入正文字幕合并。
 
 `delivery_plan.py archive-selection --course ... --run ... --subtitle-archive ... --archive-course-key "ZIP 中的完整课程目录名" --language-code mn` 只读核验。把输出中的 `archive_selection.sha256` 填入审查清单的 `team_manifest_sha256`。再用相同参数执行 `delivery_plan.py merge ... --review ...`。变更所选字幕时须用新的审查清单；同包其他语种变化不会改变本份选中文件的版本。正式合并不沿用 ZIP 内的时码。
 
@@ -75,9 +75,9 @@ Supervisor用现有`delivery_plan.py`派单入口维护本片运行目录的清�
 
 已确认的只读共享目录使用 `*.translation.json` 清单配同目录或其子目录的审定 SRT（相对路径）。`translation_library.py --root ... --binding ... --language-code ... [--version ...]` 从中按同版二号回执查找唯一的已审定语言版本并校验 SRT 哈希；合并时可用 `delivery_plan.py merge --library-root ... --language-code ... [--team-version ...]` 替代 `--team`。合并审查清单绑定只读库中原清单的哈希。库不匹配或出现多个版本时不得自行随选。
 
-`delivery_plan.py binding --course ... --run ...` 输出交给团队的版本绑定。外部接口未接通时可接收团队人工交付的已审定 SRT 和清单，字段为 `binding`、`status: "approved-final"`、`language`、`language_code`、`version` 和 `srt: {path, sha256}`。编号不同时提供 `target_ids_by_source`，须保持一一对应及原顺序。
+`delivery_plan.py binding --course ... --run ...` 输出用于交接的版本绑定。外部接口未接通时可接收人工交付的已审定 SRT 和清单，字段为 `binding`、`status: "approved-final"`、`language`、`language_code`、`version` 和 `srt: {path, sha256}`。编号不同时提供 `target_ids_by_source`，须保持一一对应及原顺序。
 
-`delivery_plan.py merge --course ... --run ... --team ... --review ...` 复用合并器。审查清单用 `team_manifest_sha256` 锁定团队稿，包含 `groups`、实际开口对应的 `anchors_ms` 及 `merge_constraints.speakers_by_cue`。特殊单句指定 `merge_constraints.single_sentence_turns`（类型、源帧、确认标志和粗剪证据引用），用 `sentence_ids_by_cue` 把一句拆成的数条原字幕绑为一句。
+`delivery_plan.py merge --course ... --run ... --team ... --review ...` 复用合并器。审查清单用 `team_manifest_sha256` 锁定审定稿，包含 `groups`、实际开口对应的 `anchors_ms` 及 `merge_constraints.speakers_by_cue`。特殊单句指定 `merge_constraints.single_sentence_turns`（类型、源帧、确认标志和粗剪证据引用），用 `sentence_ids_by_cue` 把一句拆成的数条原字幕绑为一句。
 
 表外语种配置可共同存为 `--language-profiles` 指定的项目表，或课程 `临时/合并字幕/language-profiles.json`（小写语种代码为键，每项填 `rate`、`counter`、`rate_unit`、`check_duration_ms`，需要时加 `max_group_units`、`max_group_cues`）。也可在本语种审查清单内给 `language_policy`；已确认语种以 `assets/language-rates.json` 为唯一默认，旧表或审查清单与之冲突即报告该语种。
 

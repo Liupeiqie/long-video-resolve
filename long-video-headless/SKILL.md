@@ -21,14 +21,14 @@ description: 基于长视频处理 RC19 业务规则，使用前台 Agent、Pyth
 
 ---
 
-0. **开跑前强制自检与首次部署（由 Agent 自动执行，切勿让不懂代码的同事手敲命令）**：
+0. **开跑前强制自检与首次部署（由 Agent 自动执行，用户无需手动输入命令）**：
    ```sh
    <python> scripts/bootstrap.py check --workdir <本次工作目录>
    # 若首次部署缺依赖或本地 ONNX 模型，由 Agent 自动补跑：
    <python> scripts/bootstrap.py init --venv <venv目录> --workdir <本次工作目录>
    ```
    体检自动执行 `engines` 版本硬校验、FFmpeg 编码器与 `libass` 烟雾测试、`PACKAGE.json` 全量 SHA256 完整性校验、工作目录 exFAT 兼容性探测以及本地 ONNX 模型（`omniASR-CTC-300M-v2-ONNX` 与 `3dspeaker CAM++ zh-en`）校验。**任一项不通过须立即停机并用通俗中文告知具体原因，严禁跳过自检或私改脚本。**
-   - **真实听音能力前置核查（硬红线）**：多模态感知仅允许使用以下 3 条正式通道之一：① 当前宿主原生支持读取 `.wav` 音频（如 Antigravity）；② T3 Code 跨模型协作（主控通过 `delegate_task` 委托 Antigravity 子代理真实听音并落盘 `obs-*.json`）；③ 已正式配置的 REST API。三者均不可用时必须立即停机请同事切换宿主，严禁网页上传、改代理或自造非标脚本。
+   - **真实听音能力前置核查（硬红线）**：多模态感知仅允许使用以下 3 条正式通道之一：① 当前宿主原生支持读取 `.wav` 音频（如 Antigravity）；② T3 Code 跨模型协作（主控通过 `delegate_task` 委托 Antigravity 子代理真实听音并落盘 `obs-*.json`）；③ 已正式配置的 REST API。三者均不可用时必须立即停止并提示用户切换宿主，严禁网页上传、改代理或自造非标脚本。
 
 1. **接单探针与两级入口分流（按难易度分级投入耗时）**：
    ```sh
@@ -68,7 +68,7 @@ description: 基于长视频处理 RC19 业务规则，使用前台 Agent、Pyth
    - 按 [业务红线手册](references/business-rules.md) 与 [无头执行唯一命令卡](references/headless-commands.md) 使用 `delivery_plan.py`、`media_engine.py export --base <original|padded>`、`aux_media.py`、`headless_timeline.py import-resolve`。
    - **审阅凭证可选离线预览或 Resolve 实时回读**：已人工审核通过 Resolve 二号轴时，执行 `media_engine.py accept-resolve --course <c> --run <r> --project <工程名> --timeline <二号轴名> --evidence <实际审核依据>`。脚本核对同版源区间、原始立体声、字幕及当前原生指纹；导出时再次回读，任一版本变化即拒绝。此路线无需重复生成 `02-review.mp4`，正式导出仍执行音画帧级验证。未审阅时不能借此自动批准。
    - 跨机/换盘搬迁续跑统一使用 `course_relocate.py export-portable` / `rebind` / `recover`。
-   - 团队发布安装版统一使用 `build_dist.py` 生成纯净运行时包（自动排除 `test_*.py`）。
+   - 发布安装版时使用 `build_dist.py` 生成纯净运行时包（自动排除 `test_*.py`）。
 
 每片最终报告实际完成状态、片长、01/02/03 路径、审片路径、字幕、锚点、待核问题和耗时；导出、上传须获用户当次明确授权，最终生成由人工亲自点击。
 
@@ -91,6 +91,8 @@ description: 基于长视频处理 RC19 业务规则，使用前台 Agent、Pyth
 `heygen_upload.py` 的 `REQUIRED_HEYGEN_PROOFREAD_SETTINGS` 是唯一代码合同来源；初次 `intent.json`、后续语种包与新登记的 `proofread.json` 均保存顶层固定字段及 `proofread_settings`。新建/登记/网页提交必须完整核验；旧账本缺新增字段仅允许只读续跑核对，禁止据此重传或猜填设置，任何显式违规仍硬拦截。API 仅发送正式字段，`keep_background_sound` 是 `disable_music_track` 的反义合同字段，`proofread_before_translate` 由 `/v3/video-translations/proofreads` 路由落实，`generation_allowed` 是本地禁止自动生成的门禁。
 
 ## 变更记录
+
+- 2026-12-28：按个人使用场景更新说明，操作命令与剪辑规则保持不变。
 
 - **v1.0.0（稳定发布）**：新增 `scripts/normalize_fps.py`（入库前 `>30fps` 精确 `÷2` 降帧、`<=30fps` 自动跳过，严格校验帧数/PTS/源片只读）；统一与精剪共享 Python 3.12 依赖基线（`numpy==2.5.5`）；清理本机路径以支持公开仓库分发。
 

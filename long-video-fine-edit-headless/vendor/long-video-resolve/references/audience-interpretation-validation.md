@@ -4,7 +4,7 @@
 
 ## 基线
 
-通过本机 GitHub CLI 读取 `内部开发库` 的 `update/long-video-resolve-rc14`，本轮核对远端 HEAD 为 `13a8f91b87038563e5580461ef287fe48d6aaa00`。修改前按该提交递归树中的 Git blob SHA1 核对本地 Skill、参考文档、脚本、requirements 和 PACKAGE.json，差异为零。没有用已安装的 RC.14、旧 ZIP 或历史副本覆盖当前文件。
+通过本机 GitHub CLI 读取历史开发分支 `update/long-video-resolve-rc14`，本轮核对远端 HEAD 为 `13a8f91b87038563e5580461ef287fe48d6aaa00`。修改前按该提交递归树中的 Git blob SHA1 核对本地 Skill、参考文档、脚本、requirements 和 PACKAGE.json，差异为零。没有用已安装的 RC.14、旧 ZIP 或历史副本覆盖当前文件。
 
 ## 执行变化
 

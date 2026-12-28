@@ -1,6 +1,6 @@
 # 写进达芬奇（粗剪 + 合并字幕）统一交付规范（定版 v1）
 
-> 本规范为无头粗剪 + 11 语种零黑屏合并字幕写入 DaVinci Resolve 的唯一标准格式，供团队审片、交接与自动化导入（`headless_timeline.py`）共同遵循。
+> 本规范为无头粗剪 + 11 语种零黑屏合并字幕写入 DaVinci Resolve 的唯一标准格式，供审片、交接与自动化导入（`headless_timeline.py`）共同遵循。
 
 ---
 
@@ -73,7 +73,7 @@
 1. **`merge.json` / `segments.json` / `handoff.json`**：顶层及逐段记录 `timing_policy`、`rate_adjustment_summary`、`rate_adjustments`、`fine_edit_rate_review_items`、`fine_edit_rate_review_count`（与 `long-video-fine-edit-headless` 100% 兼容）。
 2. **双语校对 XLSX（8 列标准表）**：`Notes` 列自动写入 `【适度提速 ...】` / `【强行塞回·精剪必查 ...】`。
 3. **HTML 验收报告**：完整列出 11 语种的适度提速 + 强行塞回逐条明细、达芬奇色条对应及本地文件链接。
-4. **交付同事的达芬奇工程文件（`.drp`）**：必须为干净的 4 轴工程（无历史废轴/补黑过渡轴），导出后逐轴回读帧数、轨数、在线状态、字幕条数与字幕块着色。
+4. **交付用的达芬奇工程文件（`.drp`）**：必须为干净的 4 轴工程（无历史废轴/补黑过渡轴），导出后逐轴回读帧数、轨数、在线状态、字幕条数与字幕块着色。
 
 ---
 

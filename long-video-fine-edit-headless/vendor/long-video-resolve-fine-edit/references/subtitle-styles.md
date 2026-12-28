@@ -37,7 +37,7 @@
 
 V5是视频显示轨，不是原生SRT字幕轨（ST）。正文仍是Fusion Text+节点内的可编辑文字；透明PNG仅作空白合成载体，预览PNG只是验收静帧，均不把字幕正文烘焙为图片。Text+与原生字幕数据是两个对象，手工改Text+不会反向写回SRT。正文修订应回到审定字幕数据生成同版应用单并重新回读，不能将只改了显示层的文字作为已更新的最终SRT。SRT保存文字、换行和时码，不包含完整字体、阴影及行距样式。
 
-> **刚性禁止退回基本字幕轨或手搓样式**：如果 `fine_body_templates.py`、`fine_fonts.py` 或达芬奇 FontManager 报错拦截（例如缺正文随包字体或行数/间隔不达标），**严禁自行改为启用达芬奇原生基本字幕轨样式出片，也严禁在 Fusion 中手工拼装非模板 Text+ 节点绕过校验**。必须安装随包字体（`python3 scripts/fine_fonts.py install --locale all`）并重启达芬奇，或按实际报错暂停并报告用户。
+> **刚性禁止退回基本字幕轨或手搓样式**：如果 `fine_body_templates.py`、`fine_fonts.py` 或达芬奇 FontManager 报错拦截（例如缺正文授权字体或行数/间隔不达标），**严禁自行改为启用达芬奇原生基本字幕轨样式出片，也严禁在 Fusion 中手工拼装非模板 Text+ 节点绕过校验**。必须安装匹配的授权字体（`python3 scripts/fine_fonts.py install --locale all`）并重启达芬奇，或按实际报错暂停并报告用户。
 
 ## 5.12 调用
 
